@@ -1,0 +1,18 @@
+# configs/noise.yaml
+# Phase 5 Quantum Noise Benchmarking Configuration
+# Author: Tangella Nagaraju
+
+noise_benchmarks:
+  backend: "pennylane.default.mixed"
+  noise_rates: [0.0, 0.001, 0.005, 0.01, 0.02]
+  channels:
+    - name: "depolarizing"
+      description: "Symmetric Pauli depolarizing channel: (1-p)rho + (p/3)(X rho X + Y rho Y + Z rho Z)"
+    - name: "amplitude_damping"
+      description: "Energy relaxation channel modeling T1 decay to ground state"
+    - name: "phase_damping"
+      description: "Pure dephasing channel modeling T2 loss of quantum coherence"
+  simulation_modes:
+    - "exact_density_matrix"
+    - "finite_shot_sampling"
+  sample_shots: 1024

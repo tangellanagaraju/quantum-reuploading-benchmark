@@ -1,0 +1,9 @@
+parameter,value
+protocol_version,3.1-phase13c
+seeds_n10,"[42, 123, 2024, 2025, 2026, 7, 13, 99, 256, 512]"
+depolarizing_noise_rates,"[0.000, 0.001, 0.005, 0.010, 0.020, 0.050]"
+extra_noise_channels,"amplitude_damping, phase_damping, bit_flip at [0.005, 0.020, 0.050]"
+training_epochs_batch_lr,"25 epochs, batch_size=16, Adam lr=0.06, patience=8, logit_scale=3.0"
+resource_budget_v3_1,"max_qubits=4, max_depth=35, max_cnot=24, max_total_gates=100, max_params=80"
+objective_penalties,"lambda_g=0.15, lambda_d=0.10, lambda_r=0.20"
+held_out_test_split,LOCKED (test_split_accessed=False)

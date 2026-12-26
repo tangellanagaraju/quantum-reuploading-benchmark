@@ -1,0 +1,79 @@
+# Phase 6 Adaptive Pilot Experiments Configuration
+# Project: Noise-Aware Adaptive Data Re-Uploading in HQNNs
+# Researcher: Tangella Nagaraju
+
+pilot_datasets:
+  - name: "breast_cancer"
+    input_dim: 4
+    n_qubits: 4
+    n_samples: 569
+    n_classes: 2
+
+  - name: "moons"
+    input_dim: 2
+    n_qubits: 2
+    n_samples: 200
+    n_classes: 2
+
+random_seeds:
+  smoke_test: 42
+  pilot_suite: [42, 123, 2024, 2025, 2026]
+
+noise_environments:
+  channels: ["depolarizing", "amplitude_damping", "phase_damping"]
+  rates: [0.0, 0.001, 0.005, 0.010, 0.020]
+
+training_hyperparameters:
+  epochs: 25
+  batch_size: 16
+  learning_rate: 0.05
+  optimizer: "adam"
+  loss_function: "binary_cross_entropy"
+
+ablation_variants:
+  - id: "full_na_adr_hqnn"
+    description: "Full proposed architecture (Adaptive depth, noise scaling, CNOT pruning, ensemble Z)"
+    adaptive_depth: true
+    noise_aware_scaling: true
+    cnot_pruning: true
+    ensemble_readout: true
+
+  - id: "no_adaptive_depth"
+    description: "Fixed depth L=4 regardless of noise regime"
+    adaptive_depth: false
+    fixed_depth: 4
+    noise_aware_scaling: true
+    cnot_pruning: true
+    ensemble_readout: true
+
+  - id: "no_noise_awareness"
+    description: "No angle scaling (alpha=1.0) under physical noise"
+    adaptive_depth: true
+    noise_aware_scaling: false
+    cnot_pruning: true
+    ensemble_readout: true
+
+  - id: "no_resource_penalties"
+    description: "Controller selects without gate or depth penalties (lambda_g=0, lambda_d=0)"
+    adaptive_depth: true
+    noise_aware_scaling: true
+    cnot_pruning: true
+    ensemble_readout: true
+    lambda_g: 0.0
+    lambda_d: 0.0
+
+  - id: "no_entanglement"
+    description: "Separable circuit across all noise rates (0 CNOTs)"
+    adaptive_depth: true
+    noise_aware_scaling: true
+    cnot_pruning: true
+    force_separable: true
+    ensemble_readout: true
+
+  - id: "forced_entanglement"
+    description: "Forced CNOT chains even in severe noise regime (p >= 0.02)"
+    adaptive_depth: true
+    noise_aware_scaling: true
+    cnot_pruning: false
+    force_entanglement: true
+    ensemble_readout: true

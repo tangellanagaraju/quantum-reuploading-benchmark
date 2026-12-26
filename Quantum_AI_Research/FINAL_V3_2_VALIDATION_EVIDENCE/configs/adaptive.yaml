@@ -1,0 +1,13 @@
+# Adaptive Hybrid Quantum-Classical Architecture Configuration (Design in Phase 11)
+# Status: Specification template only — do not implement before Phase 5-6 literature validation.
+experiment:
+  name: adaptive_reuploading_benchmark
+  status: pending_literature_and_pilot_validation
+
+constraints:
+  candidate_depths: [1, 2, 4, 6]
+  resource_metrics:
+    - two_qubit_gate_count
+    - circuit_depth
+    - measurement_shots
+

@@ -1,0 +1,24 @@
+[project]
+name = "quantum-ai-research"
+version = "0.1.0"
+description = "Noise-Aware Adaptive Data Re-Uploading in Hybrid Quantum-Classical Neural Networks: A Resource-Constrained Benchmarking Study"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Tangella Nagaraju" }
+]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+src = ["src", "scripts", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501", "B023", "W291", "W293"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"
+

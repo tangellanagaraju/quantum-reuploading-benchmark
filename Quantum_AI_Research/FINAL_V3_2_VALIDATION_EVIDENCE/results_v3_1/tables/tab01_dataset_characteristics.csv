@@ -1,0 +1,4 @@
+dataset,source,n_samples,raw_features,n_qubits,train_val_test,independence
+breast_cancer,sklearn.datasets.load_breast_cancer,569,30,4,341 / 114 / 114,repeated_holdout_dependent
+moons,"make_moons(n=200, noise=0.15, random_state=seed)",200,2,2,120 / 40 / 40,independent_synthetic
+circles,"make_circles(n=200, noise=0.10, factor=0.5, random_state=seed)",200,2,2,120 / 40 / 40,independent_synthetic

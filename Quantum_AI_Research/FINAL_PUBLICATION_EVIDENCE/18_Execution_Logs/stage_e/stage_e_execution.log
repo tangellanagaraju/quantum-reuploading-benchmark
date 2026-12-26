@@ -1,0 +1,71 @@
+[2026-12-03 12:53:23] ========================================================================
+[2026-12-03 12:53:23] STAGE E HELD-OUT TEST EVALUATION STARTED (workers=3, 480 frozen ckpts)
+[2026-12-03 12:53:23] ========================================================================
+[2026-12-03 12:53:23] [E1/4] Evaluating all 350 Stage A classical Pipeline models on X_test...
+[2026-12-03 12:56:07] [E1 COMPLETE] Saved 350 rows to FINAL_CLASSICAL_BASELINE_RESULTS.csv | Stage A val match max_delta=0.000e+00
+[2026-12-03 12:56:07] [E2/4] Evaluating all 480 frozen quantum checkpoints across 6 depol + 9 extra channels...
+[2026-12-03 13:05:45]   [E2 01/40] DONE qtest banknote_authentication s=123 in 525.9s | preds=48600 | CPU=49.2% RAM=12.09/15.87GB
+[2026-12-03 13:05:46]   [E2 02/40] DONE qtest banknote_authentication s=42 in 527.1s | preds=48600 | CPU=64.8% RAM=12.08/15.87GB
+[2026-12-03 13:05:47]   [E2 03/40] DONE qtest banknote_authentication s=2024 in 527.1s | preds=48600 | CPU=57.1% RAM=12.07/15.87GB
+[2026-12-03 13:14:30]   [E2 04/40] DONE qtest banknote_authentication s=2026 in 523.9s | preds=48600 | CPU=48.7% RAM=11.98/15.87GB
+[2026-12-03 13:14:31]   [E2 05/40] DONE qtest banknote_authentication s=2025 in 525.7s | preds=48600 | CPU=72.5% RAM=11.99/15.87GB
+[2026-12-03 13:14:33]   [E2 06/40] DONE qtest banknote_authentication s=7 in 525.7s | preds=48600 | CPU=58.1% RAM=11.99/15.87GB
+[2026-12-03 13:22:59]   [E2 07/40] DONE qtest banknote_authentication s=13 in 508.2s | preds=48600 | CPU=49.6% RAM=12.27/15.87GB
+[2026-12-03 13:22:59]   [E2 08/40] DONE qtest banknote_authentication s=99 in 508.1s | preds=48600 | CPU=49.1% RAM=12.26/15.87GB
+[2026-12-03 13:23:01]   [E2 09/40] DONE qtest banknote_authentication s=256 in 508.0s | preds=48600 | CPU=68.9% RAM=12.26/15.87GB
+[2026-12-03 13:23:25]   [E2 10/40] DONE qtest moons s=42 in 25.3s | preds=7200 | CPU=67.1% RAM=12.31/15.87GB
+[2026-12-03 13:23:25]   [E2 11/40] DONE qtest moons s=123 in 24.8s | preds=7200 | CPU=48.1% RAM=12.31/15.87GB
+[2026-12-03 13:23:46]   [E2 12/40] DONE qtest moons s=2024 in 21.3s | preds=7200 | CPU=55.7% RAM=12.43/15.87GB
+[2026-12-03 13:23:47]   [E2 13/40] DONE qtest moons s=2025 in 21.5s | preds=7200 | CPU=63.0% RAM=12.38/15.87GB
+[2026-12-03 13:24:06]   [E2 14/40] DONE qtest moons s=2026 in 20.6s | preds=7200 | CPU=52.1% RAM=12.33/15.87GB
+[2026-12-03 13:24:08]   [E2 15/40] DONE qtest moons s=7 in 20.5s | preds=7200 | CPU=62.7% RAM=12.29/15.87GB
+[2026-12-03 13:24:26]   [E2 16/40] DONE qtest moons s=13 in 19.9s | preds=7200 | CPU=49.9% RAM=12.23/15.87GB
+[2026-12-03 13:24:27]   [E2 17/40] DONE qtest moons s=99 in 19.8s | preds=7200 | CPU=61.3% RAM=12.22/15.87GB
+[2026-12-03 13:24:47]   [E2 18/40] DONE qtest moons s=256 in 20.2s | preds=7200 | CPU=53.2% RAM=12.03/15.87GB
+[2026-12-03 13:24:48]   [E2 19/40] DONE qtest moons s=512 in 20.2s | preds=7200 | CPU=62.3% RAM=11.99/15.87GB
+[2026-12-03 13:25:07]   [E2 20/40] DONE qtest circles s=42 in 19.9s | preds=7200 | CPU=49.7% RAM=12.05/15.87GB
+[2026-12-03 13:25:07]   [E2 21/40] DONE qtest circles s=123 in 19.8s | preds=7200 | CPU=49.4% RAM=12.05/15.87GB
+[2026-12-03 13:25:26]   [E2 22/40] DONE qtest circles s=2024 in 19.9s | preds=7200 | CPU=52.4% RAM=11.99/15.87GB
+[2026-12-03 13:25:27]   [E2 23/40] DONE qtest circles s=2025 in 19.7s | preds=7200 | CPU=43.0% RAM=11.99/15.87GB
+[2026-12-03 13:25:46]   [E2 24/40] DONE qtest circles s=2026 in 20.0s | preds=7200 | CPU=50.1% RAM=12.02/15.87GB
+[2026-12-03 13:25:47]   [E2 25/40] DONE qtest circles s=7 in 20.2s | preds=7200 | CPU=64.6% RAM=12.01/15.87GB
+[2026-12-03 13:26:08]   [E2 26/40] DONE qtest circles s=13 in 21.2s | preds=7200 | CPU=54.9% RAM=11.99/15.87GB
+[2026-12-03 13:26:08]   [E2 27/40] DONE qtest circles s=99 in 21.0s | preds=7200 | CPU=51.0% RAM=11.99/15.87GB
+[2026-12-03 13:26:28]   [E2 28/40] DONE qtest circles s=256 in 19.9s | preds=7200 | CPU=50.2% RAM=12.03/15.87GB
+[2026-12-03 13:26:28]   [E2 29/40] DONE qtest circles s=512 in 19.9s | preds=7200 | CPU=48.6% RAM=12.03/15.87GB
+[2026-12-03 13:29:55]   [E2 30/40] DONE qtest breast_cancer s=42 in 207.2s | preds=20520 | CPU=44.4% RAM=11.97/15.87GB
+[2026-12-03 13:29:55]   [E2 31/40] DONE qtest breast_cancer s=123 in 206.8s | preds=20520 | CPU=50.8% RAM=11.97/15.87GB
+[2026-12-03 13:31:16]   [E2 32/40] DONE qtest banknote_authentication s=512 in 497.8s | preds=48600 | CPU=44.6% RAM=12.02/15.87GB
+[2026-12-03 13:33:22]   [E2 33/40] DONE qtest breast_cancer s=2024 in 207.0s | preds=20520 | CPU=44.7% RAM=12.01/15.87GB
+[2026-12-03 13:33:22]   [E2 34/40] DONE qtest breast_cancer s=2025 in 207.1s | preds=20520 | CPU=70.6% RAM=12.01/15.87GB
+[2026-12-03 13:34:44]   [E2 35/40] DONE qtest breast_cancer s=2026 in 207.9s | preds=20520 | CPU=45.4% RAM=11.98/15.87GB
+[2026-12-03 13:36:48]   [E2 36/40] DONE qtest breast_cancer s=13 in 205.8s | preds=20520 | CPU=44.1% RAM=12.07/15.87GB
+[2026-12-03 13:36:48]   [E2 37/40] DONE qtest breast_cancer s=7 in 206.5s | preds=20520 | CPU=61.4% RAM=12.07/15.87GB
+[2026-12-03 13:38:11]   [E2 38/40] DONE qtest breast_cancer s=99 in 206.5s | preds=20520 | CPU=45.6% RAM=12.01/15.87GB
+[2026-12-03 13:40:13]   [E2 39/40] DONE qtest breast_cancer s=256 in 204.6s | preds=20520 | CPU=35.0% RAM=11.89/15.87GB
+[2026-12-03 13:40:13]   [E2 40/40] DONE qtest breast_cancer s=512 in 204.8s | preds=20520 | CPU=23.4% RAM=11.89/15.87GB
+[2026-12-03 13:40:18] [E2 COMPLETE] cand=7200, pol=2640, nc=2160, ab=1680
+[2026-12-03 13:40:18] [E3/4] Running 20-shard Qiskit Aer Hardware-Inspired Test Evaluation (Banknote + Breast Cancer)...
+[2026-12-03 13:41:57]   [E3 01/20] DONE hw_test banknote_authentication s=42 | CPU=50.1% RAM=11.95/15.87GB
+[2026-12-03 13:41:57]   [E3 02/20] DONE hw_test banknote_authentication s=2024 | CPU=85.8% RAM=11.94/15.87GB
+[2026-12-03 13:41:58]   [E3 03/20] DONE hw_test banknote_authentication s=123 | CPU=65.2% RAM=11.94/15.87GB
+[2026-12-03 13:42:57]   [E3 04/20] DONE hw_test banknote_authentication s=2025 | CPU=51.4% RAM=11.97/15.87GB
+[2026-12-03 13:42:58]   [E3 05/20] DONE hw_test banknote_authentication s=2026 | CPU=67.0% RAM=11.96/15.87GB
+[2026-12-03 13:42:58]   [E3 06/20] DONE hw_test banknote_authentication s=7 | CPU=52.5% RAM=11.96/15.87GB
+[2026-12-03 13:43:57]   [E3 07/20] DONE hw_test banknote_authentication s=13 | CPU=51.1% RAM=12.07/15.87GB
+[2026-12-03 13:43:57]   [E3 08/20] DONE hw_test banknote_authentication s=99 | CPU=69.9% RAM=12.06/15.87GB
+[2026-12-03 13:43:58]   [E3 09/20] DONE hw_test banknote_authentication s=256 | CPU=52.5% RAM=12.06/15.87GB
+[2026-12-03 13:44:24]   [E3 10/20] DONE hw_test breast_cancer s=42 | CPU=52.1% RAM=12.03/15.87GB
+[2026-12-03 13:44:25]   [E3 11/20] DONE hw_test breast_cancer s=123 | CPU=70.8% RAM=12.01/15.87GB
+[2026-12-03 13:57:52]   [E3 12/20] DONE hw_test breast_cancer s=2024 | CPU=84.7% RAM=12.37/15.87GB
+[2026-12-03 13:57:58]   [E3 13/20] DONE hw_test breast_cancer s=2025 | CPU=100.0% RAM=12.46/15.87GB
+[2026-12-03 13:58:43]   [E3 14/20] DONE hw_test banknote_authentication s=512 | CPU=100.0% RAM=12.63/15.87GB
+[2026-12-03 13:59:14]   [E3 15/20] DONE hw_test breast_cancer s=2026 | CPU=81.9% RAM=12.62/15.87GB
+[2026-12-03 13:59:15]   [E3 16/20] DONE hw_test breast_cancer s=7 | CPU=70.4% RAM=12.64/15.87GB
+[2026-12-03 13:59:24]   [E3 17/20] DONE hw_test breast_cancer s=13 | CPU=64.6% RAM=12.59/15.87GB
+[2026-12-03 13:59:48]   [E3 18/20] DONE hw_test breast_cancer s=99 | CPU=62.0% RAM=12.39/15.87GB
+[2026-12-03 13:59:51]   [E3 19/20] DONE hw_test breast_cancer s=256 | CPU=72.6% RAM=12.42/15.87GB
+[2026-12-03 14:00:00]   [E3 20/20] DONE hw_test breast_cancer s=512 | CPU=48.2% RAM=12.46/15.87GB
+[2026-12-03 14:00:02] [E3 COMPLETE] Saved 60 hardware-inspired test rows.
+[2026-12-03 14:00:02] [E4/4] Merging all individual test predictions cleanly into FINAL_TEST_PREDICTIONS.csv...
+[2026-12-03 14:00:06] COMPLETED STAGE E IN 66.72 min | predictions=875660 | peak RAM=12.64 GB

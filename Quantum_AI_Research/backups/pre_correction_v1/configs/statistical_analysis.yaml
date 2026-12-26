@@ -1,0 +1,54 @@
+# Statistical Analysis Protocol Configuration (Phase 9)
+protocol_version: "2.0.0-frozen"
+git_commit: "da79153"
+significance_level: 0.05
+confidence_interval: 0.95
+
+primary_metric: "val_macro_f1"
+secondary_metrics:
+  - "val_accuracy"
+  - "val_balanced_accuracy"
+  - "val_mcc"
+  - "cnot_gates"
+  - "infer_time_s"
+
+hypotheses:
+  H1_1:
+    description: "Proposed NA-ADR-HQNN maintains non-inferior predictive performance compared to fixed-depth DRQ (L=4) in noiseless conditions (p=0.0)."
+    test_type: "paired_t_test"
+    models: ["NA_ADR_HQNN", "FixedDRQ_L4"]
+    noise_rate: 0.000
+    alternative: "two-sided"
+
+  H1_2:
+    description: "Proposed NA-ADR-HQNN achieves statistically superior Macro F1 compared to fixed-depth DRQ under moderate physical noise (p=0.010)."
+    test_type: "wilcoxon_signed_rank"
+    models: ["NA_ADR_HQNN", "FixedDRQ_L4"]
+    noise_rate: 0.010
+    alternative: "greater"
+
+  H1_3:
+    description: "Proposed NA-ADR-HQNN achieves statistically superior Macro F1 compared to fixed-depth DRQ under severe physical noise (p>=0.020)."
+    test_type: "paired_t_test"
+    models: ["NA_ADR_HQNN", "FixedDRQ_L4"]
+    noise_rate: 0.020
+    alternative: "greater"
+
+  H2:
+    description: "Proposed NA-ADR-HQNN achieves a significant reduction in two-qubit CNOT gate execution without loss of diagnostic fidelity."
+    test_type: "paired_t_test"
+    models: ["NA_ADR_HQNN", "FixedDRQ_L4"]
+    metric: "cnot_gates"
+    alternative: "less"
+
+multiple_testing:
+  family_1:
+    description: "Primary model pairwise comparisons across noise levels"
+    method: "holm"
+  family_2:
+    description: "Ablation component comparisons"
+    method: "holm"
+
+bootstrap:
+  n_bootstraps: 2000
+  seed: 42

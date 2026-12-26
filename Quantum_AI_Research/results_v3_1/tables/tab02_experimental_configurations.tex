@@ -1,0 +1,17 @@
+% Source Data: configs/revised_protocol_v3_1.yaml
+% Generator: scripts/run_phase13c_analysis_tables_and_figures.py
+% Caption: Frozen Protocol v3.1 configuration summary.
+\begin{tabular}{ll}
+\toprule
+parameter & value \\
+\midrule
+protocol\_version & 3.1-phase13c \\
+seeds\_n10 & [42, 123, 2024, 2025, 2026, 7, 13, 99, 256, 512] \\
+depolarizing\_noise\_rates & [0.000, 0.001, 0.005, 0.010, 0.020, 0.050] \\
+extra\_noise\_channels & amplitude\_damping, phase\_damping, bit\_flip at [0.005, 0.020, 0.050] \\
+training\_epochs\_batch\_lr & 25 epochs, batch\_size=16, Adam lr=0.06, patience=8, logit\_scale=3.0 \\
+resource\_budget\_v3\_1 & max\_qubits=4, max\_depth=35, max\_cnot=24, max\_total\_gates=100, max\_params=80 \\
+objective\_penalties & lambda\_g=0.15, lambda\_d=0.10, lambda\_r=0.20 \\
+held\_out\_test\_split & LOCKED (test\_split\_accessed=False) \\
+\bottomrule
+\end{tabular}

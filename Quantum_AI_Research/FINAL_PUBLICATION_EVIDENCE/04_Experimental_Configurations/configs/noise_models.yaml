@@ -1,0 +1,151 @@
+# configs/noise_models.yaml
+# =========================
+# Phase 7 — Quantum Noise Model Configuration
+# Author: Tangella Nagaraju
+# Project: NA-ADR-HQNN Research
+
+# ---------------------------------------------------------------------------
+# 1. Noise Channel Registry
+# ---------------------------------------------------------------------------
+channels:
+  depolarizing:
+    description: "Symmetric Pauli noise: (1-p)rho + (p/3)(X rho X + Y rho Y + Z rho Z)"
+    kraus_count: 4
+    parameterized_by: ["p"]
+    physical_origin: "Gate calibration errors, stochastic Pauli errors"
+    placement: "After every single-qubit gate; after every CNOT gate on both qubits"
+
+  amplitude_damping:
+    description: "T1 energy relaxation: |1> decays to |0>"
+    kraus_count: 2
+    parameterized_by: ["p"]
+    physical_origin: "Spontaneous emission, energy relaxation"
+    placement: "After every single-qubit gate"
+
+  phase_damping:
+    description: "Pure dephasing: T2 coherence decay without energy loss"
+    kraus_count: 2
+    parameterized_by: ["p"]
+    physical_origin: "Low-frequency noise, charge noise, flux noise"
+    placement: "After every single-qubit gate"
+
+  bit_flip:
+    description: "X-error channel: qubit bit-flip with probability p"
+    kraus_count: 2
+    parameterized_by: ["p"]
+    physical_origin: "Classical bit-flip errors, cosmic ray events"
+    placement: "After every single-qubit gate"
+
+  phase_flip:
+    description: "Z-error channel: phase-flip with probability p"
+    kraus_count: 2
+    parameterized_by: ["p"]
+    physical_origin: "Phase kicks, measurement back-action"
+    placement: "After every single-qubit gate"
+
+  readout_error:
+    description: "Classical SPAM / measurement confusion matrix"
+    parameterized_by: ["p01", "p10"]
+    physical_origin: "Measurement infidelity, state preparation errors"
+    placement: "Applied in post-processing to measurement outcomes"
+
+  combined:
+    description: "Composed channel: Depolarizing + AmplitudeDamping + PhaseDamping"
+    parameterized_by: ["p_dep", "p_amp", "p_phase"]
+    physical_origin: "Realistic multi-mechanism gate noise"
+    placement: "After every single-qubit gate"
+
+  thermal_relaxation:
+    description: "Lindblad thermal relaxation model parameterized by T1, T2, gate_time"
+    parameterized_by: ["t1", "t2", "gate_time"]
+    physical_origin: "IBM transmon qubit thermal decoherence"
+    placement: "After every single-qubit gate"
+    reference_parameters:
+      t1_us: 50.0        # IBM transmon T1 (microseconds)
+      t2_us: 70.0        # IBM transmon T2 (microseconds)
+      single_qubit_gate_time_us: 0.050   # ~50 ns single-qubit gate
+      two_qubit_gate_time_us: 0.300      # ~300 ns CNOT gate
+
+  coherent_rotation:
+    description: "Systematic over/under-rotation error (SU(2) unitary)"
+    parameterized_by: ["epsilon", "axis"]
+    physical_origin: "Miscalibrated pulse amplitude or frequency"
+    placement: "Applied after each parametrized rotation gate"
+
+# ---------------------------------------------------------------------------
+# 2. Standard Noise Rate Grid (Phase 7 Experiments)
+# ---------------------------------------------------------------------------
+noise_rates:
+  primary: [0.0, 0.001, 0.005, 0.010, 0.020, 0.050]
+  stress_test: [0.100]
+  full_grid:  [0.0, 0.001, 0.005, 0.010, 0.020, 0.050, 0.100]
+
+# Default primary channel for benchmarking experiments
+primary_channel: "depolarizing"
+
+# ---------------------------------------------------------------------------
+# 3. Noise Estimation Scenarios (Task 6)
+# ---------------------------------------------------------------------------
+noise_estimation_scenarios:
+  accurate:
+    name: "Accurate Estimate"
+    p_hat_multiplier: 1.0
+    description: "Controller uses exact noise level p̂ = p"
+  underestimate:
+    name: "50% Underestimate"
+    p_hat_multiplier: 0.5
+    description: "Controller uses p̂ = 0.5p (optimistic estimate)"
+  overestimate:
+    name: "2x Overestimate"
+    p_hat_multiplier: 2.0
+    description: "Controller uses p̂ = 2p (conservative estimate)"
+  noisy_estimate:
+    name: "Noisy Estimate"
+    p_hat_multiplier: 1.0
+    additive_noise_std: 0.003
+    description: "Controller uses p̂ = p + ε, ε ~ N(0, 0.003)"
+
+# ---------------------------------------------------------------------------
+# 4. Training/Inference Noise Scenarios A–E (Task 5)
+# ---------------------------------------------------------------------------
+training_inference_scenarios:
+  A:
+    name: "Noiseless Train + Noiseless Inference"
+    train_noise: 0.0
+    infer_noise: 0.0
+    description: "Ideal reference baseline"
+  B:
+    name: "Noiseless Train + Noisy Inference"
+    train_noise: 0.0
+    infer_noise: "variable"
+    description: "Models deployed to noisy hardware without noise-aware training"
+  C:
+    name: "Noise-Aware Train + Matching Noise Inference"
+    train_noise: "matching"
+    infer_noise: "matching"
+    description: "Oracle scenario: exact noise level known at training time"
+  D:
+    name: "Noise-Aware Train + Unseen Noise Inference"
+    train_noise: 0.010
+    infer_noise: "variable"
+    description: "Transfer to unseen noise levels; tests generalization"
+  E:
+    name: "Mixed Noise Distribution Train + Varying Inference"
+    train_noise: "distribution"
+    infer_noise: "variable"
+    description: "Models trained on a distribution of noise levels"
+
+# ---------------------------------------------------------------------------
+# 5. Combined Noise Default Parameters
+# ---------------------------------------------------------------------------
+combined_noise_defaults:
+  p_dep: 0.010
+  p_amp: 0.005
+  p_phase: 0.005
+
+# ---------------------------------------------------------------------------
+# 6. Readout Error Parameters
+# ---------------------------------------------------------------------------
+readout_error_defaults:
+  p01: 0.02   # P(read 1 | state 0) — false positive rate
+  p10: 0.02   # P(read 0 | state 1) — false negative rate

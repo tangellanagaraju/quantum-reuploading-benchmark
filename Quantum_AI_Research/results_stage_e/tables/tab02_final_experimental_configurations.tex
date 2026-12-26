@@ -1,0 +1,16 @@
+% Stage E Verified Publication Table (tab02_final_experimental_configurations)
+% Frozen Protocol v3.2 & Stage E experimental parameters.
+\begin{tabular}{ll}
+\toprule
+parameter & value \\
+\midrule
+Random Seeds (n=10) & 42, 123, 2024, 2025, 2026, 7, 13, 99, 256, 512 \\
+Candidate Depths \& Entanglement & depths=[1,2,4,6], entanglement=[none,linear,circular] (480 ckpts) \\
+Hard Budget Constraints & max\_qubits=4, max\_depth=35, max\_cnot=24, max\_gates=100, max\_params=80 \\
+Frozen Objective Penalties & lambda\_g=0.15, lambda\_d=0.10, lambda\_r=0.20 (unmodified in Stage E) \\
+Depolarizing Noise Grid & [0.000, 0.001, 0.005, 0.010, 0.020, 0.050] \\
+Extra Noise Channels & amplitude\_damping, phase\_damping, bit\_flip at [0.005, 0.020, 0.050] \\
+Classical Pipelines (Stage A) & Fold-local Pipeline + 20 Optuna trials x 5-fold inner CV \\
+Aer Hardware-Inspired Params & T1=50us, T2=70us, 1q=35ns, CX=300ns, p\_cx=0.010, ro=0.015 (NOT live QPU) \\
+\bottomrule
+\end{tabular}

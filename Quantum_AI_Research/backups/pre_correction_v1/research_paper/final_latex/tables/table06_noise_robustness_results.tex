@@ -1,0 +1,68 @@
+% Table 6: Comprehensive Physical Noise Robustness Sweeps
+\begin{tabular}{llrrr}
+\toprule
+Dataset & Model Architecture & Noise Rate p & Val Accuracy & Val Macro F1 \\
+\midrule
+breast_cancer & FixedDRQ_L1 & 0.000000 & 0.530000 & 0.407641 \\
+breast_cancer & FixedDRQ_L1 & 0.001000 & 0.530000 & 0.407641 \\
+breast_cancer & FixedDRQ_L1 & 0.005000 & 0.530000 & 0.407641 \\
+breast_cancer & FixedDRQ_L1 & 0.010000 & 0.530000 & 0.407641 \\
+breast_cancer & FixedDRQ_L1 & 0.020000 & 0.530000 & 0.407641 \\
+breast_cancer & FixedDRQ_L1 & 0.050000 & 0.530000 & 0.407641 \\
+breast_cancer & FixedDRQ_L2 & 0.000000 & 0.490000 & 0.447769 \\
+breast_cancer & FixedDRQ_L2 & 0.001000 & 0.490000 & 0.447769 \\
+breast_cancer & FixedDRQ_L2 & 0.005000 & 0.490000 & 0.447769 \\
+breast_cancer & FixedDRQ_L2 & 0.010000 & 0.490000 & 0.447769 \\
+breast_cancer & FixedDRQ_L2 & 0.020000 & 0.480000 & 0.437343 \\
+breast_cancer & FixedDRQ_L2 & 0.050000 & 0.470000 & 0.419729 \\
+breast_cancer & FixedDRQ_L4 & 0.000000 & 0.390000 & 0.342881 \\
+breast_cancer & FixedDRQ_L4 & 0.001000 & 0.390000 & 0.342881 \\
+breast_cancer & FixedDRQ_L4 & 0.005000 & 0.380000 & 0.327415 \\
+breast_cancer & FixedDRQ_L4 & 0.010000 & 0.380000 & 0.327415 \\
+breast_cancer & FixedDRQ_L4 & 0.020000 & 0.390000 & 0.334858 \\
+breast_cancer & FixedDRQ_L4 & 0.050000 & 0.390000 & 0.334532 \\
+breast_cancer & FixedDRQ_L6 & 0.000000 & 0.450000 & 0.439520 \\
+breast_cancer & FixedDRQ_L6 & 0.001000 & 0.450000 & 0.439520 \\
+breast_cancer & FixedDRQ_L6 & 0.005000 & 0.460000 & 0.450456 \\
+breast_cancer & FixedDRQ_L6 & 0.010000 & 0.460000 & 0.450456 \\
+breast_cancer & FixedDRQ_L6 & 0.020000 & 0.480000 & 0.473173 \\
+breast_cancer & FixedDRQ_L6 & 0.050000 & 0.540000 & 0.528882 \\
+breast_cancer & NoiseUnaware_Adaptive & 0.000000 & 0.700000 & 0.584082 \\
+breast_cancer & NoiseUnaware_Adaptive & 0.001000 & 0.700000 & 0.584082 \\
+breast_cancer & NoiseUnaware_Adaptive & 0.005000 & 0.690000 & 0.568616 \\
+breast_cancer & NoiseUnaware_Adaptive & 0.010000 & 0.690000 & 0.568616 \\
+breast_cancer & NoiseUnaware_Adaptive & 0.020000 & 0.690000 & 0.568616 \\
+breast_cancer & NoiseUnaware_Adaptive & 0.050000 & 0.680000 & 0.562104 \\
+moons & FixedDRQ_L1 & 0.000000 & 0.450000 & 0.391509 \\
+moons & FixedDRQ_L1 & 0.001000 & 0.450000 & 0.391509 \\
+moons & FixedDRQ_L1 & 0.005000 & 0.450000 & 0.391509 \\
+moons & FixedDRQ_L1 & 0.010000 & 0.450000 & 0.391509 \\
+moons & FixedDRQ_L1 & 0.020000 & 0.450000 & 0.391509 \\
+moons & FixedDRQ_L1 & 0.050000 & 0.450000 & 0.391509 \\
+moons & FixedDRQ_L2 & 0.000000 & 0.610000 & 0.605703 \\
+moons & FixedDRQ_L2 & 0.001000 & 0.610000 & 0.605703 \\
+moons & FixedDRQ_L2 & 0.005000 & 0.610000 & 0.605703 \\
+moons & FixedDRQ_L2 & 0.010000 & 0.610000 & 0.605703 \\
+moons & FixedDRQ_L2 & 0.020000 & 0.610000 & 0.605703 \\
+moons & FixedDRQ_L2 & 0.050000 & 0.590000 & 0.583382 \\
+moons & FixedDRQ_L4 & 0.000000 & 0.480000 & 0.461399 \\
+moons & FixedDRQ_L4 & 0.001000 & 0.490000 & 0.471123 \\
+moons & FixedDRQ_L4 & 0.005000 & 0.500000 & 0.481399 \\
+moons & FixedDRQ_L4 & 0.010000 & 0.510000 & 0.491173 \\
+moons & FixedDRQ_L4 & 0.020000 & 0.510000 & 0.491173 \\
+moons & FixedDRQ_L4 & 0.050000 & 0.510000 & 0.491173 \\
+moons & FixedDRQ_L6 & 0.000000 & 0.510000 & 0.484746 \\
+moons & FixedDRQ_L6 & 0.001000 & 0.510000 & 0.484746 \\
+moons & FixedDRQ_L6 & 0.005000 & 0.510000 & 0.484746 \\
+moons & FixedDRQ_L6 & 0.010000 & 0.510000 & 0.484746 \\
+moons & FixedDRQ_L6 & 0.020000 & 0.510000 & 0.484746 \\
+moons & FixedDRQ_L6 & 0.050000 & 0.520000 & 0.498435 \\
+moons & NoiseUnaware_Adaptive & 0.000000 & 0.680000 & 0.676243 \\
+moons & NoiseUnaware_Adaptive & 0.001000 & 0.680000 & 0.676243 \\
+moons & NoiseUnaware_Adaptive & 0.005000 & 0.680000 & 0.676243 \\
+moons & NoiseUnaware_Adaptive & 0.010000 & 0.680000 & 0.676243 \\
+moons & NoiseUnaware_Adaptive & 0.020000 & 0.680000 & 0.676243 \\
+moons & NoiseUnaware_Adaptive & 0.050000 & 0.680000 & 0.675502 \\
+\bottomrule
+\end{tabular}
+

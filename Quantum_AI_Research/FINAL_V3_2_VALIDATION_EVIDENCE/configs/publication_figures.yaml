@@ -1,0 +1,55 @@
+# Publication Figures Configuration (Phase 9)
+style:
+  font_family: "serif"
+  font_size: 10
+  dpi: 300
+  export_formats: ["png", "svg", "pdf"]
+  colorblind_palette:
+    proposed: "#1f77b4"
+    fixed_l4: "#d62728"
+    fixed_l2: "#ff7f0e"
+    vqc: "#2ca02c"
+    classical_mlp: "#9467bd"
+    classical_svm: "#8c564b"
+
+figures:
+  fig1_system_architecture:
+    title: "End-to-End System Architecture of NA-ADR-HQNN"
+  fig2_controller_flowchart:
+    title: "Noise-Aware Adaptive Controller Decision Logic"
+  fig3_quantum_circuit_schematic:
+    title: "Parameterized Data Re-Uploading Quantum Circuit"
+  fig4_classical_vs_quantum:
+    title: "Validation Macro F1 Performance: Classical vs Quantum Baselines"
+  fig5_proposed_vs_fixed_baselines:
+    title: "Proposed NA-ADR-HQNN vs Fixed-Depth Quantum Baselines"
+  fig6_f1_vs_quantum_noise:
+    title: "Macro F1 Resilience Across Physical Kraus Depolarizing Noise"
+  fig7_depth_vs_noise:
+    title: "Adaptive Encoding Layer Selection L*(p) Across Noise Regimes"
+  fig8_cnot_gate_savings:
+    title: "Two-Qubit CNOT Gate Overhead and Resource Savings"
+  fig9_circuit_depth_scaling:
+    title: "Total Circuit Depth Comparison Across Models"
+  fig10_ablation_breakdown:
+    title: "12-Variant Systematic Ablation Suite Impact on Macro F1"
+  fig11_pareto_frontiers:
+    title: "Multi-Objective Pareto Frontiers (Macro F1 vs CNOT Count)"
+  fig12_noise_robustness_radar:
+    title: "Multi-Channel Noise Robustness Profile"
+  fig13_shot_convergence:
+    title: "Finite Measurement Shot Convergence Analysis"
+  fig14_scalability_latency:
+    title: "Computational Latency Scalability Across Qubits and Samples"
+  fig15_training_convergence:
+    title: "Hybrid Quantum-Classical Optimization Loss Curves"
+  fig16_forest_plot_differences:
+    title: "Paired Performance Difference Forest Plot (95% CI)"
+  fig17_effect_size_comparison:
+    title: "Standardized Effect Sizes (Cohen's dz) Across Noise Levels"
+  fig18_statistical_heatmap:
+    title: "Holm-Adjusted Pairwise P-Value Matrix"
+  fig19_computational_resource_cost:
+    title: "Computational Memory and Wall-Clock Cost Breakdown"
+  fig20_noise_uncertainty:
+    title: "Robustness Under Noise Estimation Uncertainty"

@@ -1,0 +1,5 @@
+dataset,source,raw_rows,dedup_rows,raw_features,n_qubits,train,val,test,regime,historical_exposure
+banknote_authentication,UCI ID 267 (CC BY 4.0),1372,1348,4,4,808,270,270,untouched_fixed_corpus_repeated_holdout,Zero
+moons,sklearn.datasets.make_moons,200,200,2,2,120,40,40,confirmatory_independent_synthetic,Zero (0/60)
+circles,sklearn.datasets.make_circles,200,200,2,2,120,40,40,confirmatory_independent_synthetic,Zero test overlap (0/60)
+breast_cancer,sklearn.datasets.load_breast_cancer,569,569,30,4,341,114,114,exploratory_historical_fixed_corpus,seed=42: 50/114 (43.86%); others: 13-25/114

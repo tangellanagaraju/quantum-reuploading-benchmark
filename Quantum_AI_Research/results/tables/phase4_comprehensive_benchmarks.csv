@@ -1,0 +1,76 @@
+dataset,model,noise_channel,p_noise,accuracy,balanced_accuracy,f1_score,total_gates,two_qubit_gates,n_params,train_time_s
+breast_cancer,Classical MLP,none,0.0,0.9298,0.9253,0.9437,0,0,37,0.36
+breast_cancer,Classical SVM-RBF,none,0.0,0.9561,0.9556,0.9645,0,0,72,0.003
+breast_cancer,Classical MLP,none,0.005,0.9298,0.9253,0.9437,0,0,37,0.36
+breast_cancer,Classical SVM-RBF,none,0.005,0.9561,0.9556,0.9645,0,0,72,0.003
+breast_cancer,Classical MLP,none,0.01,0.9298,0.9253,0.9437,0,0,37,0.36
+breast_cancer,Classical SVM-RBF,none,0.01,0.9561,0.9556,0.9645,0,0,72,0.003
+breast_cancer,Classical MLP,none,0.02,0.9298,0.9253,0.9437,0,0,37,0.36
+breast_cancer,Classical SVM-RBF,none,0.02,0.9561,0.9556,0.9645,0,0,72,0.003
+breast_cancer,Classical MLP,none,0.05,0.9298,0.9253,0.9437,0,0,37,0.36
+breast_cancer,Classical SVM-RBF,none,0.05,0.9561,0.9556,0.9645,0,0,72,0.003
+breast_cancer,Standard VQC,depolarizing,0.0,0.9298,0.9161,0.9452,32,8,24,38.29
+breast_cancer,Fixed DRQ (L=4),depolarizing,0.0,0.7368,0.7108,0.7945,64,16,48,68.07
+breast_cancer,Proposed AdaptiveDRQ,depolarizing,0.0,0.9386,0.9324,0.951,64,16,48,70.96
+breast_cancer,Standard VQC,depolarizing,0.005,0.9298,0.9161,0.9452,32,8,24,38.29
+breast_cancer,Fixed DRQ (L=4),depolarizing,0.005,0.7105,0.6851,0.7724,64,16,48,68.07
+breast_cancer,Proposed AdaptiveDRQ,depolarizing,0.005,0.693,0.6205,0.7879,32,8,24,39.33
+breast_cancer,Standard VQC,depolarizing,0.01,0.9298,0.9161,0.9452,32,8,24,38.29
+breast_cancer,Fixed DRQ (L=4),depolarizing,0.01,0.7105,0.6851,0.7724,64,16,48,68.07
+breast_cancer,Proposed AdaptiveDRQ,depolarizing,0.01,0.7018,0.6322,0.7927,32,8,24,39.33
+breast_cancer,Standard VQC,depolarizing,0.02,0.9298,0.9161,0.9452,32,8,24,38.29
+breast_cancer,Fixed DRQ (L=4),depolarizing,0.02,0.7105,0.6851,0.7724,64,16,48,68.07
+breast_cancer,Proposed AdaptiveDRQ,depolarizing,0.02,0.7193,0.6371,0.8118,12,0,12,19.98
+breast_cancer,Standard VQC,depolarizing,0.05,0.9386,0.9278,0.9517,32,8,24,38.29
+breast_cancer,Fixed DRQ (L=4),depolarizing,0.05,0.7193,0.6921,0.7808,64,16,48,68.07
+breast_cancer,Proposed AdaptiveDRQ,depolarizing,0.05,0.7105,0.6255,0.807,12,0,12,19.98
+moons,Classical MLP,none,0.0,0.8167,0.8167,0.8,0,0,37,0.274
+moons,Classical SVM-RBF,none,0.0,0.9333,0.9333,0.9333,0,0,44,0.007
+moons,Classical MLP,none,0.005,0.8167,0.8167,0.8,0,0,37,0.274
+moons,Classical SVM-RBF,none,0.005,0.9333,0.9333,0.9333,0,0,44,0.007
+moons,Classical MLP,none,0.01,0.8167,0.8167,0.8,0,0,37,0.274
+moons,Classical SVM-RBF,none,0.01,0.9333,0.9333,0.9333,0,0,44,0.007
+moons,Classical MLP,none,0.02,0.8167,0.8167,0.8,0,0,37,0.274
+moons,Classical SVM-RBF,none,0.02,0.9333,0.9333,0.9333,0,0,44,0.007
+moons,Classical MLP,none,0.05,0.8167,0.8167,0.8,0,0,37,0.274
+moons,Classical SVM-RBF,none,0.05,0.9333,0.9333,0.9333,0,0,44,0.007
+moons,Standard VQC,depolarizing,0.0,0.7333,0.7333,0.7143,16,4,12,17.8
+moons,Fixed DRQ (L=4),depolarizing,0.0,0.8667,0.8667,0.8667,32,8,24,34.06
+moons,Proposed AdaptiveDRQ,depolarizing,0.0,0.8667,0.8667,0.8462,32,8,24,36.45
+moons,Standard VQC,depolarizing,0.005,0.7333,0.7333,0.7143,16,4,12,17.8
+moons,Fixed DRQ (L=4),depolarizing,0.005,0.8833,0.8833,0.8852,32,8,24,34.06
+moons,Proposed AdaptiveDRQ,depolarizing,0.005,0.7667,0.7667,0.7667,16,4,12,18.88
+moons,Standard VQC,depolarizing,0.01,0.7333,0.7333,0.7143,16,4,12,17.8
+moons,Fixed DRQ (L=4),depolarizing,0.01,0.8833,0.8833,0.8852,32,8,24,34.06
+moons,Proposed AdaptiveDRQ,depolarizing,0.01,0.7667,0.7667,0.7667,16,4,12,18.88
+moons,Standard VQC,depolarizing,0.02,0.7333,0.7333,0.7143,16,4,12,17.8
+moons,Fixed DRQ (L=4),depolarizing,0.02,0.8833,0.8833,0.8852,32,8,24,34.06
+moons,Proposed AdaptiveDRQ,depolarizing,0.02,0.6333,0.6333,0.6562,6,0,6,10.05
+moons,Standard VQC,depolarizing,0.05,0.7333,0.7333,0.7143,16,4,12,17.8
+moons,Fixed DRQ (L=4),depolarizing,0.05,0.8833,0.8833,0.8852,32,8,24,34.06
+moons,Proposed AdaptiveDRQ,depolarizing,0.05,0.6333,0.6333,0.6562,6,0,6,10.05
+circles,Classical MLP,none,0.0,0.6167,0.6167,0.5965,0,0,37,0.193
+circles,Classical SVM-RBF,none,0.0,0.9833,0.9833,0.9831,0,0,52,0.002
+circles,Classical MLP,none,0.005,0.6167,0.6167,0.5965,0,0,37,0.193
+circles,Classical SVM-RBF,none,0.005,0.9833,0.9833,0.9831,0,0,52,0.002
+circles,Classical MLP,none,0.01,0.6167,0.6167,0.5965,0,0,37,0.193
+circles,Classical SVM-RBF,none,0.01,0.9833,0.9833,0.9831,0,0,52,0.002
+circles,Classical MLP,none,0.02,0.6167,0.6167,0.5965,0,0,37,0.193
+circles,Classical SVM-RBF,none,0.02,0.9833,0.9833,0.9831,0,0,52,0.002
+circles,Classical MLP,none,0.05,0.6167,0.6167,0.5965,0,0,37,0.193
+circles,Classical SVM-RBF,none,0.05,0.9833,0.9833,0.9831,0,0,52,0.002
+circles,Standard VQC,depolarizing,0.0,0.8333,0.8333,0.8571,16,4,12,18.17
+circles,Fixed DRQ (L=4),depolarizing,0.0,0.9167,0.9167,0.9123,32,8,24,39.12
+circles,Proposed AdaptiveDRQ,depolarizing,0.0,0.8333,0.8333,0.8529,32,8,24,35.48
+circles,Standard VQC,depolarizing,0.005,0.8333,0.8333,0.8571,16,4,12,18.17
+circles,Fixed DRQ (L=4),depolarizing,0.005,0.9167,0.9167,0.9123,32,8,24,39.12
+circles,Proposed AdaptiveDRQ,depolarizing,0.005,0.7833,0.7833,0.8219,16,4,12,20.63
+circles,Standard VQC,depolarizing,0.01,0.8333,0.8333,0.8571,16,4,12,18.17
+circles,Fixed DRQ (L=4),depolarizing,0.01,0.9333,0.9333,0.931,32,8,24,39.12
+circles,Proposed AdaptiveDRQ,depolarizing,0.01,0.7833,0.7833,0.8219,16,4,12,20.63
+circles,Standard VQC,depolarizing,0.02,0.8333,0.8333,0.8571,16,4,12,18.17
+circles,Fixed DRQ (L=4),depolarizing,0.02,0.9333,0.9333,0.931,32,8,24,39.12
+circles,Proposed AdaptiveDRQ,depolarizing,0.02,0.9167,0.9167,0.9123,6,0,6,10.68
+circles,Standard VQC,depolarizing,0.05,0.8667,0.8667,0.8824,16,4,12,18.17
+circles,Fixed DRQ (L=4),depolarizing,0.05,0.9333,0.9333,0.9333,32,8,24,39.12
+circles,Proposed AdaptiveDRQ,depolarizing,0.05,0.9333,0.9333,0.931,6,0,6,10.68

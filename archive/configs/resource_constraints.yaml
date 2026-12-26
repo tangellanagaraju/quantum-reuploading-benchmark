@@ -1,0 +1,33 @@
+# Resource Constraints & Penalty Coefficients
+# Project: Noise-Aware Adaptive Data Re-Uploading in HQNNs
+# Researcher: Tangella Nagaraju
+
+hard_constraints:
+  max_qubits: 4
+  max_circuit_depth: 30
+  max_cnot_gates: 18
+  max_total_gates: 80
+  max_trainable_parameters: 60
+
+normalization_constants:
+  D_max: 30.0   # Normalization base for circuit depth
+  G_max: 18.0   # Normalization base for two-qubit CNOT gate count
+  P_max: 60.0   # Normalization base for parameter count
+
+multi_objective_penalties:
+  # J(theta, a) = L_cls + lambda_g * (G_2Q / G_max) + lambda_d * (D / D_max) + lambda_r * L_robust
+  lambda_g: 0.15   # Penalty weight for two-qubit gate count
+  lambda_d: 0.10   # Penalty weight for circuit depth
+  lambda_r: 0.20   # Penalty weight for noise robustness degradation loss
+
+search_space_coefficients:
+  # Bounds explored during sensitivity benchmarking
+  lambda_g_sweep: [0.0, 0.05, 0.15, 0.30]
+  lambda_d_sweep: [0.0, 0.05, 0.10, 0.25]
+  lambda_r_sweep: [0.0, 0.10, 0.20, 0.40]
+
+tie_breaking_order:
+  - "classification_loss"   # Lower is preferred
+  - "cnot_gate_count"       # Lower is preferred
+  - "circuit_depth"         # Lower is preferred
+  - "architecture_id"       # Lexicographic stability

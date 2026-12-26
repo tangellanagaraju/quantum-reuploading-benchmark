@@ -1,0 +1,13 @@
+{
+  "pilot_wall_time_s": 1494.11,
+  "pilot_seeds": 2,
+  "pilot_datasets": 2,
+  "estimated_full_10_seed_3_dataset_time_min": 186.76,
+  "test_split_accessed": false,
+  "classical_rows": 48,
+  "bell_probe_rows": 48,
+  "candidate_rows": 192,
+  "policy_rows": 144,
+  "decision_rows": 80,
+  "hardware_inspired_rows": 6
+}

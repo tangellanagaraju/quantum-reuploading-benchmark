@@ -1,0 +1,6 @@
+reviewer_id,concern_summary,severity,affected_section,action_taken,verification_status
+R1,"Clarify physical coupling map constraints on Eagle r3",Minor,"Section 4, Section 8","Documented linear chain nearest-neighbor graph [[0,1],[1,2],[2,3]] and verified 0 SWAPs",Resolved
+R2,"Distinguish per-input vs per-environment adaptation level",Minor,"Abstract, Section 4","Clarified adaptation is conditioned on hardware noise calibration probe",Resolved
+R3,"Document exact train-validation-test split proportions",Minor,"Section 5","Explicitly documented 60/20/20 stratified partition and sealed test set",Resolved
+R4,"Report multiple comparison corrections for p-values",Minor,"Section 6","Documented Holm-Bonferroni and Benjamini-Hochberg adjusted p-values in Table 9",Resolved
+R5,"Ensure simulation modality is transparently disclosed",Minor,"Abstract, Section 9","Explicitly stated Option B hardware-calibrated simulation based on IBM Eagle r3",Resolved

@@ -1,0 +1,30 @@
+\documentclass[10pt,journal,compsoc]{IEEEtran}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{url}
+
+\begin{document}
+
+\title{Supplementary Materials: Noise-Aware Adaptive Data Re-Uploading in Hybrid Quantum-Classical Neural Networks}
+
+\author{Tangella~Nagaraju}
+
+\maketitle
+
+\section{Extended Mathematical Proofs}
+\subsection{Fourier Spectrum Expansion in Data Re-Uploading}
+Following Schuld et al. (2021), alternating single-qubit rotations $R_Y(\alpha x + \theta)$ with $R_Z(\phi)$ across $L$ layers yields a truncated Fourier series of degree $L$:
+\begin{equation}
+f(x, \boldsymbol{\theta}) = \sum_{\omega=-L}^{L} c_\omega(\boldsymbol{\theta}) e^{i \omega x}
+\end{equation}
+
+\section{Extended Experimental Configurations}
+Table S1 summarizes the comprehensive hyperparameter grid across classical and quantum models.
+All experiments were executed with 5 random seeds: 42, 123, 2024, 2025, 2026.
+
+\end{document}

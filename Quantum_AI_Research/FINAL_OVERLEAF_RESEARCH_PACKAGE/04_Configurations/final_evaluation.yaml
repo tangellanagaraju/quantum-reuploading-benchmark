@@ -1,0 +1,35 @@
+# configs/final_evaluation.yaml
+# ==============================
+# Phase 8 — Final Evaluation & Protocol Freeze Configuration
+# Author: Tangella Nagaraju
+# Project: NA-ADR-HQNN Research
+
+protocol_freeze:
+  status: "FROZEN"
+  freeze_commit: "da79153"
+  frozen_date: "2026-11-30"
+  test_split_access: "LOCKED_UNTIL_USER_APPROVAL"
+
+model_selection_policy:
+  split_used_for_selection: "validation_only"
+  test_labels_accessed: false
+
+evaluation_metrics:
+  - accuracy
+  - balanced_accuracy
+  - macro_f1
+  - precision
+  - recall
+  - roc_auc
+  - matthews_corrcoef
+  - absolute_degradation
+  - relative_degradation
+  - total_gates
+  - cnot_gates
+  - circuit_depth
+  - trainable_parameters
+  - infer_time_s
+
+held_out_datasets:
+  - breast_cancer_test_split (20% held-out, 114 samples)
+  - moons_test_split (20% held-out, 40 samples)

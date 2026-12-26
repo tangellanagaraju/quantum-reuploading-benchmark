@@ -1,0 +1,171 @@
+# configs/ablation_studies.yaml
+# ==============================
+# Phase 8 — Comprehensive 12-Variant Ablation Suite Configuration
+# Author: Tangella Nagaraju
+# Project: NA-ADR-HQNN Research
+
+protocol_version: "2.0.0-frozen"
+freeze_commit: "da79153"
+
+variants:
+  A0:
+    name: "Full_NA_ADR_HQNN"
+    description: "Full proposed model with adaptive depth L*(p), dynamic entanglement pruning, angle contraction alpha(p), and multi-objective loss"
+    adaptive_depth: true
+    noise_aware: true
+    lambda_g: 0.15
+    lambda_d: 0.10
+    lambda_r: 0.20
+    entanglement: "dynamic"
+    reuploading: true
+    feature_transform: true
+    noise_aware_training: true
+    is_classical: false
+
+  A1:
+    name: "No_Adaptive_Depth_Fixed_L4"
+    description: "Static deep circuit L=4 without adaptive depth pruning"
+    adaptive_depth: false
+    fixed_depth: 4
+    noise_aware: false
+    lambda_g: 0.0
+    lambda_d: 0.0
+    lambda_r: 0.0
+    entanglement: "linear"
+    reuploading: true
+    feature_transform: true
+    noise_aware_training: false
+    is_classical: false
+
+  A2:
+    name: "No_Noise_Awareness"
+    description: "Adaptive depth selected purely on noiseless validation accuracy without noise rate input"
+    adaptive_depth: true
+    noise_aware: false
+    lambda_g: 0.15
+    lambda_d: 0.10
+    lambda_r: 0.0
+    entanglement: "linear"
+    reuploading: true
+    feature_transform: true
+    noise_aware_training: false
+    is_classical: false
+
+  A3:
+    name: "No_Gate_Penalty_lambda_g_0"
+    description: "Multi-objective controller with lambda_g = 0.0 (ignores two-qubit CNOT gate count)"
+    adaptive_depth: true
+    noise_aware: true
+    lambda_g: 0.00
+    lambda_d: 0.10
+    lambda_r: 0.20
+    entanglement: "linear"
+    reuploading: true
+    feature_transform: true
+    noise_aware_training: true
+    is_classical: false
+
+  A4:
+    name: "No_Depth_Penalty_lambda_d_0"
+    description: "Multi-objective controller with lambda_d = 0.0 (ignores logical circuit depth)"
+    adaptive_depth: true
+    noise_aware: true
+    lambda_g: 0.15
+    lambda_d: 0.00
+    lambda_r: 0.20
+    entanglement: "linear"
+    reuploading: true
+    feature_transform: true
+    noise_aware_training: true
+    is_classical: false
+
+  A5:
+    name: "No_Robustness_Loss_lambda_r_0"
+    description: "Multi-objective controller with lambda_r = 0.0 (ignores relative performance degradation)"
+    adaptive_depth: true
+    noise_aware: true
+    lambda_g: 0.15
+    lambda_d: 0.10
+    lambda_r: 0.00
+    entanglement: "linear"
+    reuploading: true
+    feature_transform: true
+    noise_aware_training: true
+    is_classical: false
+
+  A6:
+    name: "No_Entanglement"
+    description: "Zero entangling CNOT gates across all layers (E = 'none')"
+    adaptive_depth: true
+    noise_aware: true
+    lambda_g: 0.15
+    lambda_d: 0.10
+    lambda_r: 0.20
+    entanglement: "none"
+    reuploading: true
+    feature_transform: true
+    noise_aware_training: true
+    is_classical: false
+
+  A7:
+    name: "No_Data_Reuploading_Single_Encoding"
+    description: "Data encoding applied solely at layer 0; subsequent layers contain variational rotations only"
+    adaptive_depth: true
+    noise_aware: true
+    lambda_g: 0.15
+    lambda_d: 0.10
+    lambda_r: 0.20
+    entanglement: "linear"
+    reuploading: false
+    feature_transform: true
+    noise_aware_training: true
+    is_classical: false
+
+  A8:
+    name: "No_Classical_Feature_Transformation"
+    description: "Raw unscaled features passed directly to quantum rotation angles without PCA / MinMaxScaler [0, pi]"
+    adaptive_depth: true
+    noise_aware: true
+    lambda_g: 0.15
+    lambda_d: 0.10
+    lambda_r: 0.20
+    entanglement: "linear"
+    reuploading: true
+    feature_transform: false
+    noise_aware_training: true
+    is_classical: false
+
+  A9:
+    name: "No_Noise_Aware_Training"
+    description: "Model trained in clean environment and evaluated under noise without angle contraction alpha(p)"
+    adaptive_depth: true
+    noise_aware: true
+    lambda_g: 0.15
+    lambda_d: 0.10
+    lambda_r: 0.20
+    entanglement: "linear"
+    reuploading: true
+    feature_transform: true
+    noise_aware_training: false
+    is_classical: false
+
+  A10:
+    name: "Replace_With_Classical_NN"
+    description: "Quantum layers replaced with parameter-matched classical neural network"
+    is_classical: true
+    trainable_params: 25
+
+  A11:
+    name: "Conventional_Fixed_Depth_L2"
+    description: "Replace adaptive selection with conventional static shallow circuit L=2"
+    adaptive_depth: false
+    fixed_depth: 2
+    noise_aware: false
+    lambda_g: 0.0
+    lambda_d: 0.0
+    lambda_r: 0.0
+    entanglement: "linear"
+    reuploading: true
+    feature_transform: true
+    noise_aware_training: false
+    is_classical: false

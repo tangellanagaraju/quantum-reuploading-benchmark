@@ -1,0 +1,38 @@
+{
+  "robustness": {
+    "breast_cancer_seed42": {
+      "best_L_unaware": 1
+    },
+    "breast_cancer_seed123": {
+      "best_L_unaware": 2
+    },
+    "breast_cancer_seed2024": {
+      "best_L_unaware": 6
+    },
+    "breast_cancer_seed2025": {
+      "best_L_unaware": 1
+    },
+    "breast_cancer_seed2026": {
+      "best_L_unaware": 4
+    },
+    "moons_seed42": {
+      "best_L_unaware": 2
+    },
+    "moons_seed123": {
+      "best_L_unaware": 4
+    },
+    "moons_seed2024": {
+      "best_L_unaware": 2
+    },
+    "moons_seed2025": {
+      "best_L_unaware": 2
+    },
+    "moons_seed2026": {
+      "best_L_unaware": 6
+    }
+  },
+  "scenario_count": 48,
+  "robustness_count": 300,
+  "entanglement_count": 36,
+  "uncertainty_count": 36
+}

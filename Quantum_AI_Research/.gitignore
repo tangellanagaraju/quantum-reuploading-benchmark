@@ -1,0 +1,57 @@
+# Python & Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Jupyter & IPython
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Testing, Linting & Caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+results/logs/.mplconfig/
+results/.matplotlib/
+
+# Experiment Outputs & Large Artifacts (keep folder structure)
+results/raw/*
+!results/raw/.gitkeep
+results/checkpoints/*
+!results/checkpoints/.gitkeep
+results/logs/*
+!results/logs/.gitkeep
+
+# Data & Downloaded Literature PDFs (avoid committing copyrighted PDFs or large raw dumps)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+literature_review/papers/*.pdf
+
+# Secrets & Environment Variables
+.env
+.env.*
+*.key
+*.pem
+*credentials*
+*secret*
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+

@@ -1,0 +1,428 @@
+========================================================================
+PHASE 13C — FULL v3.1 BENCHMARK (workers=3, Option B, TEST LOCKED)
+========================================================================
+
+[1/4] Running Bell-State Probe Grid (72 configs)...
+  Saved 72 Bell probe rows.
+
+[2/4] Launching 30 (dataset, seed) validation jobs...
+    [breast_cancer s=2024 REUSE] L1_none     F1=0.860 loss=0.394 t=41.8s
+    [breast_cancer s=2024 REUSE] L1_linear   F1=0.851 loss=0.394 t=21.4s
+    [breast_cancer s=2024 REUSE] L1_circular F1=0.871 loss=0.397 t=31.5s
+    [breast_cancer s=123 REUSE] L1_none     F1=0.932 loss=0.318 t=42.6s
+    [breast_cancer s=2024 REUSE] L2_none     F1=0.865 loss=0.277 t=62.1s
+    [breast_cancer s=123 REUSE] L1_linear   F1=0.932 loss=0.319 t=31.2s
+    [breast_cancer s=2024 REUSE] L2_linear   F1=0.876 loss=0.251 t=70.3s
+    [breast_cancer s=123 REUSE] L1_circular F1=0.900 loss=0.341 t=29.5s
+    [breast_cancer s=2024 REUSE] L2_circular F1=0.923 loss=0.297 t=69.8s
+    [breast_cancer s=123 REUSE] L2_none     F1=0.972 loss=0.161 t=32.3s
+    [breast_cancer s=42 REUSE] L1_none     F1=0.942 loss=0.331 t=30.4s
+    [breast_cancer s=2024 REUSE] L4_none     F1=0.876 loss=0.272 t=167.1s
+    [breast_cancer s=123 REUSE] L2_linear   F1=0.952 loss=0.189 t=36.5s
+    [breast_cancer s=42 REUSE] L1_linear   F1=0.923 loss=0.333 t=35.6s
+    [breast_cancer s=2024 REUSE] L4_linear   F1=0.943 loss=0.215 t=104.0s
+    [breast_cancer s=42 REUSE] L1_circular F1=0.923 loss=0.333 t=17.6s
+    [breast_cancer s=123 REUSE] L2_circular F1=0.942 loss=0.201 t=92.6s
+    [breast_cancer s=42 REUSE] L2_none     F1=0.942 loss=0.180 t=31.8s
+    [breast_cancer s=2024 REUSE] L4_circular F1=0.933 loss=0.263 t=165.4s
+    [breast_cancer s=123 REUSE] L4_none     F1=0.962 loss=0.157 t=158.6s
+    [breast_cancer s=42 REUSE] L2_linear   F1=0.942 loss=0.177 t=62.2s
+    [breast_cancer s=2024 REUSE] L6_none     F1=0.876 loss=0.271 t=105.2s
+    [breast_cancer s=123 REUSE] L4_linear   F1=0.952 loss=0.145 t=127.5s
+    [breast_cancer s=42 REUSE] L2_circular F1=0.953 loss=0.190 t=55.8s
+    [breast_cancer s=123 REUSE] L4_circular F1=0.971 loss=0.179 t=158.8s
+    [breast_cancer s=2024 REUSE] L6_linear   F1=0.943 loss=0.222 t=4764.0s
+    [breast_cancer s=42 REUSE] L4_none     F1=0.934 loss=0.173 t=71.8s
+    [breast_cancer s=123 REUSE] L6_none     F1=0.962 loss=0.157 t=176.5s
+    [breast_cancer s=2024 REUSE] L6_circular F1=0.914 loss=0.260 t=204.9s
+    [breast_cancer s=42 REUSE] L4_linear   F1=0.971 loss=0.147 t=186.3s
+    [breast_cancer s=123 REUSE] L6_linear   F1=0.981 loss=0.144 t=4769.8s
+    [breast_cancer s=42 REUSE] L4_circular F1=0.942 loss=0.220 t=142.2s
+    [breast_cancer s=42 REUSE] L6_none     F1=0.925 loss=0.172 t=92.3s
+    [breast_cancer s=123 REUSE] L6_circular F1=0.971 loss=0.199 t=172.3s
+    [breast_cancer s=42 REUSE] L6_linear   F1=0.971 loss=0.152 t=4686.4s
+    [breast_cancer s=42 REUSE] L6_circular F1=0.972 loss=0.199 t=285.5s
+  [01/30] DONE breast_cancer seed=2024 in 293.1s (elapsed=5.5 min)
+  [02/30] DONE breast_cancer seed=123 in 293.3s (elapsed=5.5 min)
+  [03/30] DONE breast_cancer seed=42 in 296.0s (elapsed=5.5 min)
+    [breast_cancer s=2025 REUSE] L1_none     F1=0.842 loss=0.388 t=0.0s
+    [breast_cancer s=2026 REUSE] L1_none     F1=0.860 loss=0.382 t=0.0s
+    [breast_cancer s=2025 REUSE] L1_linear   F1=0.865 loss=0.386 t=0.0s
+    [breast_cancer s=2025 REUSE] L1_circular F1=0.865 loss=0.391 t=0.0s
+    [breast_cancer s=2026 REUSE] L1_linear   F1=0.860 loss=0.380 t=0.0s
+    [breast_cancer s=2026 REUSE] L1_circular F1=0.860 loss=0.401 t=0.0s
+    [breast_cancer s=2025 REUSE] L2_none     F1=0.868 loss=0.256 t=0.0s
+    [breast_cancer s=2026 REUSE] L2_none     F1=0.915 loss=0.239 t=0.0s
+    [breast_cancer s=2025 REUSE] L2_linear   F1=0.893 loss=0.226 t=0.0s
+    [breast_cancer s=2026 REUSE] L2_linear   F1=0.922 loss=0.262 t=0.0s
+    [breast_cancer s=2025 REUSE] L2_circular F1=0.922 loss=0.285 t=0.0s
+    [breast_cancer s=2026 REUSE] L2_circular F1=0.932 loss=0.297 t=0.0s
+    [breast_cancer s=2025 REUSE] L4_none     F1=0.886 loss=0.246 t=0.0s
+    [breast_cancer s=2026 REUSE] L4_none     F1=0.915 loss=0.230 t=0.0s
+    [breast_cancer s=2025 REUSE] L4_linear   F1=0.903 loss=0.229 t=0.0s
+    [breast_cancer s=2026 REUSE] L4_linear   F1=0.925 loss=0.214 t=0.0s
+    [breast_cancer s=2025 REUSE] L4_circular F1=0.952 loss=0.224 t=0.0s
+    [breast_cancer s=2026 REUSE] L4_circular F1=0.923 loss=0.256 t=0.0s
+    [breast_cancer s=2025 REUSE] L6_none     F1=0.868 loss=0.248 t=0.0s
+    [breast_cancer s=7 REUSE] L1_none     F1=0.893 loss=0.376 t=0.0s
+    [breast_cancer s=7 REUSE] L1_linear   F1=0.893 loss=0.376 t=0.0s
+    [breast_cancer s=7 REUSE] L1_circular F1=0.893 loss=0.383 t=0.0s
+    [breast_cancer s=7 REUSE] L2_none     F1=0.905 loss=0.274 t=0.0s
+    [breast_cancer s=7 REUSE] L2_linear   F1=0.933 loss=0.195 t=0.0s
+    [breast_cancer s=7 REUSE] L2_circular F1=0.914 loss=0.295 t=0.0s
+    [breast_cancer s=7 REUSE] L4_none     F1=0.925 loss=0.233 t=0.0s
+    [breast_cancer s=7 REUSE] L4_linear   F1=0.934 loss=0.179 t=0.0s
+    [breast_cancer s=7 REUSE] L4_circular F1=0.904 loss=0.254 t=0.0s
+    [breast_cancer s=2026 FRESH] L6_none     F1=0.906 loss=0.232 t=117.8s
+    [breast_cancer s=7 FRESH] L6_none     F1=0.934 loss=0.220 t=117.6s
+    [breast_cancer s=2025 FRESH] L6_linear   F1=0.933 loss=0.216 t=162.8s
+    [breast_cancer s=7 FRESH] L6_linear   F1=0.905 loss=0.190 t=118.1s
+    [breast_cancer s=2026 FRESH] L6_linear   F1=0.943 loss=0.203 t=156.6s
+    [breast_cancer s=2025 FRESH] L6_circular F1=0.931 loss=0.249 t=115.0s
+    [breast_cancer s=2026 FRESH] L6_circular F1=0.924 loss=0.265 t=125.0s
+    [breast_cancer s=7 FRESH] L6_circular F1=0.933 loss=0.253 t=228.4s
+  [04/30] DONE breast_cancer seed=2025 in 600.9s (elapsed=15.5 min)
+    [breast_cancer s=13 FRESH] L1_none     F1=0.884 loss=0.372 t=47.7s
+    [breast_cancer s=13 FRESH] L1_linear   F1=0.873 loss=0.372 t=25.0s
+  [05/30] DONE breast_cancer seed=2026 in 725.8s (elapsed=17.6 min)
+    [breast_cancer s=13 FRESH] L1_circular F1=0.864 loss=0.388 t=56.1s
+    [breast_cancer s=99 FRESH] L1_none     F1=0.892 loss=0.323 t=37.6s
+  [06/30] DONE breast_cancer seed=7 in 783.5s (elapsed=18.6 min)
+    [breast_cancer s=99 FRESH] L1_linear   F1=0.892 loss=0.325 t=44.5s
+    [breast_cancer s=13 FRESH] L2_none     F1=0.897 loss=0.254 t=91.1s
+    [breast_cancer s=99 FRESH] L1_circular F1=0.893 loss=0.347 t=24.0s
+    [breast_cancer s=256 FRESH] L1_none     F1=0.931 loss=0.327 t=47.4s
+    [breast_cancer s=99 FRESH] L2_none     F1=0.953 loss=0.181 t=34.9s
+    [breast_cancer s=256 FRESH] L1_linear   F1=0.911 loss=0.327 t=39.0s
+========================================================================
+PHASE 13C — FULL v3.1 BENCHMARK (workers=3, Option B, TEST LOCKED)
+========================================================================
+
+[1/4] Running Bell-State Probe Grid (72 configs)...
+  Saved 72 Bell probe rows.
+
+[2/4] Launching 30 (dataset, seed) validation jobs...
+  [01/30] CACHED breast_cancer seed=42 (elapsed=0.6 min)
+  [02/30] CACHED breast_cancer seed=123 (elapsed=0.6 min)
+  [03/30] CACHED breast_cancer seed=2024 (elapsed=0.6 min)
+  [04/30] CACHED breast_cancer seed=2025 (elapsed=0.6 min)
+  [05/30] CACHED breast_cancer seed=2026 (elapsed=0.6 min)
+  [06/30] CACHED breast_cancer seed=7 (elapsed=0.6 min)
+    [breast_cancer s=13 REUSE] L1_none     F1=0.884 loss=0.372 t=47.7s
+    [breast_cancer s=13 REUSE] L1_linear   F1=0.873 loss=0.372 t=25.0s
+    [breast_cancer s=13 REUSE] L1_circular F1=0.864 loss=0.388 t=56.1s
+    [breast_cancer s=13 REUSE] L2_none     F1=0.897 loss=0.254 t=91.1s
+    [breast_cancer s=256 REUSE] L1_none     F1=0.931 loss=0.327 t=47.4s
+    [breast_cancer s=256 REUSE] L1_linear   F1=0.911 loss=0.327 t=39.0s
+    [breast_cancer s=99 REUSE] L1_none     F1=0.892 loss=0.323 t=37.6s
+    [breast_cancer s=99 REUSE] L1_linear   F1=0.892 loss=0.325 t=44.5s
+    [breast_cancer s=99 REUSE] L1_circular F1=0.893 loss=0.347 t=24.0s
+    [breast_cancer s=99 REUSE] L2_none     F1=0.953 loss=0.181 t=34.9s
+    [breast_cancer s=256 FRESH] L1_circular F1=0.922 loss=0.330 t=31.8s
+    [breast_cancer s=99 FRESH] L2_linear   F1=0.962 loss=0.163 t=41.1s
+    [breast_cancer s=13 FRESH] L2_linear   F1=0.913 loss=0.212 t=46.8s
+    [breast_cancer s=256 FRESH] L2_none     F1=0.942 loss=0.183 t=36.3s
+    [breast_cancer s=99 FRESH] L2_circular F1=0.943 loss=0.192 t=54.9s
+    [breast_cancer s=256 FRESH] L2_linear   F1=0.962 loss=0.178 t=36.1s
+    [breast_cancer s=13 FRESH] L2_circular F1=0.952 loss=0.219 t=58.4s
+    [breast_cancer s=99 FRESH] L4_none     F1=0.972 loss=0.168 t=49.5s
+    [breast_cancer s=256 FRESH] L2_circular F1=0.952 loss=0.190 t=61.9s
+    [breast_cancer s=13 FRESH] L4_none     F1=0.895 loss=0.247 t=64.8s
+    [breast_cancer s=99 FRESH] L4_linear   F1=0.972 loss=0.142 t=88.0s
+    [breast_cancer s=256 FRESH] L4_none     F1=0.952 loss=0.175 t=79.8s
+    [breast_cancer s=13 FRESH] L4_linear   F1=0.923 loss=0.198 t=110.8s
+    [breast_cancer s=99 FRESH] L4_circular F1=0.943 loss=0.186 t=91.2s
+    [breast_cancer s=256 FRESH] L4_linear   F1=0.962 loss=0.157 t=111.0s
+    [breast_cancer s=13 FRESH] L4_circular F1=0.942 loss=0.226 t=113.2s
+    [breast_cancer s=99 FRESH] L6_none     F1=0.963 loss=0.171 t=110.4s
+    [breast_cancer s=13 FRESH] L6_none     F1=0.897 loss=0.249 t=64.0s
+    [breast_cancer s=256 FRESH] L4_circular F1=0.932 loss=0.206 t=113.7s
+    [breast_cancer s=99 FRESH] L6_linear   F1=0.963 loss=0.176 t=105.9s
+    [breast_cancer s=256 FRESH] L6_none     F1=0.952 loss=0.173 t=94.4s
+    [breast_cancer s=13 FRESH] L6_linear   F1=0.981 loss=0.189 t=159.2s
+    [breast_cancer s=99 FRESH] L6_circular F1=0.943 loss=0.226 t=95.7s
+    [breast_cancer s=13 FRESH] L6_circular F1=0.931 loss=0.263 t=86.6s
+    [breast_cancer s=256 FRESH] L6_linear   F1=0.972 loss=0.155 t=142.7s
+    [breast_cancer s=256 FRESH] L6_circular F1=0.942 loss=0.220 t=98.5s
+  [07/30] DONE breast_cancer seed=99 in 898.2s (elapsed=15.6 min)
+    [breast_cancer s=512 FRESH] L1_none     F1=0.816 loss=0.400 t=15.5s
+    [breast_cancer s=512 FRESH] L1_linear   F1=0.835 loss=0.398 t=17.4s
+    [breast_cancer s=512 FRESH] L1_circular F1=0.871 loss=0.406 t=14.7s
+  [08/30] DONE breast_cancer seed=13 in 966.8s (elapsed=16.7 min)
+    [moons s=42 REUSE] L1_none     F1=0.875 loss=0.418 t=7.1s
+    [moons s=42 REUSE] L1_linear   F1=0.824 loss=0.489 t=8.3s
+    [moons s=42 REUSE] L1_circular F1=0.875 loss=0.417 t=9.4s
+    [moons s=42 REUSE] L2_none     F1=0.925 loss=0.278 t=15.9s
+    [moons s=42 REUSE] L2_linear   F1=0.925 loss=0.241 t=11.4s
+    [moons s=42 REUSE] L2_circular F1=0.950 loss=0.223 t=13.1s
+    [moons s=42 REUSE] L4_none     F1=0.975 loss=0.243 t=19.4s
+    [moons s=42 REUSE] L4_linear   F1=0.975 loss=0.186 t=13.2s
+    [moons s=42 REUSE] L4_circular F1=0.950 loss=0.205 t=18.5s
+    [moons s=42 REUSE] L6_none     F1=0.950 loss=0.241 t=13.1s
+    [moons s=42 REUSE] L6_linear   F1=0.975 loss=0.173 t=16.9s
+    [moons s=42 REUSE] L6_circular F1=0.975 loss=0.200 t=30.6s
+  [09/30] DONE moons seed=42 in 31.0s (elapsed=17.3 min)
+    [moons s=123 REUSE] L1_none     F1=0.723 loss=0.534 t=1.8s
+    [moons s=123 REUSE] L1_linear   F1=0.697 loss=0.569 t=2.5s
+    [moons s=123 REUSE] L1_circular F1=0.721 loss=0.562 t=2.3s
+    [moons s=123 REUSE] L2_none     F1=0.825 loss=0.389 t=4.0s
+    [moons s=123 REUSE] L2_linear   F1=0.950 loss=0.255 t=6.0s
+    [moons s=123 REUSE] L2_circular F1=0.900 loss=0.242 t=6.4s
+    [moons s=123 REUSE] L4_none     F1=0.975 loss=0.293 t=9.5s
+    [moons s=123 REUSE] L4_linear   F1=1.000 loss=0.157 t=10.7s
+    [moons s=123 REUSE] L4_circular F1=0.975 loss=0.164 t=11.0s
+    [moons s=123 REUSE] L6_none     F1=0.925 loss=0.294 t=13.2s
+    [moons s=123 REUSE] L6_linear   F1=1.000 loss=0.126 t=15.9s
+    [moons s=123 REUSE] L6_circular F1=0.975 loss=0.124 t=17.1s
+    [breast_cancer s=512 FRESH] L2_none     F1=0.868 loss=0.288 t=56.0s
+  [10/30] DONE moons seed=123 in 32.2s (elapsed=17.8 min)
+    [moons s=2024 FRESH] L1_none     F1=0.725 loss=0.461 t=4.3s
+    [moons s=2024 FRESH] L1_linear   F1=0.744 loss=0.519 t=8.4s
+    [moons s=2024 FRESH] L1_circular F1=0.749 loss=0.460 t=4.3s
+    [moons s=2024 FRESH] L2_none     F1=0.900 loss=0.309 t=6.3s
+  [11/30] DONE breast_cancer seed=256 in 1071.7s (elapsed=18.5 min)
+    [moons s=2024 FRESH] L2_linear   F1=0.825 loss=0.315 t=13.4s
+    [breast_cancer s=512 FRESH] L2_linear   F1=0.953 loss=0.191 t=64.0s
+    [moons s=2025 FRESH] L1_none     F1=0.800 loss=0.468 t=3.4s
+    [moons s=2024 FRESH] L2_circular F1=0.875 loss=0.308 t=13.4s
+    [moons s=2025 FRESH] L1_linear   F1=0.763 loss=0.523 t=7.9s
+    [moons s=2025 FRESH] L1_circular F1=0.775 loss=0.467 t=5.3s
+    [moons s=2025 FRESH] L2_none     F1=0.848 loss=0.308 t=12.7s
+    [moons s=2024 FRESH] L4_none     F1=0.975 loss=0.259 t=22.0s
+    [moons s=2025 FRESH] L2_linear   F1=0.975 loss=0.139 t=10.4s
+    [breast_cancer s=512 FRESH] L2_circular F1=0.913 loss=0.269 t=49.0s
+    [moons s=2024 FRESH] L4_linear   F1=1.000 loss=0.102 t=22.3s
+    [moons s=2025 FRESH] L2_circular F1=0.975 loss=0.189 t=14.6s
+    [moons s=2025 FRESH] L4_none     F1=0.950 loss=0.277 t=15.6s
+    [moons s=2024 FRESH] L4_circular F1=1.000 loss=0.122 t=23.0s
+    [moons s=2025 FRESH] L4_linear   F1=1.000 loss=0.109 t=21.7s
+    [moons s=2024 FRESH] L6_none     F1=0.975 loss=0.248 t=31.1s
+    [moons s=2025 FRESH] L4_circular F1=0.975 loss=0.146 t=34.6s
+    [moons s=2024 FRESH] L6_linear   F1=1.000 loss=0.086 t=47.6s
+    [moons s=2025 FRESH] L6_none     F1=0.950 loss=0.259 t=35.5s
+    [breast_cancer s=512 FRESH] L4_none     F1=0.878 loss=0.282 t=134.1s
+    [moons s=2024 FRESH] L6_circular F1=1.000 loss=0.091 t=45.4s
+    [moons s=2025 FRESH] L6_linear   F1=1.000 loss=0.115 t=42.8s
+  [12/30] DONE moons seed=2024 in 282.4s (elapsed=22.5 min)
+    [moons s=2025 FRESH] L6_circular F1=1.000 loss=0.103 t=34.2s
+    [moons s=2026 FRESH] L1_none     F1=0.824 loss=0.460 t=5.5s
+    [moons s=2026 FRESH] L1_linear   F1=0.747 loss=0.524 t=5.7s
+    [moons s=2026 FRESH] L1_circular F1=0.824 loss=0.459 t=4.3s
+  [13/30] DONE moons seed=2025 in 301.0s (elapsed=23.5 min)
+    [moons s=2026 FRESH] L2_none     F1=0.875 loss=0.283 t=46.0s
+    [moons s=2026 FRESH] L2_linear   F1=0.975 loss=0.142 t=19.4s
+    [moons s=7 FRESH] L1_none     F1=0.825 loss=0.445 t=11.1s
+    [moons s=7 FRESH] L1_linear   F1=0.825 loss=0.513 t=8.1s
+    [moons s=2026 FRESH] L2_circular F1=0.900 loss=0.233 t=23.2s
+    [moons s=7 FRESH] L1_circular F1=0.825 loss=0.446 t=17.9s
+    [moons s=2026 FRESH] L4_none     F1=0.875 loss=0.351 t=30.1s
+    [moons s=7 FRESH] L2_none     F1=0.925 loss=0.276 t=32.5s
+    [breast_cancer s=512 FRESH] L4_linear   F1=0.914 loss=0.226 t=217.9s
+    [moons s=7 FRESH] L2_linear   F1=1.000 loss=0.140 t=21.8s
+    [moons s=2026 FRESH] L4_linear   F1=0.975 loss=0.137 t=38.0s
+    [moons s=7 FRESH] L2_circular F1=0.975 loss=0.224 t=20.8s
+    [moons s=2026 FRESH] L4_circular F1=0.975 loss=0.114 t=32.3s
+    [moons s=7 FRESH] L4_none     F1=0.950 loss=0.245 t=28.8s
+    [moons s=7 FRESH] L4_linear   F1=1.000 loss=0.102 t=23.5s
+    [moons s=2026 FRESH] L6_none     F1=0.925 loss=0.242 t=38.0s
+    [moons s=7 FRESH] L4_circular F1=1.000 loss=0.114 t=29.6s
+    [moons s=2026 FRESH] L6_linear   F1=0.975 loss=0.104 t=132.5s
+    [moons s=7 FRESH] L6_none     F1=0.975 loss=0.228 t=126.6s
+    [breast_cancer s=512 FRESH] L4_circular F1=0.953 loss=0.249 t=252.1s
+    [moons s=7 FRESH] L6_linear   F1=1.000 loss=0.087 t=19.9s
+    [moons s=2026 FRESH] L6_circular F1=1.000 loss=0.098 t=41.2s
+  [14/30] DONE moons seed=2026 in 450.0s (elapsed=30.0 min)
+    [moons s=7 FRESH] L6_circular F1=1.000 loss=0.096 t=33.0s
+    [moons s=13 FRESH] L1_none     F1=0.800 loss=0.480 t=6.1s
+    [moons s=13 FRESH] L1_linear   F1=0.725 loss=0.536 t=10.3s
+  [15/30] DONE moons seed=7 in 423.9s (elapsed=30.6 min)
+    [moons s=13 FRESH] L1_circular F1=0.800 loss=0.479 t=9.4s
+    [moons s=13 FRESH] L2_none     F1=0.975 loss=0.260 t=14.4s
+    [moons s=99 FRESH] L1_none     F1=0.900 loss=0.386 t=10.1s
+    [moons s=13 FRESH] L2_linear   F1=0.950 loss=0.203 t=8.6s
+    [moons s=99 FRESH] L1_linear   F1=0.850 loss=0.454 t=9.9s
+    [moons s=99 FRESH] L1_circular F1=0.900 loss=0.385 t=5.0s
+    [moons s=13 FRESH] L2_circular F1=0.950 loss=0.205 t=16.2s
+    [moons s=99 FRESH] L2_none     F1=0.950 loss=0.231 t=7.3s
+    [breast_cancer s=512 FRESH] L6_none     F1=0.868 loss=0.281 t=116.9s
+    [moons s=99 FRESH] L2_linear   F1=1.000 loss=0.194 t=16.2s
+    [moons s=13 FRESH] L4_none     F1=1.000 loss=0.216 t=25.8s
+    [moons s=99 FRESH] L2_circular F1=0.975 loss=0.131 t=17.5s
+    [moons s=13 FRESH] L4_linear   F1=1.000 loss=0.113 t=27.4s
+    [moons s=99 FRESH] L4_none     F1=0.975 loss=0.193 t=24.2s
+    [moons s=13 FRESH] L4_circular F1=1.000 loss=0.154 t=24.0s
+    [moons s=99 FRESH] L4_linear   F1=1.000 loss=0.095 t=22.7s
+    [moons s=13 FRESH] L6_none     F1=1.000 loss=0.220 t=24.4s
+    [moons s=99 FRESH] L4_circular F1=1.000 loss=0.106 t=22.3s
+    [moons s=13 FRESH] L6_linear   F1=1.000 loss=0.125 t=26.8s
+    [moons s=99 FRESH] L6_none     F1=0.975 loss=0.194 t=26.6s
+    [moons s=13 FRESH] L6_circular F1=1.000 loss=0.124 t=23.1s
+    [moons s=99 FRESH] L6_linear   F1=0.975 loss=0.103 t=29.2s
+  [16/30] DONE moons seed=13 in 250.4s (elapsed=34.2 min)
+    [moons s=256 FRESH] L1_none     F1=0.899 loss=0.366 t=3.0s
+    [breast_cancer s=512 FRESH] L6_linear   F1=0.934 loss=0.188 t=176.9s
+    [moons s=256 FRESH] L1_linear   F1=0.763 loss=0.518 t=4.2s
+    [moons s=99 FRESH] L6_circular F1=1.000 loss=0.094 t=31.0s
+    [moons s=256 FRESH] L1_circular F1=0.847 loss=0.376 t=3.3s
+    [moons s=256 FRESH] L2_none     F1=0.847 loss=0.282 t=6.1s
+    [moons s=256 FRESH] L2_linear   F1=1.000 loss=0.146 t=12.0s
+  [17/30] DONE moons seed=99 in 256.3s (elapsed=34.8 min)
+    [moons s=256 FRESH] L2_circular F1=1.000 loss=0.145 t=10.5s
+    [moons s=512 FRESH] L1_none     F1=0.875 loss=0.417 t=7.9s
+    [moons s=512 FRESH] L1_linear   F1=0.824 loss=0.482 t=7.8s
+    [moons s=256 FRESH] L4_none     F1=0.925 loss=0.223 t=20.3s
+    [moons s=512 FRESH] L1_circular F1=0.875 loss=0.417 t=5.3s
+    [moons s=512 FRESH] L2_none     F1=0.925 loss=0.265 t=7.6s
+    [moons s=256 FRESH] L4_linear   F1=0.975 loss=0.223 t=11.9s
+    [moons s=512 FRESH] L2_linear   F1=0.925 loss=0.212 t=10.2s
+    [moons s=512 FRESH] L2_circular F1=0.925 loss=0.231 t=12.4s
+    [moons s=256 FRESH] L4_circular F1=0.975 loss=0.121 t=22.4s
+    [moons s=512 FRESH] L4_none     F1=0.975 loss=0.238 t=16.2s
+    [moons s=256 FRESH] L6_none     F1=0.975 loss=0.221 t=26.5s
+    [moons s=512 FRESH] L4_linear   F1=0.925 loss=0.169 t=16.4s
+    [moons s=512 FRESH] L4_circular F1=0.950 loss=0.210 t=17.0s
+    [moons s=256 FRESH] L6_linear   F1=1.000 loss=0.099 t=29.7s
+    [moons s=512 FRESH] L6_none     F1=0.975 loss=0.235 t=27.1s
+    [breast_cancer s=512 FRESH] L6_circular F1=0.915 loss=0.254 t=169.3s
+    [moons s=256 FRESH] L6_circular F1=1.000 loss=0.112 t=30.1s
+    [moons s=512 FRESH] L6_linear   F1=0.950 loss=0.199 t=28.7s
+  [18/30] DONE moons seed=256 in 211.5s (elapsed=37.7 min)
+    [circles s=42 FRESH] L1_none     F1=1.000 loss=0.481 t=5.3s
+    [circles s=42 FRESH] L1_linear   F1=0.665 loss=0.631 t=4.0s
+    [moons s=512 FRESH] L6_circular F1=0.925 loss=0.187 t=28.0s
+    [circles s=42 FRESH] L1_circular F1=0.900 loss=0.478 t=5.4s
+    [circles s=42 FRESH] L2_none     F1=1.000 loss=0.289 t=7.7s
+    [circles s=42 FRESH] L2_linear   F1=0.975 loss=0.210 t=12.4s
+  [19/30] DONE moons seed=512 in 215.8s (elapsed=38.4 min)
+    [circles s=42 FRESH] L2_circular F1=1.000 loss=0.221 t=12.5s
+    [circles s=123 FRESH] L1_none     F1=0.950 loss=0.490 t=4.9s
+    [circles s=123 FRESH] L1_linear   F1=0.799 loss=0.523 t=4.9s
+    [circles s=123 FRESH] L1_circular F1=0.975 loss=0.413 t=8.3s
+    [circles s=42 FRESH] L4_none     F1=1.000 loss=0.262 t=20.3s
+    [circles s=123 FRESH] L2_none     F1=0.875 loss=0.394 t=8.3s
+    [circles s=123 FRESH] L2_linear   F1=0.950 loss=0.385 t=10.2s
+    [circles s=42 FRESH] L4_linear   F1=1.000 loss=0.234 t=20.5s
+    [circles s=123 FRESH] L2_circular F1=0.975 loss=0.304 t=13.8s
+    [circles s=42 FRESH] L4_circular F1=1.000 loss=0.152 t=22.4s
+    [circles s=123 FRESH] L4_none     F1=0.975 loss=0.271 t=19.1s
+    [circles s=123 FRESH] L4_linear   F1=0.950 loss=0.239 t=21.1s
+    [circles s=42 FRESH] L6_none     F1=1.000 loss=0.246 t=29.0s
+    [circles s=123 FRESH] L4_circular F1=0.950 loss=0.202 t=21.9s
+    [circles s=42 FRESH] L6_linear   F1=1.000 loss=0.114 t=28.9s
+    [circles s=123 FRESH] L6_none     F1=0.975 loss=0.262 t=27.0s
+    [circles s=42 FRESH] L6_circular F1=1.000 loss=0.129 t=30.2s
+  [20/30] DONE breast_cancer seed=512 in 1546.2s (elapsed=41.4 min)
+    [circles s=123 FRESH] L6_linear   F1=0.950 loss=0.167 t=29.6s
+  [21/30] DONE circles seed=42 in 230.9s (elapsed=41.6 min)
+    [circles s=2024 FRESH] L1_none     F1=1.000 loss=0.473 t=7.8s
+    [circles s=2024 FRESH] L1_linear   F1=0.975 loss=0.409 t=6.0s
+    [circles s=2025 FRESH] L1_none     F1=0.975 loss=0.483 t=7.6s
+    [circles s=2024 FRESH] L1_circular F1=1.000 loss=0.406 t=7.8s
+    [circles s=2025 FRESH] L1_linear   F1=0.825 loss=0.527 t=6.3s
+    [circles s=123 FRESH] L6_circular F1=0.950 loss=0.172 t=32.4s
+    [circles s=2024 FRESH] L2_none     F1=1.000 loss=0.352 t=10.1s
+    [circles s=2025 FRESH] L1_circular F1=0.975 loss=0.413 t=8.7s
+    [circles s=2025 FRESH] L2_none     F1=0.925 loss=0.346 t=11.5s
+    [circles s=2024 FRESH] L2_linear   F1=1.000 loss=0.235 t=12.8s
+  [22/30] DONE circles seed=123 in 234.1s (elapsed=42.3 min)
+    [circles s=2025 FRESH] L2_linear   F1=0.925 loss=0.253 t=12.7s
+    [circles s=2024 FRESH] L2_circular F1=0.975 loss=0.330 t=12.8s
+    [circles s=2026 FRESH] L1_none     F1=0.950 loss=0.456 t=3.4s
+    [circles s=2026 FRESH] L1_linear   F1=0.774 loss=0.549 t=5.2s
+    [circles s=2025 FRESH] L2_circular F1=0.975 loss=0.333 t=10.3s
+    [circles s=2026 FRESH] L1_circular F1=1.000 loss=0.386 t=7.6s
+    [circles s=2024 FRESH] L4_none     F1=0.975 loss=0.270 t=20.6s
+    [circles s=2026 FRESH] L2_none     F1=1.000 loss=0.293 t=11.9s
+    [circles s=2025 FRESH] L4_none     F1=0.975 loss=0.319 t=20.0s
+    [circles s=2026 FRESH] L2_linear   F1=1.000 loss=0.193 t=12.7s
+    [circles s=2024 FRESH] L4_linear   F1=0.975 loss=0.215 t=21.1s
+    [circles s=2025 FRESH] L4_linear   F1=0.950 loss=0.201 t=20.9s
+    [circles s=2026 FRESH] L2_circular F1=1.000 loss=0.256 t=12.9s
+    [circles s=2024 FRESH] L4_circular F1=1.000 loss=0.183 t=22.2s
+    [circles s=2025 FRESH] L4_circular F1=0.975 loss=0.195 t=22.5s
+    [circles s=2026 FRESH] L4_none     F1=1.000 loss=0.267 t=19.7s
+    [circles s=2024 FRESH] L6_none     F1=1.000 loss=0.255 t=26.6s
+    [circles s=2026 FRESH] L4_linear   F1=1.000 loss=0.132 t=19.9s
+    [circles s=2025 FRESH] L6_none     F1=0.950 loss=0.308 t=27.1s
+    [circles s=2026 FRESH] L4_circular F1=1.000 loss=0.178 t=21.5s
+    [circles s=2024 FRESH] L6_linear   F1=1.000 loss=0.150 t=29.3s
+    [circles s=2025 FRESH] L6_linear   F1=1.000 loss=0.151 t=28.5s
+    [circles s=2024 FRESH] L6_circular F1=0.975 loss=0.149 t=19.3s
+    [circles s=2026 FRESH] L6_none     F1=1.000 loss=0.220 t=26.6s
+    [circles s=2025 FRESH] L6_circular F1=0.975 loss=0.225 t=16.1s
+  [23/30] DONE circles seed=2024 in 230.0s (elapsed=45.2 min)
+  [24/30] DONE circles seed=2025 in 225.8s (elapsed=45.3 min)
+    [circles s=2026 FRESH] L6_linear   F1=1.000 loss=0.121 t=31.0s
+    [circles s=7 FRESH] L1_none     F1=1.000 loss=0.429 t=3.5s
+    [circles s=7 FRESH] L1_linear   F1=1.000 loss=0.376 t=5.7s
+    [circles s=13 FRESH] L1_none     F1=1.000 loss=0.476 t=4.1s
+    [circles s=7 FRESH] L1_circular F1=1.000 loss=0.376 t=5.1s
+    [circles s=13 FRESH] L1_linear   F1=1.000 loss=0.400 t=6.2s
+    [circles s=7 FRESH] L2_none     F1=1.000 loss=0.261 t=5.5s
+    [circles s=13 FRESH] L1_circular F1=0.975 loss=0.401 t=4.8s
+    [circles s=2026 FRESH] L6_circular F1=1.000 loss=0.143 t=28.8s
+    [circles s=7 FRESH] L2_linear   F1=1.000 loss=0.198 t=12.7s
+    [circles s=13 FRESH] L2_none     F1=1.000 loss=0.327 t=12.1s
+    [circles s=13 FRESH] L2_linear   F1=1.000 loss=0.207 t=11.7s
+    [circles s=7 FRESH] L2_circular F1=0.925 loss=0.234 t=13.6s
+  [25/30] DONE circles seed=2026 in 234.3s (elapsed=46.3 min)
+    [circles s=13 FRESH] L2_circular F1=0.975 loss=0.267 t=13.6s
+    [circles s=99 FRESH] L1_none     F1=0.899 loss=0.448 t=3.8s
+    [circles s=7 FRESH] L4_none     F1=1.000 loss=0.221 t=19.9s
+    [circles s=99 FRESH] L1_linear   F1=0.763 loss=0.550 t=4.3s
+    [circles s=99 FRESH] L1_circular F1=0.848 loss=0.485 t=4.3s
+    [circles s=13 FRESH] L4_none     F1=1.000 loss=0.264 t=20.0s
+    [circles s=99 FRESH] L2_none     F1=0.975 loss=0.281 t=11.6s
+    [circles s=7 FRESH] L4_linear   F1=1.000 loss=0.153 t=21.5s
+    [circles s=99 FRESH] L2_linear   F1=1.000 loss=0.267 t=11.9s
+    [circles s=13 FRESH] L4_linear   F1=1.000 loss=0.125 t=20.7s
+    [circles s=7 FRESH] L4_circular F1=1.000 loss=0.141 t=21.4s
+    [circles s=99 FRESH] L2_circular F1=0.975 loss=0.257 t=12.5s
+    [circles s=13 FRESH] L4_circular F1=1.000 loss=0.173 t=21.9s
+    [circles s=99 FRESH] L4_none     F1=1.000 loss=0.252 t=19.9s
+    [circles s=7 FRESH] L6_none     F1=1.000 loss=0.211 t=22.6s
+    [circles s=13 FRESH] L6_none     F1=1.000 loss=0.278 t=26.8s
+    [circles s=99 FRESH] L4_linear   F1=1.000 loss=0.147 t=20.4s
+    [circles s=7 FRESH] L6_linear   F1=0.975 loss=0.122 t=29.0s
+    [circles s=99 FRESH] L4_circular F1=0.975 loss=0.174 t=21.8s
+    [circles s=13 FRESH] L6_linear   F1=0.975 loss=0.165 t=26.7s
+    [circles s=7 FRESH] L6_circular F1=1.000 loss=0.111 t=30.0s
+    [circles s=99 FRESH] L6_none     F1=1.000 loss=0.228 t=27.0s
+    [circles s=13 FRESH] L6_circular F1=1.000 loss=0.123 t=30.3s
+  [26/30] DONE circles seed=7 in 223.6s (elapsed=48.9 min)
+    [circles s=256 FRESH] L1_none     F1=0.950 loss=0.453 t=2.5s
+  [27/30] DONE circles seed=13 in 232.0s (elapsed=49.2 min)
+    [circles s=99 FRESH] L6_linear   F1=0.975 loss=0.126 t=30.5s
+    [circles s=256 FRESH] L1_linear   F1=0.975 loss=0.407 t=8.4s
+    [circles s=256 FRESH] L1_circular F1=0.775 loss=0.519 t=3.7s
+    [circles s=512 FRESH] L1_none     F1=0.899 loss=0.461 t=5.4s
+    [circles s=512 FRESH] L1_linear   F1=1.000 loss=0.398 t=5.3s
+    [circles s=256 FRESH] L2_none     F1=1.000 loss=0.275 t=11.7s
+    [circles s=512 FRESH] L1_circular F1=1.000 loss=0.399 t=8.8s
+    [circles s=256 FRESH] L2_linear   F1=1.000 loss=0.210 t=13.5s
+    [circles s=99 FRESH] L6_circular F1=0.975 loss=0.111 t=32.6s
+    [circles s=512 FRESH] L2_none     F1=0.950 loss=0.345 t=8.6s
+    [circles s=256 FRESH] L2_circular F1=1.000 loss=0.269 t=7.8s
+    [circles s=512 FRESH] L2_linear   F1=1.000 loss=0.239 t=13.2s
+  [28/30] DONE circles seed=99 in 233.6s (elapsed=50.1 min)
+    [circles s=256 FRESH] L4_none     F1=1.000 loss=0.251 t=20.2s
+    [circles s=512 FRESH] L2_circular F1=0.975 loss=0.290 t=13.2s
+    [circles s=256 FRESH] L4_linear   F1=1.000 loss=0.141 t=17.9s
+    [circles s=512 FRESH] L4_none     F1=1.000 loss=0.255 t=17.1s
+    [circles s=512 FRESH] L4_linear   F1=0.975 loss=0.154 t=17.9s
+    [circles s=256 FRESH] L4_circular F1=1.000 loss=0.150 t=19.5s
+    [circles s=512 FRESH] L4_circular F1=0.975 loss=0.242 t=20.2s
+    [circles s=256 FRESH] L6_none     F1=1.000 loss=0.248 t=24.6s
+    [circles s=512 FRESH] L6_none     F1=1.000 loss=0.256 t=17.3s
+    [circles s=256 FRESH] L6_linear   F1=1.000 loss=0.135 t=26.5s
+    [circles s=512 FRESH] L6_linear   F1=0.950 loss=0.169 t=26.0s
+    [circles s=256 FRESH] L6_circular F1=1.000 loss=0.150 t=29.3s
+    [circles s=512 FRESH] L6_circular F1=0.950 loss=0.198 t=29.4s
+  [29/30] DONE circles seed=256 in 215.6s (elapsed=52.5 min)
+  [30/30] DONE circles seed=512 in 210.4s (elapsed=52.7 min)
+
+[3/4] Aggregating deterministic v3.1 CSVs...
+
+[4/4] Running Hardware-Inspired Aer Evaluation across all 10 Breast Cancer seeds...
+
+COMPLETED v3.1 FULL BENCHMARK IN 55.15 min (3308.7s)

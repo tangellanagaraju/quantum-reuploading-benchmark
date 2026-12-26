@@ -1,0 +1,56 @@
+% Table 8: 12-Variant Systematic Ablation Suite Under Varying Noise
+\begin{tabular}{lrrrr}
+\toprule
+Variant Code & Noise Rate p & Val Macro F1 & CNOT Gates & Depth Layers \\
+\midrule
+A0_Full_NA_ADR_HQNN & 0.000000 & 0.276040 & 12.000000 & 4.000000 \\
+A0_Full_NA_ADR_HQNN & 0.005000 & 0.563492 & 6.000000 & 2.000000 \\
+A0_Full_NA_ADR_HQNN & 0.010000 & 0.563492 & 6.000000 & 2.000000 \\
+A0_Full_NA_ADR_HQNN & 0.020000 & 0.436603 & 0.000000 & 2.000000 \\
+A10_Replace_With_Classical_NN & 0.000000 & 0.301547 & 0.000000 & 2.000000 \\
+A10_Replace_With_Classical_NN & 0.005000 & 0.301547 & 0.000000 & 2.000000 \\
+A10_Replace_With_Classical_NN & 0.010000 & 0.284519 & 0.000000 & 2.000000 \\
+A10_Replace_With_Classical_NN & 0.020000 & 0.284519 & 0.000000 & 2.000000 \\
+A11_Conventional_Fixed_Depth_L2 & 0.000000 & 0.563492 & 6.000000 & 2.000000 \\
+A11_Conventional_Fixed_Depth_L2 & 0.005000 & 0.563492 & 6.000000 & 2.000000 \\
+A11_Conventional_Fixed_Depth_L2 & 0.010000 & 0.563492 & 6.000000 & 2.000000 \\
+A11_Conventional_Fixed_Depth_L2 & 0.020000 & 0.563492 & 6.000000 & 2.000000 \\
+A1_No_Adaptive_Depth_L4 & 0.000000 & 0.276040 & 12.000000 & 4.000000 \\
+A1_No_Adaptive_Depth_L4 & 0.005000 & 0.276040 & 12.000000 & 4.000000 \\
+A1_No_Adaptive_Depth_L4 & 0.010000 & 0.276040 & 12.000000 & 4.000000 \\
+A1_No_Adaptive_Depth_L4 & 0.020000 & 0.288445 & 12.000000 & 4.000000 \\
+A2_No_Noise_Awareness & 0.000000 & 0.276040 & 12.000000 & 4.000000 \\
+A2_No_Noise_Awareness & 0.005000 & 0.276040 & 12.000000 & 4.000000 \\
+A2_No_Noise_Awareness & 0.010000 & 0.276040 & 12.000000 & 4.000000 \\
+A2_No_Noise_Awareness & 0.020000 & 0.288445 & 12.000000 & 4.000000 \\
+A3_No_Gate_Penalty_lambda_g_0 & 0.000000 & 0.276040 & 12.000000 & 4.000000 \\
+A3_No_Gate_Penalty_lambda_g_0 & 0.005000 & 0.276040 & 12.000000 & 4.000000 \\
+A3_No_Gate_Penalty_lambda_g_0 & 0.010000 & 0.276040 & 12.000000 & 4.000000 \\
+A3_No_Gate_Penalty_lambda_g_0 & 0.020000 & 0.288445 & 12.000000 & 4.000000 \\
+A4_No_Depth_Penalty_lambda_d_0 & 0.000000 & 0.276040 & 12.000000 & 4.000000 \\
+A4_No_Depth_Penalty_lambda_d_0 & 0.005000 & 0.276040 & 12.000000 & 4.000000 \\
+A4_No_Depth_Penalty_lambda_d_0 & 0.010000 & 0.276040 & 12.000000 & 4.000000 \\
+A4_No_Depth_Penalty_lambda_d_0 & 0.020000 & 0.288445 & 12.000000 & 4.000000 \\
+A5_No_Robustness_Loss_lambda_r_0 & 0.000000 & 0.276040 & 12.000000 & 4.000000 \\
+A5_No_Robustness_Loss_lambda_r_0 & 0.005000 & 0.563492 & 6.000000 & 2.000000 \\
+A5_No_Robustness_Loss_lambda_r_0 & 0.010000 & 0.563492 & 6.000000 & 2.000000 \\
+A5_No_Robustness_Loss_lambda_r_0 & 0.020000 & 0.563492 & 6.000000 & 2.000000 \\
+A6_No_Entanglement & 0.000000 & 0.459753 & 0.000000 & 2.000000 \\
+A6_No_Entanglement & 0.005000 & 0.459753 & 0.000000 & 2.000000 \\
+A6_No_Entanglement & 0.010000 & 0.459753 & 0.000000 & 2.000000 \\
+A6_No_Entanglement & 0.020000 & 0.459753 & 0.000000 & 2.000000 \\
+A7_No_Data_Reuploading & 0.000000 & 0.401154 & 6.000000 & 2.000000 \\
+A7_No_Data_Reuploading & 0.005000 & 0.401154 & 6.000000 & 2.000000 \\
+A7_No_Data_Reuploading & 0.010000 & 0.401154 & 6.000000 & 2.000000 \\
+A7_No_Data_Reuploading & 0.020000 & 0.401154 & 6.000000 & 2.000000 \\
+A8_No_Feature_Transformation & 0.000000 & 0.327320 & 6.000000 & 2.000000 \\
+A8_No_Feature_Transformation & 0.005000 & 0.327320 & 6.000000 & 2.000000 \\
+A8_No_Feature_Transformation & 0.010000 & 0.327320 & 6.000000 & 2.000000 \\
+A8_No_Feature_Transformation & 0.020000 & 0.327320 & 6.000000 & 2.000000 \\
+A9_No_Noise_Aware_Training & 0.000000 & 0.563492 & 6.000000 & 2.000000 \\
+A9_No_Noise_Aware_Training & 0.005000 & 0.563492 & 6.000000 & 2.000000 \\
+A9_No_Noise_Aware_Training & 0.010000 & 0.563492 & 6.000000 & 2.000000 \\
+A9_No_Noise_Aware_Training & 0.020000 & 0.563492 & 6.000000 & 2.000000 \\
+\bottomrule
+\end{tabular}
+

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+output/
+.env*
+*.npz
+*.pem
+*.key
+*.pkl
+*.p12
+*.pfx
+*.pem
+*.secrets
+*.log
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

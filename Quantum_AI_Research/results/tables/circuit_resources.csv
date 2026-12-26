@@ -1,0 +1,19 @@
+category,model,n_qubits,n_layers,trainable_parameters,total_gates,cnot_gates,logical_depth,noise_sensitivity,depth,encoding_gates,entanglement,name,qubits,rotation_gates,single_qubit_gates,state_prep_complexity
+Feature Map,Angle Encoding,,,,4,0,,Low,1,,,Angle Encoding,4,,4,O(1)
+Feature Map,Basis Encoding,,,,4,0,,Low,1,,,Basis Encoding,4,,4,O(1)
+Feature Map,Amplitude Encoding,,,,29,14,,Extreme,16,,,Amplitude Encoding,2,,15,O(2^n)
+Feature Map,Phase Encoding,,,,8,0,,Moderate,2,,,Phase Encoding,4,,8,O(1)
+Feature Map,Z Feature Map,,,,8,0,,Moderate,2,,,Z Feature Map,4,,8,O(reps)
+Feature Map,ZZ Feature Map,,,,26,12,,High,11,,,ZZ Feature Map,4,,14,O(n^2 * reps)
+Feature Map,Data Re-Uploading,,,,15,3,,Moderate,4,,,Data Re-Uploading,4,,12,O(reps)
+VQC,"VQC (L=1, Linear)",4,1,12,19,3,5,,,4,,,,12,,
+VQC,"VQC (L=2, Linear)",4,2,24,34,6,9,,,4,,,,24,,
+VQC,"VQC (L=4, Linear)",4,4,48,64,12,17,,,4,,,,48,,
+VQC,"VQC (L=6, Linear)",4,6,72,94,18,25,,,4,,,,72,,
+QNN Entanglement,"QNN (L=2, Ent=none)",4,2,24,28,0,7,,,,none,,,24,,
+QNN Entanglement,"QNN (L=2, Ent=linear)",4,2,24,34,6,9,,,,linear,,,24,,
+QNN Entanglement,"QNN (L=2, Ent=circular)",4,2,24,36,8,9,,,,circular,,,24,,
+Data Re-Uploading,Fixed-DRQ (L=1),4,1,12,15,3,4,,,,,,,,,
+Data Re-Uploading,Fixed-DRQ (L=2),4,2,24,30,6,8,,,,,,,,,
+Data Re-Uploading,Fixed-DRQ (L=4),4,4,48,60,12,16,,,,,,,,,
+Data Re-Uploading,Fixed-DRQ (L=6),4,6,72,90,18,24,,,,,,,,,

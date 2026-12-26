@@ -1,0 +1,12 @@
+% Source Data: src/datasets/dataset_loader.py
+% Generator: scripts/run_phase13c_analysis_tables_and_figures.py
+% Caption: Canonical benchmark dataset characteristics (src/datasets/dataset_loader.py).
+\begin{tabular}{llrrrll}
+\toprule
+dataset & source & n\_samples & raw\_features & n\_qubits & train\_val\_test & independence \\
+\midrule
+breast\_cancer & sklearn.datasets.load\_breast\_cancer & 569 & 30 & 4 & 341 / 114 / 114 & repeated\_holdout\_dependent \\
+moons & make\_moons(n=200, noise=0.15, random\_state=seed) & 200 & 2 & 2 & 120 / 40 / 40 & independent\_synthetic \\
+circles & make\_circles(n=200, noise=0.10, factor=0.5, random\_state=seed) & 200 & 2 & 2 & 120 / 40 / 40 & independent\_synthetic \\
+\bottomrule
+\end{tabular}

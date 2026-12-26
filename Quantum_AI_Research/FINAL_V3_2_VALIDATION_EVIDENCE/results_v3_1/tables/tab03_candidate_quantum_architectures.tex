@@ -1,0 +1,33 @@
+% Source Data: CIRCUIT_RESOURCE_VERIFICATION.csv
+% Generator: scripts/run_phase13c_analysis_tables_and_figures.py
+% Caption: Canonical ASAP DAG gate, depth, parameter counts and feasibility for all 24 architectures.
+\begin{tabular}{rlrrrrrrrr}
+\toprule
+n\_qubits & arch\_id & canonical\_dag\_depth & canonical\_cnot\_gates & total\_logical\_gates & circuit\_trainable\_params & readout\_params & total\_trainable\_params & transpiled\_opt2\_depth & feasible\_canonical\_proto31 \\
+\midrule
+2 & L1\_none & 3 & 0 & 6 & 6 & 3 & 9 & 1 & True \\
+2 & L1\_linear & 4 & 1 & 7 & 6 & 3 & 9 & 2 & True \\
+2 & L1\_circular & 5 & 2 & 8 & 6 & 3 & 9 & 3 & True \\
+2 & L2\_none & 6 & 0 & 12 & 12 & 3 & 15 & 1 & True \\
+2 & L2\_linear & 8 & 2 & 14 & 12 & 3 & 15 & 1 & True \\
+2 & L2\_circular & 10 & 4 & 16 & 12 & 3 & 15 & 10 & True \\
+2 & L4\_none & 12 & 0 & 24 & 24 & 3 & 27 & 1 & True \\
+2 & L4\_linear & 16 & 4 & 28 & 24 & 3 & 27 & 1 & True \\
+2 & L4\_circular & 20 & 8 & 32 & 24 & 3 & 27 & 11 & True \\
+2 & L6\_none & 18 & 0 & 36 & 36 & 3 & 39 & 1 & True \\
+2 & L6\_linear & 24 & 6 & 42 & 36 & 3 & 39 & 1 & True \\
+2 & L6\_circular & 30 & 12 & 48 & 36 & 3 & 39 & 1 & True \\
+4 & L1\_none & 3 & 0 & 12 & 12 & 5 & 17 & 1 & True \\
+4 & L1\_linear & 6 & 3 & 15 & 12 & 5 & 17 & 4 & True \\
+4 & L1\_circular & 7 & 4 & 16 & 12 & 5 & 17 & 13 & True \\
+4 & L2\_none & 6 & 0 & 24 & 24 & 5 & 29 & 1 & True \\
+4 & L2\_linear & 11 & 6 & 30 & 24 & 5 & 29 & 6 & True \\
+4 & L2\_circular & 14 & 8 & 32 & 24 & 5 & 29 & 30 & True \\
+4 & L4\_none & 12 & 0 & 48 & 48 & 5 & 53 & 1 & True \\
+4 & L4\_linear & 21 & 12 & 60 & 48 & 5 & 53 & 10 & True \\
+4 & L4\_circular & 28 & 16 & 64 & 48 & 5 & 53 & 73 & True \\
+4 & L6\_none & 18 & 0 & 72 & 72 & 5 & 77 & 1 & True \\
+4 & L6\_linear & 31 & 18 & 90 & 72 & 5 & 77 & 14 & True \\
+4 & L6\_circular & 42 & 24 & 96 & 72 & 5 & 77 & 113 & False \\
+\bottomrule
+\end{tabular}

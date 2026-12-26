@@ -1,0 +1,80 @@
+# configs/final_experiments.yaml
+# ==============================
+# Phase 8 — Comprehensive Final Experimental Benchmarking Configuration
+# Author: Tangella Nagaraju
+# Project: NA-ADR-HQNN Research
+
+protocol_version: "2.0.0-frozen"
+freeze_commit: "da79153"
+freeze_date: "2026-11-30"
+
+datasets:
+  primary:
+    - name: breast_cancer
+      n_qubits: 4
+      raw_features: 30
+      classes: 2
+      split_ratios: [0.60, 0.20, 0.20] # Train / Val / Test
+    - name: moons
+      n_qubits: 2
+      raw_features: 2
+      classes: 2
+      split_ratios: [0.60, 0.20, 0.20]
+
+seeds:
+  pilot: [42, 123, 2024, 2025, 2026]
+  confirmatory_target: 5
+
+noise_models:
+  primary_channel: depolarizing
+  noise_rates: [0.000, 0.001, 0.005, 0.010, 0.020, 0.050]
+  comparison_channels:
+    - amplitude_damping
+    - phase_damping
+    - combined
+    - readout_error
+
+resource_budgets:
+  low:
+    D_max: 2
+    G_max: 6
+    P_max: 24
+  medium:
+    D_max: 4
+    G_max: 12
+    P_max: 48
+  high:
+    D_max: 6
+    G_max: 18
+    P_max: 72
+
+multi_objective_weights:
+  lambda_g: 0.15 # Two-qubit CNOT gate penalty
+  lambda_d: 0.10 # Logical circuit depth penalty
+  lambda_r: 0.20 # Relative noise robustness penalty
+
+measurement_shots:
+  analytic: null
+  shot_budgets: [512, 1024, 4096]
+
+models_to_benchmark:
+  classical:
+    - LogisticRegression
+    - SVM_RBF
+    - RandomForest
+    - GradientBoosting
+    - StandardMLP
+    - ParameterMatchedNN
+  quantum_baselines:
+    - VQC_IQP
+    - FixedDRQ_L1
+    - FixedDRQ_L2
+    - FixedDRQ_L4
+    - FixedDRQ_L6
+    - HybridQNN
+    - NonEntanglingDRQ
+    - SingleEncodingDRQ
+  proposed:
+    - NA_ADR_HQNN
+    - NoiseUnaware_Adaptive
+    - ResourceUnaware_Adaptive

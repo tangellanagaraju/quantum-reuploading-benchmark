@@ -1,0 +1,152 @@
+{
+  "final_classical_results.csv": {
+    "table": "final_classical_results.csv",
+    "rows": 120,
+    "columns": [
+      "dataset",
+      "seed",
+      "model",
+      "feature_space",
+      "n_features",
+      "trainable_parameters",
+      "val_accuracy",
+      "val_balanced_accuracy",
+      "val_macro_f1",
+      "val_precision",
+      "val_recall",
+      "val_mcc",
+      "train_time_s",
+      "infer_time_s"
+    ],
+    "valid": true,
+    "issues": []
+  },
+  "final_quantum_results.csv": {
+    "table": "final_quantum_results.csv",
+    "rows": 240,
+    "columns": [
+      "dataset",
+      "seed",
+      "model",
+      "depth_layers",
+      "cnot_gates",
+      "total_gates",
+      "noise_rate",
+      "val_accuracy",
+      "val_balanced_accuracy",
+      "val_macro_f1",
+      "val_mcc",
+      "accuracy_drop",
+      "relative_degradation",
+      "infer_time_s"
+    ],
+    "valid": true,
+    "issues": []
+  },
+  "final_adaptive_results.csv": {
+    "table": "final_adaptive_results.csv",
+    "rows": 60,
+    "columns": [
+      "dataset",
+      "seed",
+      "model",
+      "depth_layers",
+      "cnot_gates",
+      "total_gates",
+      "entanglement",
+      "noise_rate",
+      "val_accuracy",
+      "val_balanced_accuracy",
+      "val_macro_f1",
+      "val_mcc",
+      "accuracy_drop",
+      "relative_degradation",
+      "multi_objective_score",
+      "infer_time_s"
+    ],
+    "valid": true,
+    "issues": []
+  },
+  "final_model_comparison.csv": {
+    "table": "final_model_comparison.csv",
+    "rows": 60,
+    "columns": [
+      "dataset",
+      "seed",
+      "noise_rate",
+      "na_adr_acc",
+      "na_adr_f1",
+      "na_adr_cnots",
+      "fixed_l4_acc",
+      "fixed_l4_f1",
+      "cnot_savings_pct"
+    ],
+    "valid": true,
+    "issues": []
+  },
+  "ablation_study_results.csv": {
+    "table": "ablation_study_results.csv",
+    "rows": 144,
+    "columns": [
+      "dataset",
+      "seed",
+      "variant_code",
+      "variant_description",
+      "depth_layers",
+      "cnot_gates",
+      "noise_rate",
+      "val_accuracy",
+      "val_balanced_accuracy",
+      "val_macro_f1",
+      "val_mcc",
+      "accuracy_drop_vs_ideal",
+      "elapsed_s"
+    ],
+    "valid": true,
+    "issues": []
+  },
+  "scalability_results.csv": {
+    "table": "scalability_results.csv",
+    "rows": 13,
+    "columns": [
+      "n_qubits",
+      "depth_layers",
+      "n_samples",
+      "trainable_parameters",
+      "cnot_gates",
+      "single_qubit_rotations",
+      "total_gates",
+      "avg_train_time_per_sample_s",
+      "avg_infer_time_per_sample_s",
+      "estimated_epoch_time_s",
+      "experiment_type"
+    ],
+    "valid": true,
+    "issues": []
+  },
+  "noise_robustness_results.csv": {
+    "table": "noise_robustness_results.csv",
+    "rows": 300,
+    "columns": [
+      "dataset",
+      "n_qubits",
+      "seed",
+      "model",
+      "depth_layers",
+      "total_gates",
+      "cnot_gates",
+      "entanglement",
+      "noise_channel",
+      "noise_rate",
+      "val_accuracy",
+      "val_balanced_accuracy",
+      "val_macro_f1",
+      "val_mcc",
+      "accuracy_drop",
+      "relative_degradation",
+      "infer_time_s"
+    ],
+    "valid": true,
+    "issues": []
+  }
+}

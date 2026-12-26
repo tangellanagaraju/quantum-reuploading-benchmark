@@ -1,0 +1,54 @@
+# configs/datasets.yaml
+# Benchmark Dataset Configuration for Quantum AI Research
+# Author: Tangella Nagaraju
+
+split:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  stratified: true
+  random_seeds: [42, 123, 2024, 2025, 2026]
+
+preprocessing:
+  scaler: "StandardScaler"
+  quantum_angle_range: [0.0, 3.141592653589793] # [0, pi]
+  pca_components: 4
+  pca_fit_on_train_only: true
+
+datasets:
+  breast_cancer:
+    name: "Breast Cancer Wisconsin (Diagnostic)"
+    raw_features: 30
+    reduced_features: 4
+    n_classes: 2
+    task: "binary_classification"
+  moons:
+    name: "Two Moons (Synthetic)"
+    raw_features: 2
+    reduced_features: 2
+    n_classes: 2
+    task: "binary_classification"
+  circles:
+    name: "Make Circles (Synthetic)"
+    raw_features: 2
+    reduced_features: 2
+    n_classes: 2
+    task: "binary_classification"
+  iris:
+    name: "Fisher's Iris (Binarized 0 vs 1)"
+    raw_features: 4
+    reduced_features: 4
+    n_classes: 2
+    task: "binary_classification"
+  wine:
+    name: "Wine Recognition (Binarized 0 vs 1)"
+    raw_features: 13
+    reduced_features: 4
+    n_classes: 2
+    task: "binary_classification"
+  sonar:
+    name: "Sonar (Mines vs. Rocks)"
+    raw_features: 60
+    reduced_features: 4
+    n_classes: 2
+    task: "binary_classification"

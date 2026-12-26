@@ -1,0 +1,75 @@
+========================================================================
+PHASE 13A — FULL 10-SEED 3-DATASET SWEEP (workers=3, TEST LOCKED)
+========================================================================
+
+[1/4] Running Full Bell-State Noise Probe Grid (72 configs)...
+  Saved 72 Bell probe rows.
+
+[2/4] Launching 30 (dataset, seed) validation jobs...
+    [breast_cancer s=42] L1_none     F1=0.942 loss=0.331 t=30.4s
+    [breast_cancer s=2024] L1_none     F1=0.860 loss=0.394 t=41.8s
+    [breast_cancer s=123] L1_none     F1=0.932 loss=0.318 t=42.6s
+    [breast_cancer s=2024] L1_linear   F1=0.851 loss=0.394 t=21.4s
+    [breast_cancer s=42] L1_linear   F1=0.923 loss=0.333 t=35.6s
+    [breast_cancer s=123] L1_linear   F1=0.932 loss=0.319 t=31.2s
+    [breast_cancer s=42] L1_circular F1=0.923 loss=0.333 t=17.6s
+    [breast_cancer s=2024] L1_circular F1=0.871 loss=0.397 t=31.5s
+    [breast_cancer s=123] L1_circular F1=0.900 loss=0.341 t=29.5s
+    [breast_cancer s=42] L2_none     F1=0.942 loss=0.180 t=31.8s
+    [breast_cancer s=123] L2_none     F1=0.972 loss=0.161 t=32.3s
+    [breast_cancer s=2024] L2_none     F1=0.865 loss=0.277 t=62.1s
+    [breast_cancer s=123] L2_linear   F1=0.952 loss=0.189 t=36.5s
+    [breast_cancer s=42] L2_linear   F1=0.942 loss=0.177 t=62.2s
+    [breast_cancer s=2024] L2_linear   F1=0.876 loss=0.251 t=70.3s
+    [breast_cancer s=42] L2_circular F1=0.953 loss=0.190 t=55.8s
+    [breast_cancer s=123] L2_circular F1=0.942 loss=0.201 t=92.6s
+    [breast_cancer s=2024] L2_circular F1=0.923 loss=0.297 t=69.8s
+    [breast_cancer s=42] L4_none     F1=0.934 loss=0.173 t=71.8s
+    [breast_cancer s=123] L4_none     F1=0.962 loss=0.157 t=158.6s
+    [breast_cancer s=2024] L4_none     F1=0.876 loss=0.272 t=167.1s
+    [breast_cancer s=42] L4_linear   F1=0.971 loss=0.147 t=186.3s
+    [breast_cancer s=123] L4_linear   F1=0.952 loss=0.145 t=127.5s
+    [breast_cancer s=2024] L4_linear   F1=0.943 loss=0.215 t=104.0s
+    [breast_cancer s=42] L4_circular F1=0.942 loss=0.220 t=142.2s
+    [breast_cancer s=123] L4_circular F1=0.971 loss=0.179 t=158.8s
+    [breast_cancer s=42] L6_none     F1=0.925 loss=0.172 t=92.3s
+    [breast_cancer s=2024] L4_circular F1=0.933 loss=0.263 t=165.4s
+    [breast_cancer s=2024] L6_none     F1=0.876 loss=0.271 t=105.2s
+    [breast_cancer s=123] L6_none     F1=0.962 loss=0.157 t=176.5s
+    [breast_cancer s=42] L6_linear   F1=0.971 loss=0.152 t=4686.4s
+    [breast_cancer s=2024] L6_linear   F1=0.943 loss=0.222 t=4764.0s
+    [breast_cancer s=123] L6_linear   F1=0.981 loss=0.144 t=4769.8s
+    [breast_cancer s=42] L6_circular F1=0.972 loss=0.199 t=285.5s
+    [breast_cancer s=2024] L6_circular F1=0.914 loss=0.260 t=204.9s
+    [breast_cancer s=123] L6_circular F1=0.971 loss=0.199 t=172.3s
+  [01/30] DONE breast_cancer seed=42 in 5859.3s (elapsed=98.2 min)
+    [breast_cancer s=2025] L1_none     F1=0.842 loss=0.388 t=24.0s
+    [breast_cancer s=2025] L1_linear   F1=0.865 loss=0.386 t=41.6s
+  [02/30] DONE breast_cancer seed=2024 in 5949.4s (elapsed=99.7 min)
+    [breast_cancer s=2025] L1_circular F1=0.865 loss=0.391 t=25.6s
+  [03/30] DONE breast_cancer seed=123 in 5968.6s (elapsed=100.0 min)
+    [breast_cancer s=2026] L1_none     F1=0.860 loss=0.382 t=26.0s
+    [breast_cancer s=7] L1_none     F1=0.893 loss=0.376 t=29.9s
+    [breast_cancer s=2026] L1_linear   F1=0.860 loss=0.380 t=27.9s
+    [breast_cancer s=2025] L2_none     F1=0.868 loss=0.256 t=70.1s
+    [breast_cancer s=7] L1_linear   F1=0.893 loss=0.376 t=24.4s
+    [breast_cancer s=2026] L1_circular F1=0.860 loss=0.401 t=27.5s
+    [breast_cancer s=7] L1_circular F1=0.893 loss=0.383 t=44.0s
+    [breast_cancer s=2025] L2_linear   F1=0.893 loss=0.226 t=77.4s
+    [breast_cancer s=2026] L2_none     F1=0.915 loss=0.239 t=68.1s
+    [breast_cancer s=7] L2_none     F1=0.905 loss=0.274 t=49.4s
+    [breast_cancer s=2025] L2_circular F1=0.922 loss=0.285 t=44.2s
+    [breast_cancer s=2026] L2_linear   F1=0.922 loss=0.262 t=68.8s
+    [breast_cancer s=7] L2_linear   F1=0.933 loss=0.195 t=67.2s
+    [breast_cancer s=2025] L4_none     F1=0.886 loss=0.246 t=84.9s
+    [breast_cancer s=2026] L2_circular F1=0.932 loss=0.297 t=73.1s
+    [breast_cancer s=7] L2_circular F1=0.914 loss=0.295 t=66.6s
+    [breast_cancer s=2025] L4_linear   F1=0.903 loss=0.229 t=109.3s
+    [breast_cancer s=7] L4_none     F1=0.925 loss=0.233 t=90.4s
+    [breast_cancer s=2026] L4_none     F1=0.915 loss=0.230 t=126.3s
+    [breast_cancer s=2025] L4_circular F1=0.952 loss=0.224 t=114.2s
+    [breast_cancer s=7] L4_linear   F1=0.934 loss=0.179 t=136.0s
+    [breast_cancer s=2026] L4_linear   F1=0.925 loss=0.214 t=136.8s
+    [breast_cancer s=2025] L6_none     F1=0.868 loss=0.248 t=96.6s
+    [breast_cancer s=7] L4_circular F1=0.904 loss=0.254 t=128.4s
+    [breast_cancer s=2026] L4_circular F1=0.923 loss=0.256 t=122.0s

@@ -1,0 +1,4 @@
+dataset,seed,shots,ideal_f1_baseline,ideal_f1_proposed,hw_calibrated_f1_fixed_l4,hw_calibrated_f1_na_adr,hw_f1_advantage,transpiled_cnots_fixed_l4,transpiled_cnots_na_adr,transpiled_cnot_savings_pct
+breast_cancer,42,1024,0.915,0.915,0.19871794871794873,0.4444444444444444,0.2457264957264957,12,0,100.0
+breast_cancer,123,1024,0.915,0.915,0.10714285714285714,0.07407407407407407,-0.03306878306878307,12,0,100.0
+breast_cancer,2024,1024,0.915,0.915,0.3055555555555556,0.5993589743589745,0.29380341880341887,12,0,100.0

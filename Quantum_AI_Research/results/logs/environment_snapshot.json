@@ -1,0 +1,40 @@
+{
+  "timestamp_utc": "2026-11-27T13:34:37.304865+00:00",
+  "python_version": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\Dell\\OneDrive\\Desktop\\Quantum_AI_Research\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "cpu_physical_cores": 4,
+  "cpu_logical_cores": 8,
+  "ram_total_bytes": 17035304960,
+  "packages": {
+    "NumPy": "2.5.5",
+    "SciPy": "1.18.1",
+    "Pandas": "3.1.1",
+    "Matplotlib": "3.11.2",
+    "Seaborn": "0.13.2",
+    "Scikit-Learn": "1.9.1",
+    "PyTorch": "2.15.0+cpu",
+    "Optuna": "5.1.0",
+    "PennyLane": "0.45.1",
+    "PennyLane Lightning": "installed",
+    "Qiskit": "2.6.2",
+    "Qiskit Aer": "0.18.4",
+    "Statsmodels": "0.15.0",
+    "JupyterLab": "4.6.6",
+    "IPykernel": "7.4.0",
+    "Pytest": "9.2.0",
+    "PyYAML": "6.0.4",
+    "tqdm": "4.70.1",
+    "XGBoost (optional)": "not installed (deferred)",
+    "MLflow (optional)": "not installed (deferred)",
+    "Qiskit IBM Runtime (optional)": "not installed (deferred)"
+  },
+  "missing_required": {},
+  "smoke_tests": {
+    "pytorch_cpu_autograd": "PASS (cuda_available=False)",
+    "pennylane_default.qubit": "PASS (probs=[0.5, 0.0, 0.0, 0.5])",
+    "pennylane_lightning.qubit": "PASS (probs=[0.5, 0.0, 0.0, 0.5])",
+    "qiskit_aer_bell": "PASS (counts={'00': 521, '11': 503})"
+  }
+}

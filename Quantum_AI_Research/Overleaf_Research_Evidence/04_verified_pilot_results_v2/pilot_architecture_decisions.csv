@@ -1,0 +1,81 @@
+dataset,seed,noise_rate,policy,selected_arch_id,best_score,n_candidates_evaluated,selection_time_s,justification
+breast_cancer,42,0.0,objective_adaptive,L2_none,0.19724727402004527,12,0.6858510000001843,"[objective_adaptive] Selected L2_none with score 0.1972 (val_loss=0.1801, CNOTs=0, depth=6) under p_eff=0.0."
+breast_cancer,42,0.0,rule_based,L4_linear,0.14692230681720464,1,2.2000000171829015e-05,Rule-based heuristic selected L4_linear for p_eff=0.0.
+breast_cancer,42,0.0,noise_unaware,L2_none,0.19724727402004527,12,0.6857967000014469,"[noise_unaware] Selected L2_none with score 0.1972 (val_loss=0.1801, CNOTs=0, depth=6) under p_eff=0.0."
+breast_cancer,42,0.0,resource_unaware,L4_linear,0.14692230681720464,12,0.6858041000014055,"[resource_unaware] Selected L4_linear with score 0.1469 (val_loss=0.1469, CNOTs=12, depth=20) under p_eff=0.0."
+breast_cancer,42,0.0,per_noise_val_tuned,L4_linear,0.14692230681720464,12,0.6858021999996708,"[per_noise_val_tuned] Selected L4_linear with score 0.1469 (val_loss=0.1469, CNOTs=12, depth=20) under p_eff=0.0."
+breast_cancer,42,0.005,objective_adaptive,L2_none,0.20142462176335488,12,13.78999549999935,"[objective_adaptive] Selected L2_none with score 0.2014 (val_loss=0.1821, CNOTs=0, depth=6) under p_eff=0.005."
+breast_cancer,42,0.005,rule_based,L2_linear,0.18525037905729128,1,3.469999865046702e-05,Rule-based heuristic selected L2_linear for p_eff=0.005.
+breast_cancer,42,0.005,noise_unaware,L2_none,0.19724727402004527,12,13.789973499999178,"[noise_unaware] Selected L2_none with score 0.1972 (val_loss=0.1801, CNOTs=0, depth=6) under p_eff=0.005."
+breast_cancer,42,0.005,resource_unaware,L4_linear,0.16234909281927729,12,13.790001299998039,"[resource_unaware] Selected L4_linear with score 0.1623 (val_loss=0.1623, CNOTs=12, depth=20) under p_eff=0.005."
+breast_cancer,42,0.005,per_noise_val_tuned,L4_linear,0.16234909281927729,12,13.789977999998882,"[per_noise_val_tuned] Selected L4_linear with score 0.1623 (val_loss=0.1623, CNOTs=12, depth=20) under p_eff=0.005."
+breast_cancer,42,0.02,objective_adaptive,L2_none,0.21460210682070943,12,12.191659699998127,"[objective_adaptive] Selected L2_none with score 0.2146 (val_loss=0.1883, CNOTs=0, depth=6) under p_eff=0.02."
+breast_cancer,42,0.02,rule_based,L2_none,0.18832766037126183,1,1.97000008483883e-05,Rule-based heuristic selected L2_none for p_eff=0.02.
+breast_cancer,42,0.02,noise_unaware,L2_none,0.19724727402004527,12,12.19161829999939,"[noise_unaware] Selected L2_none with score 0.1972 (val_loss=0.1801, CNOTs=0, depth=6) under p_eff=0.02."
+breast_cancer,42,0.02,resource_unaware,L2_none,0.18832766037126183,12,12.191627599999265,"[resource_unaware] Selected L2_none with score 0.1883 (val_loss=0.1883, CNOTs=0, depth=6) under p_eff=0.02."
+breast_cancer,42,0.02,per_noise_val_tuned,L2_none,0.18832766037126183,12,12.191620699999476,"[per_noise_val_tuned] Selected L2_none with score 0.1883 (val_loss=0.1883, CNOTs=0, depth=6) under p_eff=0.02."
+breast_cancer,42,0.05,objective_adaptive,L2_none,0.24391656830446923,12,12.102394300000014,"[objective_adaptive] Selected L2_none with score 0.2439 (val_loss=0.2022, CNOTs=0, depth=6) under p_eff=0.05."
+breast_cancer,42,0.05,rule_based,L1_none,0.34492827600618425,1,1.9099999917671084e-05,Rule-based heuristic selected L1_none for p_eff=0.05.
+breast_cancer,42,0.05,noise_unaware,L2_none,0.19724727402004527,12,12.102369799998996,"[noise_unaware] Selected L2_none with score 0.1972 (val_loss=0.1801, CNOTs=0, depth=6) under p_eff=0.05."
+breast_cancer,42,0.05,resource_unaware,L2_none,0.2022177368385717,12,12.102378999998109,"[resource_unaware] Selected L2_none with score 0.2022 (val_loss=0.2022, CNOTs=0, depth=6) under p_eff=0.05."
+breast_cancer,42,0.05,per_noise_val_tuned,L2_none,0.2022177368385717,12,12.10237479999887,"[per_noise_val_tuned] Selected L2_none with score 0.2022 (val_loss=0.2022, CNOTs=0, depth=6) under p_eff=0.05."
+breast_cancer,123,0.0,objective_adaptive,L2_none,0.17813942377417005,12,1.2779525999976613,"[objective_adaptive] Selected L2_none with score 0.1781 (val_loss=0.1610, CNOTs=0, depth=6) under p_eff=0.0."
+breast_cancer,123,0.0,rule_based,L4_linear,0.14456399433314565,1,5.0499998906161636e-05,Rule-based heuristic selected L4_linear for p_eff=0.0.
+breast_cancer,123,0.0,noise_unaware,L2_none,0.17813942377417005,12,1.2778902999998536,"[noise_unaware] Selected L2_none with score 0.1781 (val_loss=0.1610, CNOTs=0, depth=6) under p_eff=0.0."
+breast_cancer,123,0.0,resource_unaware,L6_linear,0.14370578197602346,12,1.2779161999969801,"[resource_unaware] Selected L6_linear with score 0.1437 (val_loss=0.1437, CNOTs=18, depth=30) under p_eff=0.0."
+breast_cancer,123,0.0,per_noise_val_tuned,L6_linear,0.14370578197602346,12,1.2779440999984217,"[per_noise_val_tuned] Selected L6_linear with score 0.1437 (val_loss=0.1437, CNOTs=18, depth=30) under p_eff=0.0."
+breast_cancer,123,0.005,objective_adaptive,L2_none,0.18312886143149637,12,11.991504399997211,"[objective_adaptive] Selected L2_none with score 0.1831 (val_loss=0.1632, CNOTs=0, depth=6) under p_eff=0.005."
+breast_cancer,123,0.005,rule_based,L2_linear,0.19705043343264222,1,3.0499999411404133e-05,Rule-based heuristic selected L2_linear for p_eff=0.005.
+breast_cancer,123,0.005,noise_unaware,L2_none,0.17813942377417005,12,11.991481999997632,"[noise_unaware] Selected L2_none with score 0.1781 (val_loss=0.1610, CNOTs=0, depth=6) under p_eff=0.005."
+breast_cancer,123,0.005,resource_unaware,L4_linear,0.16009015926715242,12,11.99149259999831,"[resource_unaware] Selected L4_linear with score 0.1601 (val_loss=0.1601, CNOTs=12, depth=20) under p_eff=0.005."
+breast_cancer,123,0.005,per_noise_val_tuned,L4_linear,0.16009015926715242,12,11.991485499998817,"[per_noise_val_tuned] Selected L4_linear with score 0.1601 (val_loss=0.1601, CNOTs=12, depth=20) under p_eff=0.005."
+breast_cancer,123,0.02,objective_adaptive,L2_none,0.19878378817319797,12,11.39722619999884,"[objective_adaptive] Selected L2_none with score 0.1988 (val_loss=0.1702, CNOTs=0, depth=6) under p_eff=0.02."
+breast_cancer,123,0.02,rule_based,L2_none,0.17020353293834092,1,1.849999898695387e-05,Rule-based heuristic selected L2_none for p_eff=0.02.
+breast_cancer,123,0.02,noise_unaware,L2_none,0.17813942377417005,12,11.397203600001376,"[noise_unaware] Selected L2_none with score 0.1781 (val_loss=0.1610, CNOTs=0, depth=6) under p_eff=0.02."
+breast_cancer,123,0.02,resource_unaware,L2_none,0.17020353293834092,12,11.397212899999431,"[resource_unaware] Selected L2_none with score 0.1702 (val_loss=0.1702, CNOTs=0, depth=6) under p_eff=0.02."
+breast_cancer,123,0.02,per_noise_val_tuned,L2_none,0.17020353293834092,12,11.397208900001715,"[per_noise_val_tuned] Selected L2_none with score 0.1702 (val_loss=0.1702, CNOTs=0, depth=6) under p_eff=0.02."
+breast_cancer,123,0.05,objective_adaptive,L2_none,0.23325025434112573,12,10.725276100001793,"[objective_adaptive] Selected L2_none with score 0.2333 (val_loss=0.1856, CNOTs=0, depth=6) under p_eff=0.05."
+breast_cancer,123,0.05,rule_based,L1_none,0.3339174902640015,1,1.840000186348334e-05,Rule-based heuristic selected L1_none for p_eff=0.05.
+breast_cancer,123,0.05,noise_unaware,L2_none,0.17813942377417005,12,10.725253499997052,"[noise_unaware] Selected L2_none with score 0.1781 (val_loss=0.1610, CNOTs=0, depth=6) under p_eff=0.05."
+breast_cancer,123,0.05,resource_unaware,L2_none,0.18557487528615252,12,10.725262299998576,"[resource_unaware] Selected L2_none with score 0.1856 (val_loss=0.1856, CNOTs=0, depth=6) under p_eff=0.05."
+breast_cancer,123,0.05,per_noise_val_tuned,L2_none,0.18557487528615252,12,10.725257499998406,"[per_noise_val_tuned] Selected L2_none with score 0.1856 (val_loss=0.1856, CNOTs=0, depth=6) under p_eff=0.05."
+moons,42,0.0,objective_adaptive,L4_linear,0.2569564901519423,12,0.7156830000021728,"[objective_adaptive] Selected L4_linear with score 0.2570 (val_loss=0.1862, CNOTs=4, depth=16) under p_eff=0.0."
+moons,42,0.0,rule_based,L4_linear,0.18624220443765654,1,1.8399998225504532e-05,Rule-based heuristic selected L4_linear for p_eff=0.0.
+moons,42,0.0,noise_unaware,L4_linear,0.2569564901519423,12,0.7156607000033546,"[noise_unaware] Selected L4_linear with score 0.2570 (val_loss=0.1862, CNOTs=4, depth=16) under p_eff=0.0."
+moons,42,0.0,resource_unaware,L6_linear,0.17309906438757414,12,0.7156708000038634,"[resource_unaware] Selected L6_linear with score 0.1731 (val_loss=0.1731, CNOTs=6, depth=24) under p_eff=0.0."
+moons,42,0.0,per_noise_val_tuned,L6_linear,0.17309906438757414,12,0.7156657000014093,"[per_noise_val_tuned] Selected L6_linear with score 0.1731 (val_loss=0.1731, CNOTs=6, depth=24) under p_eff=0.0."
+moons,42,0.005,objective_adaptive,L4_none,0.28674650689215375,12,1.0175477000011597,"[objective_adaptive] Selected L4_none with score 0.2867 (val_loss=0.2480, CNOTs=0, depth=12) under p_eff=0.005."
+moons,42,0.005,rule_based,L2_linear,0.24694245298789191,1,3.1200001103570685e-05,Rule-based heuristic selected L2_linear for p_eff=0.005.
+moons,42,0.005,noise_unaware,L4_linear,0.2569564901519423,12,1.0175247000006493,"[noise_unaware] Selected L4_linear with score 0.2570 (val_loss=0.1862, CNOTs=4, depth=16) under p_eff=0.005."
+moons,42,0.005,resource_unaware,L6_linear,0.19131422938737916,12,1.0175334999985353,"[resource_unaware] Selected L6_linear with score 0.1913 (val_loss=0.1913, CNOTs=6, depth=24) under p_eff=0.005."
+moons,42,0.005,per_noise_val_tuned,L6_linear,0.19131422938737916,12,1.0175294000000576,"[per_noise_val_tuned] Selected L6_linear with score 0.1913 (val_loss=0.1913, CNOTs=6, depth=24) under p_eff=0.005."
+moons,42,0.02,objective_adaptive,L2_none,0.31197383986048904,12,0.9228397000006225,"[objective_adaptive] Selected L2_none with score 0.3120 (val_loss=0.2879, CNOTs=0, depth=6) under p_eff=0.02."
+moons,42,0.02,rule_based,L2_none,0.28786435434000884,1,1.8700000509852543e-05,Rule-based heuristic selected L2_none for p_eff=0.02.
+moons,42,0.02,noise_unaware,L4_linear,0.2569564901519423,12,0.9228027999997721,"[noise_unaware] Selected L4_linear with score 0.2570 (val_loss=0.1862, CNOTs=4, depth=16) under p_eff=0.02."
+moons,42,0.02,resource_unaware,L4_linear,0.25594704970843996,12,0.9228113000026497,"[resource_unaware] Selected L4_linear with score 0.2559 (val_loss=0.2559, CNOTs=4, depth=16) under p_eff=0.02."
+moons,42,0.02,per_noise_val_tuned,L4_linear,0.25594704970843996,12,0.9228053000042564,"[per_noise_val_tuned] Selected L4_linear with score 0.2559 (val_loss=0.2559, CNOTs=4, depth=16) under p_eff=0.02."
+moons,42,0.05,objective_adaptive,L2_none,0.33938425405001826,12,0.616163200000301,"[objective_adaptive] Selected L2_none with score 0.3394 (val_loss=0.3038, CNOTs=0, depth=6) under p_eff=0.05."
+moons,42,0.05,rule_based,L1_none,0.4275341774280889,1,1.809999957913533e-05,Rule-based heuristic selected L1_none for p_eff=0.05.
+moons,42,0.05,noise_unaware,L4_linear,0.2569564901519423,12,0.6161409000014828,"[noise_unaware] Selected L4_linear with score 0.2570 (val_loss=0.1862, CNOTs=4, depth=16) under p_eff=0.05."
+moons,42,0.05,resource_unaware,L4_none,0.30087640348525013,12,0.6161511999998766,"[resource_unaware] Selected L4_none with score 0.3009 (val_loss=0.3009, CNOTs=0, depth=12) under p_eff=0.05."
+moons,42,0.05,per_noise_val_tuned,L4_none,0.30087640348525013,12,0.616145800002414,"[per_noise_val_tuned] Selected L4_none with score 0.3009 (val_loss=0.3009, CNOTs=0, depth=12) under p_eff=0.05."
+moons,123,0.0,objective_adaptive,L4_linear,0.22741811134075116,12,0.5970319999978528,"[objective_adaptive] Selected L4_linear with score 0.2274 (val_loss=0.1567, CNOTs=4, depth=16) under p_eff=0.0."
+moons,123,0.0,rule_based,L4_linear,0.15670382562646545,1,1.8999999156221747e-05,Rule-based heuristic selected L4_linear for p_eff=0.0.
+moons,123,0.0,noise_unaware,L4_linear,0.22741811134075116,12,0.5970076999983576,"[noise_unaware] Selected L4_linear with score 0.2274 (val_loss=0.1567, CNOTs=4, depth=16) under p_eff=0.0."
+moons,123,0.0,resource_unaware,L6_circular,0.1237724131913652,12,0.5970194000001356,"[resource_unaware] Selected L6_circular with score 0.1238 (val_loss=0.1238, CNOTs=12, depth=24) under p_eff=0.0."
+moons,123,0.0,per_noise_val_tuned,L6_circular,0.1237724131913652,12,0.5970138000011502,"[per_noise_val_tuned] Selected L6_circular with score 0.1238 (val_loss=0.1238, CNOTs=12, depth=24) under p_eff=0.0."
+moons,123,0.005,objective_adaptive,L4_linear,0.27274837014720926,12,0.9086795000002894,"[objective_adaptive] Selected L4_linear with score 0.2727 (val_loss=0.1766, CNOTs=4, depth=16) under p_eff=0.005."
+moons,123,0.005,rule_based,L2_linear,0.26436454316808394,1,4.13999987358693e-05,Rule-based heuristic selected L2_linear for p_eff=0.005.
+moons,123,0.005,noise_unaware,L4_linear,0.22741811134075116,12,0.9086454999996931,"[noise_unaware] Selected L4_linear with score 0.2274 (val_loss=0.1567, CNOTs=4, depth=16) under p_eff=0.005."
+moons,123,0.005,resource_unaware,L6_linear,0.1509898476634731,12,0.9086580000002868,"[resource_unaware] Selected L6_linear with score 0.1510 (val_loss=0.1510, CNOTs=6, depth=24) under p_eff=0.005."
+moons,123,0.005,per_noise_val_tuned,L6_linear,0.1509898476634731,12,0.9086771000038425,"[per_noise_val_tuned] Selected L6_linear with score 0.1510 (val_loss=0.1510, CNOTs=6, depth=24) under p_eff=0.005."
+moons,123,0.02,objective_adaptive,L2_linear,0.35805530759466836,12,0.886864299998706,"[objective_adaptive] Selected L2_linear with score 0.3581 (val_loss=0.2930, CNOTs=2, depth=8) under p_eff=0.02."
+moons,123,0.02,rule_based,L2_none,0.39628142073643324,1,1.8300001102034003e-05,Rule-based heuristic selected L2_none for p_eff=0.02.
+moons,123,0.02,noise_unaware,L4_linear,0.22741811134075116,12,0.8868407999980263,"[noise_unaware] Selected L4_linear with score 0.2274 (val_loss=0.1567, CNOTs=4, depth=16) under p_eff=0.02."
+moons,123,0.02,resource_unaware,L6_linear,0.23556401520954787,12,0.8868499999989581,"[resource_unaware] Selected L6_linear with score 0.2356 (val_loss=0.2356, CNOTs=6, depth=24) under p_eff=0.02."
+moons,123,0.02,per_noise_val_tuned,L6_linear,0.23556401520954787,12,0.8868442999992112,"[per_noise_val_tuned] Selected L6_linear with score 0.2356 (val_loss=0.2356, CNOTs=6, depth=24) under p_eff=0.02."
+moons,123,0.05,objective_adaptive,L4_none,0.43251054331679384,12,0.7620735999989847,"[objective_adaptive] Selected L4_none with score 0.4325 (val_loss=0.3554, CNOTs=0, depth=12) under p_eff=0.05."
+moons,123,0.05,rule_based,L1_none,0.5399235179077718,1,1.8399998225504532e-05,Rule-based heuristic selected L1_none for p_eff=0.05.
+moons,123,0.05,noise_unaware,L4_linear,0.22741811134075116,12,0.7620515999988129,"[noise_unaware] Selected L4_linear with score 0.2274 (val_loss=0.1567, CNOTs=4, depth=16) under p_eff=0.05."
+moons,123,0.05,resource_unaware,L2_linear,0.35277746378163405,12,0.7620589999969525,"[resource_unaware] Selected L2_linear with score 0.3528 (val_loss=0.3528, CNOTs=2, depth=8) under p_eff=0.05."
+moons,123,0.05,per_noise_val_tuned,L2_linear,0.35277746378163405,12,0.7620719999977155,"[per_noise_val_tuned] Selected L2_linear with score 0.3528 (val_loss=0.3528, CNOTs=2, depth=8) under p_eff=0.05."

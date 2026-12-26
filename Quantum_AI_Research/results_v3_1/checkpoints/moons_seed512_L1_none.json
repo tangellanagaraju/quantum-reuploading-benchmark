@@ -1,0 +1,24 @@
+{
+  "n_qubits": 2,
+  "depth": 1,
+  "entanglement": "none",
+  "noise_rate": 0.0,
+  "noise_channel": "none",
+  "alpha": 1.0,
+  "logit_scale": 3.0,
+  "seed": 512,
+  "train_time": 7.948754900000495,
+  "resources": {
+    "n_qubits": 2,
+    "depth": 1,
+    "entanglement": "none",
+    "circuit_depth": 3,
+    "cnot_gates": 0,
+    "rotation_gates": 6,
+    "total_gates": 6,
+    "circuit_trainable_parameters": 6,
+    "readout_parameters": 3,
+    "trainable_parameters": 9,
+    "resource_accounting_version": "v2.0-canonical-dag"
+  }
+}

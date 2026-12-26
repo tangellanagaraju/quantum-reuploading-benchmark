@@ -1,0 +1,24 @@
+{
+  "name": "moons",
+  "n_components_requested": 4,
+  "n_components_actual": 2,
+  "n_samples_total": 300,
+  "n_train": 180,
+  "n_val": 60,
+  "n_test": 60,
+  "class_counts_train": {
+    "0": 90,
+    "1": 90
+  },
+  "pca_applied": false,
+  "pca_explained_variance_ratio": null,
+  "q_min": 0.0,
+  "q_max": 3.141592653589793,
+  "seed": 42,
+  "feature_range": [
+    0.0,
+    3.141592653589793
+  ],
+  "feature_min_actual": 0.0,
+  "feature_max_actual": 3.141592653589793
+}

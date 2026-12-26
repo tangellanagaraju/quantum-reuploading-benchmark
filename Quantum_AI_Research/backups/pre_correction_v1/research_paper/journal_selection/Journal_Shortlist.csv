@@ -1,0 +1,11 @@
+rank,journal_name,publisher,issn_print,issn_electronic,scopus_status,citescore,quartile,publication_fee,mandatory_apc,review_timeline,recommendation_category
+1,Quantum Machine Intelligence (QMI),Springer Nature,2524-4906,2524-4914,Active,6.5,Q1/Q2,$0 (Subscription route),$0,38 days to 1st decision,First-Choice Recommendation
+2,IEEE Transactions on Neural Networks and Learning Systems (TNNLS),IEEE,2162-237X,2162-2388,Active,20.2,Q1,$0 (Subscription route),$0,65 days to 1st decision,Second-Choice Recommendation
+3,Quantum Information Processing (QINP),Springer Nature,1570-0755,1573-1332,Active,4.2,Q2,$0 (Subscription route),$0,45 days to 1st decision,Third-Choice (Backup)
+4,Neural Networks,Elsevier,0893-6080,1879-2782,Active,14.0,Q1,$0 (Subscription route),$0,55 days to 1st decision,Alternative Shortlist
+5,Applied Soft Computing,Elsevier,1568-4946,1872-9681,Active,15.2,Q1,$0 (Subscription route),$0,50 days to 1st decision,Alternative Shortlist
+6,IEEE Transactions on Quantum Engineering (TQE),IEEE,2689-1808,2689-1808,Active,6.8,Q1/Q2,$0 (Free / Society agreements),$0,42 days to 1st decision,Alternative Shortlist
+7,Neurocomputing,Elsevier,0925-2312,1872-8294,Active,10.5,Q1,$0 (Subscription route),$0,60 days to 1st decision,Alternative Shortlist
+8,ACM Transactions on Quantum Computing (TQC),ACM,2643-6809,2643-6817,Active,5.1,Q1,$0 (ACM Open / Subscription),$0,70 days to 1st decision,Alternative Shortlist
+9,Knowledge-Based Systems,Elsevier,0950-7051,1874-5601,Active,16.0,Q1,$0 (Subscription route),$0,52 days to 1st decision,Alternative Shortlist
+10,IEEE Transactions on Emerging Topics in Computational Intelligence,IEEE,2471-285X,2471-285X,Active,9.2,Q1,$0 (Subscription route),$0,58 days to 1st decision,Alternative Shortlist

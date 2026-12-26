@@ -1,0 +1,13 @@
+# Quantum Machine Learning Baseline Configuration (Placeholder for Phase 10)
+experiment:
+  name: quantum_baselines
+  random_seeds: [42, 43, 44, 45, 46]
+  backend: pennylane_default_qubit
+
+circuit:
+  num_qubits: 4
+  depths: [1, 2, 4, 6]
+  entanglement: linear
+  encoding: angle_ry
+  shots: null  # null = exact expectation; integer = finite-shot sampling
+

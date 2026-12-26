@@ -1,0 +1,72 @@
+# configs/revised_protocol_v3.yaml
+# ==================================
+# Phase 13A — Revised Pre-Registered Experimental Protocol v3.0
+# Preserves original configs/final_evaluation.yaml untouched.
+
+protocol:
+  version: "3.0-revised-pilot"
+  output_dir: "results_v2"
+  test_split_access: "LOCKED_UNTIL_USER_APPROVAL"
+  primary_metric: "val_macro_f1"
+  secondary_metrics:
+    - val_balanced_accuracy
+    - val_accuracy
+    - val_mcc
+    - val_roc_auc
+    - multi_objective_score
+    - cnot_gates
+    - circuit_depth
+    - selection_time_s
+
+seeds:
+  pilot: [42, 123]
+  full: [42, 123, 2024, 2025, 2026, 7, 13, 99, 256, 512]
+
+datasets:
+  - name: "breast_cancer"
+    n_qubits: 4
+  - name: "moons"
+    n_qubits: 2
+  - name: "circles"
+    n_qubits: 2
+
+candidate_space:
+  depths: [1, 2, 4, 6]
+  entanglements: ["none", "linear", "circular"]
+
+training:
+  epochs: 25
+  batch_size: 16
+  learning_rate: 0.06
+  patience: 8
+  logit_scale: 3.0
+  loss_function: "binary_cross_entropy_logaddexp"
+
+resource_budget:
+  max_circuit_depth: 35
+  max_cnot_gates: 24
+  max_total_gates: 100
+  max_trainable_parameters: 80
+  D_max: 35.0
+  G_max: 24.0
+  P_max: 80.0
+  lambda_g: 0.15
+  lambda_d: 0.10
+  lambda_r: 0.20
+
+noise_rates:
+  pilot: [0.000, 0.005, 0.020, 0.050]
+  full: [0.000, 0.001, 0.005, 0.010, 0.020, 0.050]
+
+hardware_inspired_simulation:
+  label: "Assumed representative superconducting transmon parameters (NOT timestamped calibration)"
+  basis_gates: ["rz", "sx", "x", "cx", "id"]
+  coupling_map: [[0, 1], [1, 0], [1, 2], [2, 1], [2, 3], [3, 2]]
+  t1_us: 50.0
+  t2_us: 70.0
+  single_gate_ns: 35.0
+  cnot_gate_ns: 300.0
+  single_depol_p: 0.0005
+  cnot_depol_p: 0.0100
+  readout_error_p: 0.0150
+  shots: [1024, 4096]

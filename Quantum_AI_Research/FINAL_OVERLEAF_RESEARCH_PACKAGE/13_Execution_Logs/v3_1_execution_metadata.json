@@ -1,0 +1,198 @@
+{
+  "protocol_version": "3.1-phase13c",
+  "resource_accounting_version": "v2.0-canonical-dag",
+  "total_wall_time_s": 3308.71,
+  "total_wall_time_min": 55.15,
+  "test_split_accessed": false,
+  "seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026,
+    7,
+    13,
+    99,
+    256,
+    512
+  ],
+  "datasets": [
+    "breast_cancer",
+    "moons",
+    "circles"
+  ],
+  "noise_rates": [
+    0.0,
+    0.001,
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "extra_noise_channels": [
+    "amplitude_damping",
+    "phase_damping",
+    "bit_flip"
+  ],
+  "row_counts": {
+    "bell_probe": 72,
+    "classical": 420,
+    "candidates": 2160,
+    "policy_comparison": 2160,
+    "ablations": 1260,
+    "noise_channels": 1890,
+    "hardware_inspired": 30
+  },
+  "shard_runtimes": [
+    {
+      "dataset": "breast_cancer",
+      "seed": 42,
+      "wall_time_s": 295.97
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 123,
+      "wall_time_s": 293.322
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 2024,
+      "wall_time_s": 293.139
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 2025,
+      "wall_time_s": 600.884
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 2026,
+      "wall_time_s": 725.776
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 7,
+      "wall_time_s": 783.529
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 13,
+      "wall_time_s": 966.798
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 99,
+      "wall_time_s": 898.229
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 256,
+      "wall_time_s": 1071.733
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 512,
+      "wall_time_s": 1546.188
+    },
+    {
+      "dataset": "moons",
+      "seed": 42,
+      "wall_time_s": 30.955
+    },
+    {
+      "dataset": "moons",
+      "seed": 123,
+      "wall_time_s": 32.232
+    },
+    {
+      "dataset": "moons",
+      "seed": 2024,
+      "wall_time_s": 282.354
+    },
+    {
+      "dataset": "moons",
+      "seed": 2025,
+      "wall_time_s": 301.008
+    },
+    {
+      "dataset": "moons",
+      "seed": 2026,
+      "wall_time_s": 450.045
+    },
+    {
+      "dataset": "moons",
+      "seed": 7,
+      "wall_time_s": 423.875
+    },
+    {
+      "dataset": "moons",
+      "seed": 13,
+      "wall_time_s": 250.446
+    },
+    {
+      "dataset": "moons",
+      "seed": 99,
+      "wall_time_s": 256.319
+    },
+    {
+      "dataset": "moons",
+      "seed": 256,
+      "wall_time_s": 211.461
+    },
+    {
+      "dataset": "moons",
+      "seed": 512,
+      "wall_time_s": 215.816
+    },
+    {
+      "dataset": "circles",
+      "seed": 42,
+      "wall_time_s": 230.886
+    },
+    {
+      "dataset": "circles",
+      "seed": 123,
+      "wall_time_s": 234.137
+    },
+    {
+      "dataset": "circles",
+      "seed": 2024,
+      "wall_time_s": 230.015
+    },
+    {
+      "dataset": "circles",
+      "seed": 2025,
+      "wall_time_s": 225.828
+    },
+    {
+      "dataset": "circles",
+      "seed": 2026,
+      "wall_time_s": 234.331
+    },
+    {
+      "dataset": "circles",
+      "seed": 7,
+      "wall_time_s": 223.615
+    },
+    {
+      "dataset": "circles",
+      "seed": 13,
+      "wall_time_s": 231.954
+    },
+    {
+      "dataset": "circles",
+      "seed": 99,
+      "wall_time_s": 233.557
+    },
+    {
+      "dataset": "circles",
+      "seed": 256,
+      "wall_time_s": 215.583
+    },
+    {
+      "dataset": "circles",
+      "seed": 512,
+      "wall_time_s": 210.37
+    }
+  ]
+}

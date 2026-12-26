@@ -1,0 +1,33 @@
+# Phase 10 — Hardware Validation & Calibrated Simulation Protocol
+protocol_version: "2.0.0-frozen"
+mode: "hardware_calibrated_simulation"
+target_architecture: "ibm_eagle_r3_127q"
+
+processor_specs:
+  name: "ibm_calibrated_eagle_r3"
+  n_qubits: 4
+  basis_gates: ["rz", "sx", "x", "cx", "id"]
+  coupling_map: [[0, 1], [1, 0], [1, 2], [2, 1], [2, 3], [3, 2]]
+  calibration_timestamp: "2026-11-30T12:00:00Z"
+  coherence_times:
+    t1_us: 50.0
+    t2_us: 70.0
+  gate_durations:
+    single_qubit_ns: 35.0
+    two_qubit_cnot_ns: 300.0
+  error_rates:
+    single_qubit_depol: 0.0005
+    two_qubit_cnot_depol: 0.0100
+    readout_error: 0.0150
+
+transpilation:
+  optimization_levels: [0, 1, 2, 3]
+  default_level: 2
+  seed_transpiler: 42
+
+benchmarking:
+  dataset: "breast_cancer"
+  n_qubits: 4
+  shots_list: [512, 1024, 4096]
+  test_sample_size: 25
+  seeds: [42, 123, 2024, 2025, 2026]

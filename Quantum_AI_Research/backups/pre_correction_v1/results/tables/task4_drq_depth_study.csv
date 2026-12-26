@@ -1,0 +1,5 @@
+n_layers,n_qubits,n_params,single_qubit_gates,two_qubit_gates,total_gates,final_train_loss,val_accuracy,balanced_accuracy,f1_score,training_time_s
+1,2,6,6,2,8,0.5012,0.95,0.95,0.9474,73.64
+2,2,12,12,4,16,0.2511,0.95,0.95,0.9524,125.62
+4,2,24,24,8,32,0.1413,0.975,0.975,0.9756,224.19
+6,2,36,36,12,48,0.1234,0.975,0.975,0.9756,364.86

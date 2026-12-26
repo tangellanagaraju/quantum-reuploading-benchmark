@@ -1,0 +1,3969 @@
+{
+  "manifest_version": "1.0-frozen-pre-test",
+  "protocol_version": "3.1-phase13d-frozen",
+  "resource_accounting_version": "v2.0-canonical-dag",
+  "test_split_access": "LOCKED_UNTIL_USER_APPROVAL",
+  "python_version": "3.14.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "software_dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "pennylane": "0.45.1",
+    "pennylane-lightning": "0.45.0",
+    "qiskit": "2.6.2",
+    "qiskit-aer": "0.18.4",
+    "torch": "2.15.0",
+    "matplotlib": "3.11.2",
+    "optuna": "5.1.0",
+    "pytest": "9.2.0",
+    "ruff": "0.17.6"
+  },
+  "seeds": [
+    42,
+    123,
+    2024,
+    2025,
+    2026,
+    7,
+    13,
+    99,
+    256,
+    512
+  ],
+  "datasets": [
+    "breast_cancer",
+    "moons",
+    "circles"
+  ],
+  "noise_rates_depolarizing": [
+    0.0,
+    0.001,
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "extra_noise_channels": {
+    "channels": [
+      "amplitude_damping",
+      "phase_damping",
+      "bit_flip"
+    ],
+    "rates": [
+      0.005,
+      0.02,
+      0.05
+    ]
+  },
+  "resource_budget": {
+    "max_qubits": 4,
+    "max_circuit_depth": 35,
+    "max_cnot_gates": 24,
+    "max_total_gates": 100,
+    "max_trainable_parameters": 80,
+    "D_max": 35.0,
+    "G_max": 24.0,
+    "P_max": 80.0,
+    "lambda_g": 0.15,
+    "lambda_d": 0.1,
+    "lambda_r": 0.2
+  },
+  "critical_file_sha256": {
+    "src/datasets/dataset_loader.py": "4fc8491149bca20a85d251b4ed0ba84cf44f780293ef3630470552a96769e08d",
+    "src/preprocessing/data_loader.py": "8c0692a8d0a71bc2e585f4e0a079c136135b5428343d53b8ecce731e17f2e6aa",
+    "src/optimization/resource_optimizer.py": "16c664d39a0db760927c7ef86823272995941b53fe7117199e2ea0a98a91424c",
+    "src/optimization/controller.py": "921d96b793619592a28223e1a3e6dc2c8271a2ed033798a1cdb1dbd651e158ff",
+    "src/adaptive_circuits/adaptive_qnn.py": "b9d0582dfb8df5a2fbbf1b2f0fdb1e14c07bf54dca766b1d278b90513911fd49",
+    "src/adaptive_circuits/noise_aware_drq.py": "5737f2fbe09cecc8bd5ace45fc7b7da2500f4a018a7d2b65afe3d6732736684d",
+    "src/hardware_validation/circuit_converter.py": "d576cb1d1d018f791c7baa3211ffe8446d5928ce964283d5426c5550eb193fe3",
+    "src/hardware_validation/hardware_simulator.py": "fd9904725c063f321c02c15f1f698a057b8a8c1627a0eea388645935e4cbd97c",
+    "src/classical_models/mlp.py": "3a079c5cdd0916d212cc19b9d7af6c1ef19f61067b535ce2394b826a8d1ab2b3",
+    "src/classical_models/rff_baseline.py": "e28dd797925160fbbf9e4c3dcab016d026083c2b5bcd9aeef79c438965f5c51e",
+    "src/statistical_analysis/bootstrap.py": "1c719ee8e41905ec7850f8e795d23bd5ca8adc03f104c30fb06ccf0b45c0b87f",
+    "src/statistical_analysis/hypothesis_testing.py": "955e35d474c100507744fd003f3cef4a87979233a0bdcb6031d138434ab0964d",
+    "src/statistical_analysis/multiple_testing.py": "1d7b4dedc2350638a92af1086a6d3a8d29358fa6880ccceb8c3a016fde10fa33",
+    "src/statistical_analysis/effect_sizes.py": "ab51778746fceaf1e6c5bb3fa97c7befd38059597dcb5d4aab16d07b99074e3d",
+    "configs/revised_protocol_v3_1.yaml": "dc3fc1acd420499cccdcd8a9fc8a8ead18be6aefcc4a66362c304b7749df8391",
+    "configs/resource_constraints.yaml": "8790add3e1e1a2947b30b3be80780a0c8348912830deccf325d24cd3fd3105ed",
+    "configs/hardware_validation.yaml": "123832775d882ff458e408bfccf182ef5416adb6fc4a7c121d51799ff2f2c011",
+    "scripts/run_full_revalidation_v3_1.py": "5c400ecec0b265232ba87fb2320dcf15cf7afb610870661dade539a7a08d1115",
+    "scripts/run_phase13c_analysis_tables_and_figures.py": "53088adee725076948f332750a943a73c1c814da75a3c926d0ccc92c4aa5b10c"
+  },
+  "frozen_train_val_splits": {
+    "breast_cancer_seed42": {
+      "dataset": "breast_cancer",
+      "seed": 42,
+      "n_train": 341,
+      "n_val": 114,
+      "n_test_expected": 114,
+      "train_val_sha256": "f84c9b19d82113f0a04b3d3ca4491e8e7959a50c14d00dbb8635cab5d10007c6",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "breast_cancer_seed123": {
+      "dataset": "breast_cancer",
+      "seed": 123,
+      "n_train": 341,
+      "n_val": 114,
+      "n_test_expected": 114,
+      "train_val_sha256": "731a81ca6e16f73d43bdff07dc00c6c7e8f234b4f7c51a16ee07ad25200445b7",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "breast_cancer_seed2024": {
+      "dataset": "breast_cancer",
+      "seed": 2024,
+      "n_train": 341,
+      "n_val": 114,
+      "n_test_expected": 114,
+      "train_val_sha256": "4dcf75e45b91affbf1c407de24142462ada4e740c6e2446476ecec7535cbfbd6",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "breast_cancer_seed2025": {
+      "dataset": "breast_cancer",
+      "seed": 2025,
+      "n_train": 341,
+      "n_val": 114,
+      "n_test_expected": 114,
+      "train_val_sha256": "9b04d7ab19a6d4e17215269ccc1a228dd8ab5ad31d554b9793e33681c0b573b0",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "breast_cancer_seed2026": {
+      "dataset": "breast_cancer",
+      "seed": 2026,
+      "n_train": 341,
+      "n_val": 114,
+      "n_test_expected": 114,
+      "train_val_sha256": "3d84d666dd8096843bf777652fa146107bc1f634497d0bf20b9131ec86bd4d13",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "breast_cancer_seed7": {
+      "dataset": "breast_cancer",
+      "seed": 7,
+      "n_train": 341,
+      "n_val": 114,
+      "n_test_expected": 114,
+      "train_val_sha256": "900922fd1192690e88e7f102092f201d3f7a5aa84a4e585e3eb7016b91da3c0a",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "breast_cancer_seed13": {
+      "dataset": "breast_cancer",
+      "seed": 13,
+      "n_train": 341,
+      "n_val": 114,
+      "n_test_expected": 114,
+      "train_val_sha256": "9a5b56dee312b32a1424f71dd5191a2d4a2a6ad0aab6ade73345dcf71c4b8785",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "breast_cancer_seed99": {
+      "dataset": "breast_cancer",
+      "seed": 99,
+      "n_train": 341,
+      "n_val": 114,
+      "n_test_expected": 114,
+      "train_val_sha256": "50a46a093c04f1927108f518ec2a18df28d5209838b58d27adb1aa40793a0768",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "breast_cancer_seed256": {
+      "dataset": "breast_cancer",
+      "seed": 256,
+      "n_train": 341,
+      "n_val": 114,
+      "n_test_expected": 114,
+      "train_val_sha256": "0cef99e97414650747764d0d30f134634e57ad87532aafc0a2ca65717c32694b",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "breast_cancer_seed512": {
+      "dataset": "breast_cancer",
+      "seed": 512,
+      "n_train": 341,
+      "n_val": 114,
+      "n_test_expected": 114,
+      "train_val_sha256": "198e508ae8f0fbf61814eecdb7ccb43ed5e6bfe9e96f0beb8a3ed580bfb3662e",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "moons_seed42": {
+      "dataset": "moons",
+      "seed": 42,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "5bb293bce1dfcaa3a6b90f29cca344c02eada31b35af5966f07f02c61d325fa7",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "moons_seed123": {
+      "dataset": "moons",
+      "seed": 123,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "3840560ef3466ad472d7f4a5cbfedc74e3b9bfa1439b0c46125987ad6199e122",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "moons_seed2024": {
+      "dataset": "moons",
+      "seed": 2024,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "7354df0ab2af202b53f549b2eab6e4ff4a0375861efa4fe3b64f652bc29a4f0e",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "moons_seed2025": {
+      "dataset": "moons",
+      "seed": 2025,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "87c79ab441ec03667982f313d0f6ff9baab389626b789fc80bd30f1e5c79df94",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "moons_seed2026": {
+      "dataset": "moons",
+      "seed": 2026,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "f3432e868b2db0cfe442b7ce0d99a83d78c95e418a670d6e3669407d8b07c9ea",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "moons_seed7": {
+      "dataset": "moons",
+      "seed": 7,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "73d0f8b79facca634078d885eb3ee6cb3a9fcc3694c34a77c00ca24d8312df49",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "moons_seed13": {
+      "dataset": "moons",
+      "seed": 13,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "d290ada714827d5209c3faa6c4c03f6ac5085f0b1b9bd2bd54ae2b5b20168a05",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "moons_seed99": {
+      "dataset": "moons",
+      "seed": 99,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "9a3006c90e21d8f3f95e942583d5385f2ad4191163b13d5590f52ca766a474a4",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "moons_seed256": {
+      "dataset": "moons",
+      "seed": 256,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "a2a1c0606514995bcda42cdd9eec941d65d0e2428c1ce951d20eba53db87b435",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "moons_seed512": {
+      "dataset": "moons",
+      "seed": 512,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "0a6c48bd838bbf111bd740d51e4b44affced9c8182d5b98cd6afd548ecece317",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "circles_seed42": {
+      "dataset": "circles",
+      "seed": 42,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "fdb491edfb07ab878e5f65456f2a0cdd21438279610530f0f7d95690686e4070",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "circles_seed123": {
+      "dataset": "circles",
+      "seed": 123,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "ffd4f37f6fa88b4c31e93ca05c67875647f4db6dac1c204d87adcae2d5c28399",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "circles_seed2024": {
+      "dataset": "circles",
+      "seed": 2024,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "2e04713f5df03fea18e93c19b8ecc72b987cde486a722d04266e46cb46f9ec1c",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "circles_seed2025": {
+      "dataset": "circles",
+      "seed": 2025,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "5dde9147deb7266999daab0644dd95cfe7f7055f6b3721980444f278bd4f7a1d",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "circles_seed2026": {
+      "dataset": "circles",
+      "seed": 2026,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "e57be3560e4a8777c3b2fbf9bec4e24ec814c0301356ce48a30eea35ed4226f9",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "circles_seed7": {
+      "dataset": "circles",
+      "seed": 7,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "daff9716d689fb7a95fbca497e0c2c160b7f1bd0779190ecd2da54e914251e20",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "circles_seed13": {
+      "dataset": "circles",
+      "seed": 13,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "c2b38dda6cc1c025b2b46da082bc5f7f216772f78a9659b7d17127ea68fc2ebc",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "circles_seed99": {
+      "dataset": "circles",
+      "seed": 99,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "683396f2a45351384127983870436aa65f943df53f7b15cf9dcddbc5f70cf797",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "circles_seed256": {
+      "dataset": "circles",
+      "seed": 256,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "10de2b0def5fced3d3501b126d6d702c211b8706caf8ebf6c50ba37046c83680",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    },
+    "circles_seed512": {
+      "dataset": "circles",
+      "seed": 512,
+      "n_train": 120,
+      "n_val": 40,
+      "n_test_expected": 40,
+      "train_val_sha256": "ad1dd6275c1fd991bb49abb5cc0aa60b48719fcead937b1fb46cfa235dc59cac",
+      "test_partition_status": "LOCKED_UNHASHED_UNTIL_APPROVAL"
+    }
+  },
+  "frozen_checkpoints_count": 360,
+  "frozen_checkpoints": [
+    {
+      "file": "breast_cancer_seed123_L1_circular.npz",
+      "npz_sha256": "999c674e00203379c6f9f53c3792bd8a747e4be6062e145b153aea3187f00d13",
+      "json_sha256": "d85b7204d658730335566b63f0e77733ecedb71c14805eca86e95fe3faf9120d",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L1_linear.npz",
+      "npz_sha256": "91bf68f22e801f14726768a7ba9c0b22345e99408f196f6e943b532027daaa09",
+      "json_sha256": "8462402767e4837c97064b826b07cd3e3c475c0c8bdd427d86c9237525e90e95",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L1_none.npz",
+      "npz_sha256": "ef66592bbe5c414b442aa0522c5e9f80cdc06b596325417efa7fdad98b991d10",
+      "json_sha256": "0e6a1cdcc988f1dd9fbdf936aecc0899579e950fb0d0d0805c54a68759f2cc34",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L2_circular.npz",
+      "npz_sha256": "b0ad546a09eada1dc4afd4251ad9c51c4499acce9151853554e3d99bb6eea8d2",
+      "json_sha256": "f3209dd92611b385fe3c74f4175166e0f52811bd42d56f050d476d2ed9ddbd37",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L2_linear.npz",
+      "npz_sha256": "80928e8b32c6e4cb28b89004c0c91737d51314981b54f40e523ac99e033ce039",
+      "json_sha256": "b4e4e27450f78295b4a0eabea057bd036d6715d9c6a0be57202731c8409b8749",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L2_none.npz",
+      "npz_sha256": "86974bd145cbf1f34811514fdaa5538455f420197448f3286e3a74750a8466bf",
+      "json_sha256": "c677b2724b4eb54073e00b81f57cb39bd03fb99da6ee0e82547f38e734ffa98f",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L4_circular.npz",
+      "npz_sha256": "43aeb435bdb044160b6b5a3e2a603fe3908aa12a5ec2a22b6ee607311e57ccdb",
+      "json_sha256": "a92e6a10e43af3609a05d2c7fd0ed653d315fa3d27169165cd66d9dfa6a4a07d",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L4_linear.npz",
+      "npz_sha256": "6dd3fb470c989fe34cbf8da4c3e7689ff2669f5fb3792e508d145c4c12f0a602",
+      "json_sha256": "cfd081fc6e0ababd0e351dda255c2e80fddf5b383a382dbabdec219d684c40c5",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L4_none.npz",
+      "npz_sha256": "6fe3246166b0178df20d3cd9b9e158a39e2a74270bc05e13e14a268c2794454c",
+      "json_sha256": "d6e4c00fc5bb2a5a47ef8e2dbd6030cb1d6183cdaf20853e5e2837428996b770",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L6_circular.npz",
+      "npz_sha256": "4aa9e5a5d070128748c41f2ce6ad0fa3e4e6ea3c5cff1574e807f6ce6a442f0b",
+      "json_sha256": "99b315e31d39a980d130c62221a969ce58768628eff7687f0049a565c2e479d2",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L6_linear.npz",
+      "npz_sha256": "d17fe716e6c4de2720a34d68e7193dcf32a0a6643afbc73334bca49a202a2636",
+      "json_sha256": "2148a8c2f2b7b343fc842cdabc9c123b85484847e35db3bd1aa91bd86001f737",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed123_L6_none.npz",
+      "npz_sha256": "b3604b1811cb3ad4002fce0b9e6f33acfcd2077ba91e0fcbae4db0b4ec49c866",
+      "json_sha256": "cc2d93c4676f0a819b2a38b0c2233e3336131fe8fcdafd7c0cdab00e7b09a065",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L1_circular.npz",
+      "npz_sha256": "6561f9fc41eb7f075f6c6940054e1def0d805d6ea0cd4a5bbb7c0ad09ab8f387",
+      "json_sha256": "ed9b1e9743baa591bfb09933f8413149e701f39099b958463daeab1fa64dc80c",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L1_linear.npz",
+      "npz_sha256": "2e19ef65c01e367163c106f153d2cfcb06a8fad6035fc5f694155ce230c54bc3",
+      "json_sha256": "f4f81b53401515786f35e874a5fc11cb66ec00dd7bcb0cc4be2a1a0421b65d0d",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L1_none.npz",
+      "npz_sha256": "4e58b70c448710c997c7143779f75c67ce5916c62d5b735ab0cfc70ac9d4f9bb",
+      "json_sha256": "7337c051f794a27872eb7777a84c684200f3d95f3289109753d9eac5feb5e56d",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L2_circular.npz",
+      "npz_sha256": "ec1c06d418c7f303af1150dc94a9f9b0a5f9469cbc84f878214951d4c7cf3b40",
+      "json_sha256": "5167f785028a21f97da2bc52cccdbf43efac250e0e9de440b4bd4942834951ca",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L2_linear.npz",
+      "npz_sha256": "7fca4a3aeb2418d784af30c3e85b1344d727f662ae5dcdef8c94835c6ff06c15",
+      "json_sha256": "9dea1305f5533f03d7b35c9e2f02f0c3c76688a755746d794389fc32c6ee2ab9",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L2_none.npz",
+      "npz_sha256": "b01d141e22906ae817c9b7ff422e18cc4a0fcffdc8d461d138994bac25684e35",
+      "json_sha256": "72d9a34eea77fa456809ad0cd40f53e14cc6590cea26bef4712f21e2999ff3bf",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L4_circular.npz",
+      "npz_sha256": "e385c53e5be5b2094ee331208156a1644f8d0fbd6e16a476dfec933a86de918c",
+      "json_sha256": "66bb6c162ff5ba5d05664831dc9cd2aaf7917d881ad87b565fa02dd3c4accc93",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L4_linear.npz",
+      "npz_sha256": "d05a03d3b90a63af30748d08edb3f2692c200fe7e9b4168a7539fd990e5dd9d6",
+      "json_sha256": "c764cd8933a593580eff1a89aebc377e6450bf3a1355cfb6fbf33a43097be100",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L4_none.npz",
+      "npz_sha256": "996f3da086bd7e75dc3d26767cd6c603ccc18492d369a4336bf3b6ac1169b571",
+      "json_sha256": "123bf79834a6d83cf7e4c31da4b4d82350f443d55fb320d614881b324f8e9a8e",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L6_circular.npz",
+      "npz_sha256": "6f32f6c618e6718c29cad922388190f6f5da9a483071c44c69c3a4ec4e0cd7a1",
+      "json_sha256": "2479453a89fe6341807d5a6d7044540502d5a27892ca75b547f2cfe1a731efdb",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L6_linear.npz",
+      "npz_sha256": "0f353ca00a4c0a4e30253fd40d4802a3bf6fbc3f15a281d35eeb9d6a901beb48",
+      "json_sha256": "2fea714ceb7af824a080bd93109b5349937801b68f00ef6dabd0e5ad2c269405",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed13_L6_none.npz",
+      "npz_sha256": "093b17d31048184a3511b608a5edb3511433576eefc2104289dfffe3faab03f5",
+      "json_sha256": "38abcdf833506d792eeda2375a34108bd20ae511a8c6fb4150e8d7d22ea91041",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L1_circular.npz",
+      "npz_sha256": "2e75c1ab8a91949999ac68debe6336bf0894e814966b67a9350e58bd328a389f",
+      "json_sha256": "bb50919c919b008ae0a9f7d6acc6e2a258c15f0cc011e96f714af4630c98420d",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L1_linear.npz",
+      "npz_sha256": "10642fb1c469dee1d4e4005cb3b9a4aa0589232c7ab3e6e1badfe43506676cae",
+      "json_sha256": "8ea051114c60d5ed2ef9e72055f8beb19e8a55579e9322c293f5a87375a8e3ca",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L1_none.npz",
+      "npz_sha256": "7ef4cf3df2a7571b3ab1b8991a097d14add5f50c53be4bb7db8ad358ed067f9d",
+      "json_sha256": "15e3551f6d7837b740e98575d1c1d7d0dda919e577bbbbf2450662e8f9643b43",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L2_circular.npz",
+      "npz_sha256": "03ee412ad90906090e0846d0dbf90650d03d35e5c0fc42e72d66a339adc1f776",
+      "json_sha256": "ad984c9b312fe3559a36a6e2e03f0fd177f86c9cafd5205ec199b23231e80ead",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L2_linear.npz",
+      "npz_sha256": "4f50aa7b20020b5b246d10ac267987d4cfe85ae2c982a71eeb0b41aa61ed14a6",
+      "json_sha256": "26c7e1799a8d67d0c3d959907f7ab3aa4e629c4a602f027a3b2d5c3fae8bc7a2",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L2_none.npz",
+      "npz_sha256": "cc8be7491f6451f83a3211db6c4033e8d61e7614e95f6abed52099a4c2e80855",
+      "json_sha256": "b565a17440e5e14f395b30be1005c3eb16b7720b9bbe49b67633adb28cf53035",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L4_circular.npz",
+      "npz_sha256": "5baef25505eee249ae58ffc83879199c858225748c3bb4d1f17caa396fac0e70",
+      "json_sha256": "d6dd578fa06c8b2d92744d9f05c3ebb15567fdca762e18c9c08e799c687bb845",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L4_linear.npz",
+      "npz_sha256": "c5e9f393f630f42a3d4f1f24e2e9b2354eecfc633783bd0e67f05d8bbb1d5ac5",
+      "json_sha256": "58cd9f01fd973e2cdd7d34deecd38a43510172528c52697150cef85c7108e5fc",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L4_none.npz",
+      "npz_sha256": "738028c932c11622956e78ed8e0e74b84e6b2202d2600677c19862ee8cd94662",
+      "json_sha256": "fff50439ad10dfa746c05d2d06b45d8173c2e45789c9bdaf634ae5834ea5b05b",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L6_circular.npz",
+      "npz_sha256": "2179a7fe62cb7e57d107de498354831f0940be70d4e5c36dde514d797c4f011e",
+      "json_sha256": "83c163097025c9a9bfbdf9341f374547db7a6f31716d5db8f65f3aa53c2fe90f",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L6_linear.npz",
+      "npz_sha256": "dd4eb1109deedb4afa13ad2701d30a86c158b266ac31449e88aad5487c639cb1",
+      "json_sha256": "431171ea2bba5ccd21dbfa50c9c3e0987314ca29699baf0f1d1651eca9d3b568",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2024_L6_none.npz",
+      "npz_sha256": "7cb91dea1bbc1a38291aac4fade24d25b6578fec138971ec92177f10dcadcccb",
+      "json_sha256": "941105e5ca9cb34166d22e03afbda177da0c058545a2f59cb16ca6810d2eb063",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L1_circular.npz",
+      "npz_sha256": "de7faed6027ca07927e676b3aba19ac130c62f586b713589be583403c229f8d1",
+      "json_sha256": "65d60fd268b022060e3b763597267721f43b2ded29ecd3568b91709a4ca7394c",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L1_linear.npz",
+      "npz_sha256": "a6e8670833cefd5fcbd7532d18ce554320c3fbd9bd7d4329c8175800124690fd",
+      "json_sha256": "ff4d47a4cd6630fe54b6224eee28d2d1a1beee74ae6dc00b9d955aac4f042689",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L1_none.npz",
+      "npz_sha256": "32dd760fc2bfbb020fafb606c42a59d5d715c5c565c64bd6e02af023ddbcbe57",
+      "json_sha256": "78e1bf2b0479dee20c661f0954db6b252865a2a5e5171f93c9a0938d8657c0e8",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L2_circular.npz",
+      "npz_sha256": "6d14aef0d4658cfdd970c604f8badfa895362e6b1f44e4dd3343a15bff03d365",
+      "json_sha256": "3f03cf3c5c4c0eb75c588e62072af99e770e96c414e0903f3f048b7aea720062",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L2_linear.npz",
+      "npz_sha256": "95f1b0ae4b26bb973ecf664a1ccfc97d470874c114426b8ab7f0a6e565ddd24e",
+      "json_sha256": "1b600facdae91b3d15394176a5d15d750d885e88db5e3f14bea751077ca3dda3",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L2_none.npz",
+      "npz_sha256": "49d7e3b6579ac3926ec124455ee0c05a6875e42bc8e5cb446f99225d6216fda4",
+      "json_sha256": "a19032c872c7e7324c6814ebc5fa85dd61e78d9ed769c12148868d07617a5c53",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L4_circular.npz",
+      "npz_sha256": "48b41c78d3a87a1d7c6e24451eaee1981d6002ee372324d90e42dd63a7eafa5d",
+      "json_sha256": "86c38393cda880a84360515fd176582afb20a2555204f0a2d0b24411de8af117",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L4_linear.npz",
+      "npz_sha256": "953bda688b448c22e3142591a418188393b6edb64bcc2e5e2f214ed868146e55",
+      "json_sha256": "67550756c0322a4bac3593b88f0682f663dfd1266218c66cf642ca21b91acc6e",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L4_none.npz",
+      "npz_sha256": "4180c90611e7189aef74994da3be9cfaaf127e5b13ce9964c9b901b722b4b27b",
+      "json_sha256": "2f4615a87e92b44f6cbf0ccc550b1a7ee4e3422574ad8b3de6f2fb0e4352af31",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L6_circular.npz",
+      "npz_sha256": "82d851d7c207e112d87e22405d6e70c275725658343d75b84f237b5a9d085bb3",
+      "json_sha256": "f6a5485e09021d99d5249963cc0efbc9a9559e2e00bb61cb5fb36cb530ff104b",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L6_linear.npz",
+      "npz_sha256": "fe6c19f004ec584318e333e71f45c8d9ef6fa863c40fe09b2b1fda7cf3176d35",
+      "json_sha256": "2c4a409537f820f7e2ccaa7e692aa2bd7ecaef8884c5c6bb7a5aa8df06d52f65",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2025_L6_none.npz",
+      "npz_sha256": "246d7963af31e0760ba0b382032ea64f4051227d642ea5a87181d8bd66931967",
+      "json_sha256": "d777a257cd8ba97460337b791c4ad9e4dab6ba67c06e1e818d9779aff2796a40",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L1_circular.npz",
+      "npz_sha256": "71c5918791e93cc70c16d9ef0fbb8224d8d5fbd1921f07212da3b290a55b8561",
+      "json_sha256": "3fb8099199af9246e393da3f20f84bb029fee9ba9b7b61d207be0ad4d573bd27",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L1_linear.npz",
+      "npz_sha256": "bfef5beaf6a085da8d898f1a56601377bdafd461c697b5c5d5d00a7f007dfe35",
+      "json_sha256": "130406b4e686c4887010cce519aaa9df60faad71b4b7cf1ebc5b9793fdd73734",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L1_none.npz",
+      "npz_sha256": "d7bfe0239575b9386ddcd1a89a1ea164463802a3390625d316883eb76039c376",
+      "json_sha256": "1c7da72e86e9541a36c71985320e4ec7993bdb61d48986e5025a6b5bc5ff7d33",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L2_circular.npz",
+      "npz_sha256": "49600df50d26be2622a07236e2b9d14a68989455290f065e195f3690b8cfa434",
+      "json_sha256": "c3b82bd295eef29b2f365d248884664254981b277a042a8137a149f1824fcd5e",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L2_linear.npz",
+      "npz_sha256": "a0fa2e935e2b0587bfc5517adfac960076a217d08b565dbaa7a011ed085c6655",
+      "json_sha256": "57fa53d5843cd9c0abc988ff3f5eab40fd2140696b332fd6f035eb3f75ebc705",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L2_none.npz",
+      "npz_sha256": "5d3cda06e44d9ab8e152c5e9215adcc3c9880374c0ea294cf74e0650eecaff6c",
+      "json_sha256": "aef2e84937bdfd5da3fcbba135c4e77f9a959116013082903a45af64aaa8a9ec",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L4_circular.npz",
+      "npz_sha256": "c6f12006ec2f75348b3107f89ba2d306a358f3e69d8bdbd43c7ed4a6776c7c18",
+      "json_sha256": "d2794ae39c70c968905e7f8ea030de52c2bfb8db067a349a283c39b90ee9b43c",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L4_linear.npz",
+      "npz_sha256": "2a7e5ec04c275e98e006f1ae3b4145c5a9e71b81259dc506bd709a93fe481dfc",
+      "json_sha256": "e25b14658d0e67f6a2477b4447741302ea6fc3731dc5dfda3e2571da4fc47504",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L4_none.npz",
+      "npz_sha256": "00ef4e6620a67a2f85d29118467c59b14411966436fae98453af36829f379da3",
+      "json_sha256": "c37bd8394d1741734a57a957f1208af026e3980cfad75bce3e40c81f1099d715",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L6_circular.npz",
+      "npz_sha256": "54401f799af87fef1a6b6ca12ac789f787ba2f3dd275e251f9e01ef73a356410",
+      "json_sha256": "2e8227db73e07ce9190037d257ada6ff43f100edb63f5a4e91130aa0410cf22b",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L6_linear.npz",
+      "npz_sha256": "da7027b8bc8b0d6e31dbfd0caf97aa7434131605827d1c928188738053f09256",
+      "json_sha256": "de3c237690fc4d1773ae474c60e3fa7c715c502fbee995ffa8652bf27a5c7cd1",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed2026_L6_none.npz",
+      "npz_sha256": "be98a2376bad0a9cb0510b62e2a9c6b57c7ba75df148ceaddc5fbc7744658339",
+      "json_sha256": "2df3dfbebe49b7e2d149a854d0ac5cc3dcd7806f486ae242aca016449ea70c7c",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L1_circular.npz",
+      "npz_sha256": "73d349bcf5ae49041ca302bdac3dc470ffea54243c2b89b0978da7316d1e380b",
+      "json_sha256": "490f3bf7310c519d8468f95d708148300d7af8bd626205cccad82eb636667fac",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L1_linear.npz",
+      "npz_sha256": "fe1a00e091f1a06cc5a05591ee1c19a52b54a88ead0fd7e8ab57e0cb1dec9fc7",
+      "json_sha256": "cd198b36c331a0d5cac71b3d542761aca2f283ee2f7c05eb872f08c7c2891b66",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L1_none.npz",
+      "npz_sha256": "cacdaeac121ce93803ec3ad57c3e8d3d5d86f06cc8dfc7d3d4eaf63a73f3a0ec",
+      "json_sha256": "e24871842ae78b08e5d362e33ea205081d5679dda88f825b59f75fa4bbc24be5",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L2_circular.npz",
+      "npz_sha256": "07520535f2507f9db97b4d7659533fa66241c61c3d7d446f76f52a0c02a853c7",
+      "json_sha256": "19339aaaa04daa73ab8e9a4c62c525900db552918c2a98ee77c728327bbf3224",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L2_linear.npz",
+      "npz_sha256": "b3146f72839c28a4f5ef05c2e3e21e692cb54db89ab0968b9d19d03fb0c25481",
+      "json_sha256": "26a22fe9dd0385a882a0f0ef472e00445343c6fb2753083b11ced097e672bf51",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L2_none.npz",
+      "npz_sha256": "631d95ea453ed041096e17f4013d7c621303f1aafc92399ed3bf4830df527c82",
+      "json_sha256": "5d4383f6f7bc9c92802ea146eceddd41b8f0c825b8c00ac009fe8e686018a204",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L4_circular.npz",
+      "npz_sha256": "e28c3147f73f95dc411012988cd4e19ce63a2001fb67acb5fda2247374cde2da",
+      "json_sha256": "7542eb50cc6eb7dd87d5499820c9ff47fa8bc3cbd29073460230aaad82b22911",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L4_linear.npz",
+      "npz_sha256": "f30008b91219ac9d046d7c8b67c09d15dcafa42376ca9a0c9f8e1cd1980f80a1",
+      "json_sha256": "25e2e1ac880116421577f144abb79110037234af5cb5fbfab92a5e9978f3ed52",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L4_none.npz",
+      "npz_sha256": "9e5180c21dc52be0e2b34397361e46849d733a8d5d0fac92de7f58babe4b4a4f",
+      "json_sha256": "fc79b03cdc828b80f44471c35333fcca29a0a92c5c8205b3bd65a122c80ce4cf",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L6_circular.npz",
+      "npz_sha256": "9fffc87bfa53d822089a3789ec8efd87dc02422083fca70ce7c16b0239297c29",
+      "json_sha256": "fcf52a649a6d918315d9b02b4f130b556c3c8745190d46f3393495f599000dab",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L6_linear.npz",
+      "npz_sha256": "0e8847489c7a5209ac159e2527518b5db36af14b4f5ee6a04f0722af76528248",
+      "json_sha256": "a8c959e15cbc3e7de51367945a774fa1cbe1fefd350dd121b31ee102eb1cb769",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed256_L6_none.npz",
+      "npz_sha256": "361f679024d5032b666dc6b4f1b1daa47913112ab5698ed8a87d63f24e45caf1",
+      "json_sha256": "07403e703fcde4c70d72817674345c05d46e53ded04d7e026ac9ea471e2a95dc",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L1_circular.npz",
+      "npz_sha256": "7349843bac32eb4c38d6228b786ac269e03aad6de352f57a0f704307d86736fc",
+      "json_sha256": "016c37afcee8c6131984025189b5d6fce00bab6da4ebaf49c8ba79d7e5f81551",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L1_linear.npz",
+      "npz_sha256": "cfaee0ac2e0f96a9604f0003d66db2e1e9a08c1c4651ec90b7d25c91ad182cc3",
+      "json_sha256": "fd4c242115b838170cdf3b8a15873ffe0c97dfd6b6ee54bee3e65b4013f7d487",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L1_none.npz",
+      "npz_sha256": "41db0db262559e42d21aa85041260602924a64c351fb68436754a118314c34e5",
+      "json_sha256": "2b602fe8d62c5920a39375c7328a7d1007c0cdfae5d5f3f055362355a97d64ad",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L2_circular.npz",
+      "npz_sha256": "0eab404f231a6f9cdb8c33d81e71cd33702c03e9deefd557baf1dfc6d7aa2155",
+      "json_sha256": "89eb90c1e97619dd4831bd4f1914488897f74a7d0a9dc5b5e7fbec6daf1d494c",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L2_linear.npz",
+      "npz_sha256": "d96c20bb6785c40fab79489191e4ae78e113518f6ae0effaff6c8db7857ea7fe",
+      "json_sha256": "ffe8eba70ee99abd6c45c06f6da87fa06d8a07a040a4e4e932a5fb5719f1cc27",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L2_none.npz",
+      "npz_sha256": "03c9b5a7782d3777510806f610e00e6f89cc6811af7f0be9d835f9bce9a4392b",
+      "json_sha256": "6e55d285a8c5c7705586b2752ce0cb92d864ba474e149edc21ea41a0f33bbd7e",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L4_circular.npz",
+      "npz_sha256": "71fa7370a5c2001b61c9c8280dc90f36c291edd79048132e56b11daf3fb82f4a",
+      "json_sha256": "be773dc88cc8643a285f0506e92af64c66c078d7fd54f6ff1b6b7f066aa7ddc3",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L4_linear.npz",
+      "npz_sha256": "3c1af45fa42ae07500a9e4a09e2c4452f964e0d08d9289103c3d569763131836",
+      "json_sha256": "297b87de39a4dd76c491604e3c5f0392f3e8c19e2fbc62c64967564b259cf662",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L4_none.npz",
+      "npz_sha256": "94ea73ff6ab057d0046c65c5c995c039b0b32a2eb2860e9c02674065f72e349c",
+      "json_sha256": "dcb9e8a0e49967cf2f1d7ed1d2e6bbf5364f3c43ab4c3bcad36f4dbf441ffb81",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L6_circular.npz",
+      "npz_sha256": "505bc7a231f338165e884544ec81e6694462aa357fcee22e06947419e73ef441",
+      "json_sha256": "cf64835acf321597bd7a029a0856cb9ce1c27775f022152968d9bcaad07e465b",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L6_linear.npz",
+      "npz_sha256": "6ba6221a3d2865d7c612ae52e1f994d8bfa783e34150bbf8c85cd495b49e8a00",
+      "json_sha256": "b7f5c7281f153df82fef34d34eef08e41c34a3e92edce60604bfaae786a839ac",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed42_L6_none.npz",
+      "npz_sha256": "86169c3bf0ef0ead8edeafcad1b127ecdac39054f77ddb7d853f9e8494c8c16a",
+      "json_sha256": "5906c829ba4775818b4cfb4c223b04efcc7cc01d400221daa9488068bad1c6b0",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L1_circular.npz",
+      "npz_sha256": "1933ebe082edf0acd6e8fb3e6ee17da12d729096438a836682df1edb42ebef7e",
+      "json_sha256": "b5c96fdb3383fdb8d54048ba5e8217e76bdba0efe1e8665ac7c292333740c32f",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L1_linear.npz",
+      "npz_sha256": "ebd54eb0ac0316a9f10d1769f5d54ceab9a31b6c919545aa7dc91c278480090a",
+      "json_sha256": "9b17ffc0f8dcbb3f604a6be08c42ecf3bbfe7b264c9829b14087a62cd4695dde",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L1_none.npz",
+      "npz_sha256": "62ea417c081b82cbb942bfcc25e3c8cbe1df07d9ffa2b398faa942051ac52f9f",
+      "json_sha256": "0d4ca1b1554feb7fc2313711540db4509d2aafbc3fd21bcec106ca4dfe59133f",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L2_circular.npz",
+      "npz_sha256": "a498ee0e90372bd0e43727f0691a983e8e0f171055de44e650182b0973f83cef",
+      "json_sha256": "87d8d9ad66fc2c2b48703ae70e42ec003da4b2de50443edffba31e90d2f5bc40",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L2_linear.npz",
+      "npz_sha256": "3261d48f3630939974e136c1c48bd036decf6fa63dda1d17789e0424d59a3280",
+      "json_sha256": "cd7c8b2909baf1d1a51d2249f36c7247cf4ecc1232a3c6981ffa858a4a176936",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L2_none.npz",
+      "npz_sha256": "0027af7261395840b0c5987489b9db3f1372b7d9071e17e44ffc856616122a3b",
+      "json_sha256": "644aa7b6f50ff038782cbde3f86097b41af173b81b03ed4b500db96d270df82d",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L4_circular.npz",
+      "npz_sha256": "e348176fdeedfa71227bae15f3dba53785f76aa8c332dd52a2a8bffe9c327519",
+      "json_sha256": "15644f93fdabdcf8f50b485354b3bfd85cdeb6bfb47f940d4d15bc0ea30ad354",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L4_linear.npz",
+      "npz_sha256": "92fff542d6a0b2348058be98212f38c8ea6dae5dd8b71e3e096e668f0a0a82d4",
+      "json_sha256": "8e8a9b3a983a732a65ff8eb8620837a13aa189dee0bc2126970dcaafe2c72bfe",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L4_none.npz",
+      "npz_sha256": "6952cf4d247a88e031c350144b3743923dbf927db7d006021386e51af6b97652",
+      "json_sha256": "f220ee65e03344e663c192b0050ccf635f91e760d866831288d5f5b4437e43a5",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L6_circular.npz",
+      "npz_sha256": "fc463e96c312a52928d7ebd8e01a08067b589b453ffa69148421e10a5eee8f19",
+      "json_sha256": "6c15ccdb74e2da807a47255506a1ff1b863527b72420165c3cf91587146a86da",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L6_linear.npz",
+      "npz_sha256": "942c9b04ddb3a0b75e28517208eaba06bc96834a39b2a69bc27a3084550ef39e",
+      "json_sha256": "3e56ad5cbabeb3a5525b7def2992a30b58d48053f160f008ed628c2ba3d598d4",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed512_L6_none.npz",
+      "npz_sha256": "3f3509be98a56616065a638842f6409b5e3b703db60d581832020bfb3112456a",
+      "json_sha256": "68d1de04b34050319bf505d972f0dce33bd00b26a409e425e7b0afbdbebb7fe9",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L1_circular.npz",
+      "npz_sha256": "d85fb092ddf6a4c7e3705e5e64d7a0959c3881ecfce57cce17dce7d17e56d96c",
+      "json_sha256": "0b8ae5d01dc3a5b374ec5ed914a8f770d863504bda9ad98b6d8ca48d302c353e",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L1_linear.npz",
+      "npz_sha256": "f562ad18d8533c2a76488d9cc9d28a34190a6f33a0c20d92780653056a220fca",
+      "json_sha256": "8adc4d79ba2001032139d0157bed6908215adb08e4c7a6b111e7b2247ebadd68",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L1_none.npz",
+      "npz_sha256": "8e5f99a4483ca7eb088c75192bc5ca5a5849fb07039ed194e512056628ffdd06",
+      "json_sha256": "1b256751f9273714c7a42778996f0c865ede131217c9e3300184535e4370ff46",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L2_circular.npz",
+      "npz_sha256": "348202edc69d07bcbe12bae81ef5eeab6aaca4a60c6b6667c102071de96596e1",
+      "json_sha256": "f04e5e64e1cedc88a99c6e267659f291374062a0c402046c5ced7dba73eac25b",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L2_linear.npz",
+      "npz_sha256": "e2bfe4126796b62a8ae2d57e6afbcfb9d8c9cfdeb8de81c4e7a76b13f6d04e54",
+      "json_sha256": "911fc5fee588a667bd805b1a0710d6b625c09a28bd43b1fa99215c6ddc1c213e",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L2_none.npz",
+      "npz_sha256": "af9e36de3274a087d910eb0033bb75396dc5def8b0240782913173169ad47fdc",
+      "json_sha256": "1f937bb398463a234ba7c2088f83621f6851f6feedab0b7743294f8b566f1165",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L4_circular.npz",
+      "npz_sha256": "ad384133a493a774a7901127433a814a8e4877c8db5bb6ccb6a504ef603e9804",
+      "json_sha256": "03b2946c4053bef6b78735bf5b5a386ac153e46a5be5adea45fcc0742fcaa8c6",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L4_linear.npz",
+      "npz_sha256": "a64fd52aa220956e6ba64eaf8ff323b6a6ed70d2e936aaceff2a9c52b447e5aa",
+      "json_sha256": "1ab42a4d1f9c7ed1001cc1449d162c9552fb5e7998211100817a428877f6d234",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L4_none.npz",
+      "npz_sha256": "2797e0033df0d452ce4ca6853a9128c64b9b8dcb1b1c6bdddc6d9320301b46e3",
+      "json_sha256": "d536e497cb773c75edd5cd8c1a14f7efed1ff62a3cabef84f4ade2c6946a16ae",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L6_circular.npz",
+      "npz_sha256": "d6e5ac47356797adad1a5ebd7f89677b56c16deb9bac21192cd83748c75a10d1",
+      "json_sha256": "e375e9bffa1a125a9e99833ca02f3280f8be0dbee78951b44aeab67633c7bcd9",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L6_linear.npz",
+      "npz_sha256": "d1d2c58bebdc9e0858c25598b99f92e9a5fb883c082174fed113766a104867ed",
+      "json_sha256": "136758a2da5cf2466c45773fe96104c381efad50e5075388696dcfec0ea918a0",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed7_L6_none.npz",
+      "npz_sha256": "e136ec315fbd9020103a3d9336720467e3f6d357f74d05f8138eae734ee29ee7",
+      "json_sha256": "b4fe9e9f50abbfa5fd0e9739b1351f4ebb8d5c436fc8a225f7b258430bd4688c",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L1_circular.npz",
+      "npz_sha256": "5849a455106e65447b58e0c1a35a9d31d23a85bcc7177dd2ba88b8b3df5d4ec4",
+      "json_sha256": "e701737b9e9ca7ff2d2c24a91ebbdbd000aca26c9c3032f94f1200dfa7adac9e",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L1_linear.npz",
+      "npz_sha256": "03c58f84dabe5453c80d37f215147920584e896108042a12bc39c9646919573d",
+      "json_sha256": "713311c4ee97dd299dd77f94e8515b5b02a7966c529d37bcdee1451c4bfcde75",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L1_none.npz",
+      "npz_sha256": "7a0031684248a3e02fced71c17265b58331f5af853c39b920dd895b1edd5e41e",
+      "json_sha256": "30c96a856c293452bcd2bb6ec63aafc637b77596db11934c269d0c2977015eb4",
+      "n_qubits": 4,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L2_circular.npz",
+      "npz_sha256": "86ff14642efe4d5351a1810f19558253877ae64070e2d22bc12244db44ae6ab9",
+      "json_sha256": "1ea4abdf34d6988f2abf932c62fe46bc02510b8f37903260d1029bb57bc5e290",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L2_linear.npz",
+      "npz_sha256": "c88ea50bf24c67923c967242904db5c26c462a42cf951ce96121bdb7abb299d7",
+      "json_sha256": "2c0cba899c10e72f49a13518ac014207583727cbbccbe2e68993f2ebbe330cc6",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L2_none.npz",
+      "npz_sha256": "db2eaf8ac29de36e15663a4667619e01adbac1b1d41d21711271c883a714004d",
+      "json_sha256": "bb3ddc5b7f4d73b00fd5bb90e9c897b49a62b00c4a28e89e8e290580afc5c8e1",
+      "n_qubits": 4,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L4_circular.npz",
+      "npz_sha256": "cdf502b54acf02f009d73ac4f4abd4ed757ba735b9c59d3a87e6dbd88ddc22d0",
+      "json_sha256": "bc35d84f429b5c0082b5e0b556863cfcde8c59bc47c96eec49adddd0b3a75dca",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L4_linear.npz",
+      "npz_sha256": "8b554c19b4b790807fe27dde5727095ca412284676ea38a0ffb69ece845c6656",
+      "json_sha256": "c507054ffa37e42bdf31bcafc6b07c158d565324ef207f6866392e96dfccd2b8",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L4_none.npz",
+      "npz_sha256": "2fe99c60178928e8ddb9578977e5c44d0e64662c4d771b6f3bcf57b2d23235f6",
+      "json_sha256": "08e4fee2d9000a6d305301ba5975d90b5fed7fc0271c05ab3f2da632f97d05dd",
+      "n_qubits": 4,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L6_circular.npz",
+      "npz_sha256": "a17b407e36610acf8b13dfb1545d382c0ed7320208f97a8e1ad92347afbfe42a",
+      "json_sha256": "79a3f956e3bebc7e3939eef9f893aa4a55259ce4a6a66d2ef82bd7bb88d96a90",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L6_linear.npz",
+      "npz_sha256": "965a28ff08f13a93e8d67cf5efa40174010106e10d8aae4402ff6d7a1cd487ab",
+      "json_sha256": "177c4d4c8391211c763f29dc9ae79db3992eae30803d6f35a14c62804d66f043",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "breast_cancer_seed99_L6_none.npz",
+      "npz_sha256": "e8c545b2941997bd803c5ff6ae438afe98dd6bd7950deed6ba17f158fcfc895f",
+      "json_sha256": "829d139a4fb24095c1c0e91dc4575aef0bd3c2cae3b13f555158cda91ef46a54",
+      "n_qubits": 4,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L1_circular.npz",
+      "npz_sha256": "ed261832413b9a8eeee2baf5f303560de8d677cda28ec3f9bc753b8ee49eb218",
+      "json_sha256": "1dfecfba92bbc1f80b1f830d4a16253bdcbdf5c0824fb900226d24e2576933bb",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L1_linear.npz",
+      "npz_sha256": "46cdce28e478cf63afa37feb2572e4a4ac604b55ac1912edf2e405253b122823",
+      "json_sha256": "44ff2ad6e7727308a5a38f6e26293354c470c4c0bb5d4d86263e489a496336d1",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L1_none.npz",
+      "npz_sha256": "5392d71b0422c954cdc133529043650c4418d2f2007a45d5ad7a04bb13af462d",
+      "json_sha256": "08bcf5a219a22614e7984095ebeb29b9831d6454b42424201f0a79ccd16e7925",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L2_circular.npz",
+      "npz_sha256": "89e8c2739ecfceb59f112a8c9ce740e026301c4555dbb47dcc2a54ea4f8b45e3",
+      "json_sha256": "c487907c7f035c0ebfd73c77088ef5d915577f1bac0d61d16a545e874f95a465",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L2_linear.npz",
+      "npz_sha256": "81a83d44229f5650e2486b9902dadbc4738a93aad589746c44ea74f9c21fd0fe",
+      "json_sha256": "d3c369e392d0e393f498997a219a015b432f83561ae8224011e3771b5820810d",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L2_none.npz",
+      "npz_sha256": "6fd49d3b1e293ac7c012d5f3a5282a46c85e6db2bd1f77cd45784171f1f1252b",
+      "json_sha256": "c72222c06fbd30ebf9e67105a8013478836cd90d4c3f69aecb3e45846f477efb",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L4_circular.npz",
+      "npz_sha256": "c576d1c74c38258b3f7e6ccc13b68cc9c62545ebc6a3568791bc4576d4b1adc7",
+      "json_sha256": "7b89cae28a378bb3a5958ca98800942b3d014d1206e60c912abc344a770d59ae",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L4_linear.npz",
+      "npz_sha256": "f1519dc0dfd44a926def3b00849152d8ffee90495642caa2fd3b2337a0b0bacc",
+      "json_sha256": "4b51e50b23500c32bac21d2b3756c83a4c9548c187e0c3bb1a35a07577f415d9",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L4_none.npz",
+      "npz_sha256": "07920fb0b3a8eada81f1fc9ad62e04456b32e1471a182e9b43c307aca82caca8",
+      "json_sha256": "eb26c4781a95bf31053a0b13c0d3b828c87c5441c90d38ae449d2c344da3690e",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L6_circular.npz",
+      "npz_sha256": "12e2322c328aafc551d64a3d7faf59b244263dcdb0f19cfe4528b9c4e7f93f24",
+      "json_sha256": "6ea9597404ca7abde5a6ca835b46ec8d075ffe7f5dd8a22576492ada75b2aa1c",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L6_linear.npz",
+      "npz_sha256": "525af6cc7891c30bb8e1f26387171b1feb181acf45f56c24ab20623539107b95",
+      "json_sha256": "cad8a1028b58f829440b5dbf4f6903085cc303db19f0f69c37de2824f9e4f734",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed123_L6_none.npz",
+      "npz_sha256": "84fb668bfd9fe47da471c8141c35c60e89c116c7bfe318de094f049bb638d07a",
+      "json_sha256": "b9927732bbc50585e2f970e3dac44f7f69a3b115deb6579a6f04bf08fe9e568f",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L1_circular.npz",
+      "npz_sha256": "0e82d3698f8bc59a83b14d589df8abd6b1fe5ae0616aa02a0a8755adcdb74a4e",
+      "json_sha256": "56dbc342583ea8e9182bf0fc5799aaaa1258bbe9a1cd7b8be66217861583843c",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L1_linear.npz",
+      "npz_sha256": "1612a01c7f63233ad9db73d0f15d742b1176523a6453cf91d98cd9d1e190ca4c",
+      "json_sha256": "d8fa86f43924b67da19eb0977d4f6ce74d03e4a2a64ac0bb4eec8ca274dca14c",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L1_none.npz",
+      "npz_sha256": "ed8f64beb58c2c84bb11d627c85cf88c5169e710b5fc458aed427342117ce3fe",
+      "json_sha256": "d4b07de83c1668358bbdbbd27564c112b5aece173dcf2a0ea0e74bbd381f7f60",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L2_circular.npz",
+      "npz_sha256": "9d7d046053b0f605f53c462adef3245d28114c0c9a811b4b60d062aa2dddf0d2",
+      "json_sha256": "e1b0fdce2c3fb364706ffd34b1cf40e243440a55aa8a12c56b32e0f48be8b820",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L2_linear.npz",
+      "npz_sha256": "84fb9c4a57e5e8a85ade1039660a6a1e39c01eb6b3af60f7e1ea47d30a69154e",
+      "json_sha256": "3b431f48dbd8f628c4cb7baeac60164b8158deb17d7ecab49e49283380d0163e",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L2_none.npz",
+      "npz_sha256": "3727f640a2db23d9855a74edf7763386132201061194e42fcebb6e7e5e5003f1",
+      "json_sha256": "dda5931f0b1b3b634c1877dc9eedbdde64622c54bb4d4a4553029780ca43f18c",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L4_circular.npz",
+      "npz_sha256": "52c35458442d7aebfaf13359e4d349a3d266a91cc038f06abb6ad662ebe6a702",
+      "json_sha256": "bde008f783c6391f6fc773cd56aa1408e02b4e8cffd737974b741f737bb4d6e5",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L4_linear.npz",
+      "npz_sha256": "46af991caed6a9523597f6a87150e3dd707fdbc25f3997d1656b3a067b061ee8",
+      "json_sha256": "1ff6bb02e163d95b894662c4f4cbe1d088bd2b8e34e02ddf5f0c92be113a149c",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L4_none.npz",
+      "npz_sha256": "bd84ec292dba20a5cb7ef31aab091d6b7b9a680c33a9dbcb8d26590f3e6c275e",
+      "json_sha256": "be90cf160eab0505071f3830d8c767f22ff7fa3f2b578e2c44fda5d97cef04c2",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L6_circular.npz",
+      "npz_sha256": "ac2f36bc0824a67da2df127b0fa2239e53c3be3b3e73a31afabcbfb44858a636",
+      "json_sha256": "0b68fb76c025d0d0994167e345b78224aeed6b5ab151a53fa9c19605902b1089",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L6_linear.npz",
+      "npz_sha256": "99be7e9df310938a43ecfa04eaf1adaa7bde080619b76e73a856e8f250b09af9",
+      "json_sha256": "ea9778087f2c8773d035d4e01a735863fd4147ae6e482e190cac7915a8342aaf",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed13_L6_none.npz",
+      "npz_sha256": "dc54445e74b3535136bfea6673efe58b9fe9b84bb56b6746fd42d285427421d4",
+      "json_sha256": "738659a18218df69a428c104b286e5ce801dfa349c1bbd6d415deffe223fce74",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L1_circular.npz",
+      "npz_sha256": "b3a87fc70d4e27e75089ca7e11e3fc8215ddfbc8fdb65eb52eff4a7b450a5a44",
+      "json_sha256": "0b2874c6e5ee241cddc99651fb9993194caca8dac922f9a916e538394813d71b",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L1_linear.npz",
+      "npz_sha256": "8c9a22db62b653f2056dcc512bcd80bd175a814a3b95a03edea4e4cb65eeb699",
+      "json_sha256": "af83ae3248e757c16ae6233892a16b2086814d778d7bd19a0c25c7d589f89fc3",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L1_none.npz",
+      "npz_sha256": "ab3f677ec208b5af278e03492698ef7c20db31b9cc22f737117beab2b212a46b",
+      "json_sha256": "001c882b07d5bd5d1fc347249e292d5a1a07d6479e4ba65288123fc2bddaa577",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L2_circular.npz",
+      "npz_sha256": "c278316dabb50a7eb18092ac07e68160d209a6ee6b57434c71eea74198c3483d",
+      "json_sha256": "716a20a2e9ffbdd473da4ccd4c1dd6ef7b95b1c73b9de7ddde63591b0c4fe294",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L2_linear.npz",
+      "npz_sha256": "302a77a87e5869ace16bb00f0e265791af83b039350e978c6d8640a8b0df6f7e",
+      "json_sha256": "a3a7f39509c591f260170dd2ad1a3392b51fb711df57b1e053d9fcf4581ecc91",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L2_none.npz",
+      "npz_sha256": "f23f8bcd555c7cc38ff0c7e112d341a161fa1cd813d3af2fa1b296effaae850a",
+      "json_sha256": "aec2ab6c0b01c39381d2c1e2822585b407fcd43fe1e9284a6c7775216da0ffc1",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L4_circular.npz",
+      "npz_sha256": "a7023af6a1b62ce1770412ce278d8bebb918bd8d06ad1a8a405b9561d319cf67",
+      "json_sha256": "65e7f453c2a82f958a9fdd04112e690e094d9d8153196c5af120526c2abc9b70",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L4_linear.npz",
+      "npz_sha256": "c953441616f99911f7097f55f906770d4b90d0f4257380d8d69721289b2ca6a2",
+      "json_sha256": "f52cafc1c6307bb61f155297c45a71b566128c4ed25893dad7c1b0f1877fa4e9",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L4_none.npz",
+      "npz_sha256": "456ecae7fffc8b2a3b37581b50fd334ea8e8c31c9c9f061dcde8866bb731175f",
+      "json_sha256": "6f9d27861ea4580aefd2e7bd39d4e8de66da79b37268e2a6dfc7c9a08a098660",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L6_circular.npz",
+      "npz_sha256": "c892f04148e22ab149e0f9af7fdd2809b0b6a3b484406172ddb2bf14d1c3db17",
+      "json_sha256": "09001108e0a1a308492e56fd31b60af3fff475c1b2eae52d4fefd22b0b55362a",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L6_linear.npz",
+      "npz_sha256": "8f92ea1c0c9c83efbb691662a369356622a7017f3f701c12a5cb092c26b5d660",
+      "json_sha256": "cff451c2b6b5043418f83cf9f2616aaaa26f40ce77266d57654295314eb561a3",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2024_L6_none.npz",
+      "npz_sha256": "9db15e33bbfc7d4232981a0b3a4e79d68248f30fd35adda16b686a8542c8db6b",
+      "json_sha256": "197fa3115c98bb05b569dd173d0c38ecf3b56aa8eb8710a44bdc8fd56635e519",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L1_circular.npz",
+      "npz_sha256": "bb1e2f841ccd4c2ddeb1989fa912b153ada880f32534ba48cc21dc72aabe0584",
+      "json_sha256": "6e2e69e8d04a54bb9ee85cdc961131a32c826e113af958d3aab56c03a41e7f6a",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L1_linear.npz",
+      "npz_sha256": "ff14ec2ccb46077bf48b7051497d30dcf445c1c3bc9c74ba8d57c8c4de86c4da",
+      "json_sha256": "2460278189f2f66d108fc071268fbe03d8f1c283d00ff49fbef25f0f299be095",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L1_none.npz",
+      "npz_sha256": "954331b718ab04ec89e966843eb8b3a24af334a5dacfaeae0e26437775a8536c",
+      "json_sha256": "660e27105ae0d0d9279806c375d119f26943652796b0b7324c20c46710819e43",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L2_circular.npz",
+      "npz_sha256": "ee0bfc063be50c09125d24b8166383c1107d83e82ff17fb9560d495a8e94c214",
+      "json_sha256": "55e37de6ada4aed6e4940fdfa7d63c6a8ad5349d7a97fdd6ee73d87f3690069a",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L2_linear.npz",
+      "npz_sha256": "fb295216f1754012e812c4dd857ecc296b0bfe6f308146db26a3bb27a542bd24",
+      "json_sha256": "158954b05250a936d3773b6b250e4b0120790194d31a74d1314f30f3eefdb62d",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L2_none.npz",
+      "npz_sha256": "3f5b327951db930ef9734e86ab16a8395042af61722d767d7f6696e55e66f4b2",
+      "json_sha256": "53a6f2f077f9a8525563acf1dbd7564aa4c5ad8e0f65f983a21c44be6dbff86f",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L4_circular.npz",
+      "npz_sha256": "e5c8ba0450a1c691474bd84a687c82b601ce228d39ecc9b5c0f9519125ec16e2",
+      "json_sha256": "d096c138ac5bea94838bcf2792740cb60adc5d43bf85ee1f25619746ed932e1b",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L4_linear.npz",
+      "npz_sha256": "50a0b6aca34e8c9774ffe09a174e38fe0452b0dda987fdf7c541165d3d9bfb05",
+      "json_sha256": "40f155028652addd10a941f456e81dd0b35ed4e3606909fbf3301e24a408f242",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L4_none.npz",
+      "npz_sha256": "a1e706351c23c474972dfdd4f6029a9c55fe7762a5f69911d2fe53a717a1404f",
+      "json_sha256": "0f89dbeeedbda353955f448674972d658e2c3ac4f91f172178af8a207fc182d8",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L6_circular.npz",
+      "npz_sha256": "a3ece60f27ff42d5f244dcde75887d10c22dc44c362b99ac4d2d986673159356",
+      "json_sha256": "f33fb6390493781d74ce198087ae06471f6d27c069087b357a1dc0cb72c121f7",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L6_linear.npz",
+      "npz_sha256": "cae9acab2ec787d9ce4b87a0fa9ce620a0c731c878f083d83db8223d4b699f10",
+      "json_sha256": "defdf6ff18735e99ff17212c13eac338dd9ae919ac475228547d03591da4a79f",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2025_L6_none.npz",
+      "npz_sha256": "9496ffcdb1917c550aee306311278855350130d1776901697a7d0f1c7142fb17",
+      "json_sha256": "7206e6c4c43f70725d7c16586c23269068e7c836622135dde154e55a76eb6846",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L1_circular.npz",
+      "npz_sha256": "3eb7dbd11ff41cfbecc20b0703fed112b2997b17b66a8593c7b0ead6abdaaa32",
+      "json_sha256": "8e89d75e60542f6f4cbf57d1c894c5fb257d4c15d315381d463f069d524d8d5c",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L1_linear.npz",
+      "npz_sha256": "6216c4f5c6a67f787a73fa4d7dafab98f232b252134d1d5284301cd9618ba86d",
+      "json_sha256": "1de0d32d99311628b9506a0ed673ed927346b45a98a7982b03e349ebdd737de4",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L1_none.npz",
+      "npz_sha256": "c92beeffab36e75e3543a68030245ff87e75718e381c82facc48cfdc09529de0",
+      "json_sha256": "5ea0b0d326017af75293bbc439323306fc45e85a4dbc360f68db7c63f4a9bdc0",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L2_circular.npz",
+      "npz_sha256": "c58fc93dc97d88c39b06474a05b84288faf86083bf99c8535bf9fb960b1935bd",
+      "json_sha256": "bc17ddd49bc6cdc598e7202aae48a12c04265f14b6c0fbf5ce3eccfcb8dd5111",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L2_linear.npz",
+      "npz_sha256": "5e5eaa8913519270a603df138add956ef4f6c3f2bd8bba2e933aebaaa2e20325",
+      "json_sha256": "3930f6f5f936445170f91dd3d50c091b73bd3e02c0e091e3e34463381cbad240",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L2_none.npz",
+      "npz_sha256": "88e023e464b14792c0aff129fedb820c5bac0ee8c77af5f70ddcc9809d780f3e",
+      "json_sha256": "d4d07837bbc0ebd95361c77e9430a7fcf55741d43f53264942ef9bc1313df6a8",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L4_circular.npz",
+      "npz_sha256": "dd1277bd9e6cc3405ea71db08309594df50a39ff9e3e69cab686e20ab2bd8f9a",
+      "json_sha256": "6e3a2f10a2136119936a797629a02cff723aeb5d573e8f9be0f7d547f7c58141",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L4_linear.npz",
+      "npz_sha256": "d6f72fc5e46367444e64f33fa85bca3801c3a4c07217bbfed7663c1b3557c5d6",
+      "json_sha256": "6ca74f2ca3b3122f5e3262333c5fb72dfdbe1716b46e9b18fc54397ef7d83e60",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L4_none.npz",
+      "npz_sha256": "62d4e54118c54c79eff239ef1f719a77021402db8a531fc5633740def9152903",
+      "json_sha256": "25b643d4d060fec4af055a3d510280af981eca4260ea5a5d946af1e4112891ab",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L6_circular.npz",
+      "npz_sha256": "a699943631fed1633450d7e141b8e973ce91dffe06745c41471acc643bede464",
+      "json_sha256": "32066893671d369381e9a293c6ce1647fe0198979ee750e166b89e7911b0c4c3",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L6_linear.npz",
+      "npz_sha256": "44435b62df772608cce2c1bd321f8cc0ffe74465bcce1d61a7e262e694a13c72",
+      "json_sha256": "8a351965cd0b4d5c7f87104829c6d26b5f31bb89667be7da98c8ed628b85ca91",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed2026_L6_none.npz",
+      "npz_sha256": "4e7e4b6ce4f22adcf7244c1d3234058326cf8af9ad65cdf4a275328d66fabf60",
+      "json_sha256": "15212f3ea9cef5e72d5355db313ba4486f26f80a6e54a07248587a6045e6f741",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L1_circular.npz",
+      "npz_sha256": "23ab12349fa1a4291c820ff9dabb71f2c6a30d38cfacb1e4ecb49f3b92a0cff4",
+      "json_sha256": "1895059ad15ce936bb4e6598d637a67c2dc41fee8d66a1ffb302afe99f424c36",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L1_linear.npz",
+      "npz_sha256": "1f90ed330dcb06a35edaec7dec2f58e1c6f4c1d2e5b634e91eb5681e0a434e80",
+      "json_sha256": "b30417ff265e7758cfde96192cf46b0ded3b48c39885adc3fdb25347c39cefa8",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L1_none.npz",
+      "npz_sha256": "06bf1091d2446cbdbea1262f21b5b1581459f716ff156deead8ac91979967820",
+      "json_sha256": "18e654415f0624c34ea8eada40e4d09fbe44982fc58cb44264f486eac72255c0",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L2_circular.npz",
+      "npz_sha256": "6dcd5b1b1699296d58dd8c0790798db340db4f16f3e44049f1648e3d87b9b966",
+      "json_sha256": "f7898ac835e83d4a89da90c8b158687cb8633d75a9c7ab61e8822a7f70122e64",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L2_linear.npz",
+      "npz_sha256": "a222691bda7a23bf9394b60582e988aac4c06a86c53ae0fa36fcc08832f0335e",
+      "json_sha256": "f9107d079e1ab972d6d2feee725350f43d03d830c5da9abe83ccfddf863eef32",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L2_none.npz",
+      "npz_sha256": "167d1d7d41f4c3cdd2bad5bb93d9135796b1fc7bbba65051f75b84870dc2edc0",
+      "json_sha256": "c9e8ea27fd88ce08aaee6ff08ea80f03481f50c35a5ef4a78988ee97239fecb3",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L4_circular.npz",
+      "npz_sha256": "69d9dc584942468468de57f0ce73cf2e05b765bbec452296ce7aaecd7f1e1583",
+      "json_sha256": "40c66e705a727b4efbcaa1210f7f129b9cf777824b148dc1f3c2baceacedd396",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L4_linear.npz",
+      "npz_sha256": "b6873ade9cab921f461575f720131b68c69c55afd9ad1938a64d505d3d410a9f",
+      "json_sha256": "1794e02276e86f9ac4186fe2dc7edb69c6de784ad77f4a39ef4f2f1dd3ce065d",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L4_none.npz",
+      "npz_sha256": "1c56e7732d13683b8e5bde7c98b436909b10ec42a3ee67ec61c10eb1755472c1",
+      "json_sha256": "696ffc1907ec6faa9d77936203de3d5213a2d79ac5d4e05b03ee3984c7a756b2",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L6_circular.npz",
+      "npz_sha256": "21d35e320f8a0a2bb9ca4f4bfd5d831de0c4e01c101dce1949abeece91a92e56",
+      "json_sha256": "a21d0a1ba9835e4b7301a8998af9c4730421d70d9711167bf81293dc5eae0843",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L6_linear.npz",
+      "npz_sha256": "6e17f31d09db64264aa1b0fe2edff442171e21fe32ea02bea1fc125f6c710ab9",
+      "json_sha256": "00bdbcd931a5dcf2a6b0315f53a119388865392b4d22d76d005672421e88f746",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed256_L6_none.npz",
+      "npz_sha256": "b18fdb6dd7bea200ff81250341d0ac6707d1b94074ca9e218f6b48b26920b50d",
+      "json_sha256": "dd341a30d19051b300feac9454036c60042bdec3d80c924fd62aad7b3aecb18c",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L1_circular.npz",
+      "npz_sha256": "091dbef30b28095e0c4830877458502d46e11e5d0c6a9fe9f6ed8b02aef6b8dc",
+      "json_sha256": "62d1bc75c3cc58c8d9b0b282b10dcdf848e96be37e2179f8495213278332e762",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L1_linear.npz",
+      "npz_sha256": "0171d178c1a31ca4ca41ae56cc6360925995639fc1f9505567c08e723e8e7c43",
+      "json_sha256": "faff0b14d74a5b7f02c0f8598895f60ff6d97aa64c55639e829b0eeee206fae8",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L1_none.npz",
+      "npz_sha256": "7ae5304ea0cd09e22c8c9e9b44f60b9acec4998a50ea671080f1c4491172ddf0",
+      "json_sha256": "d2c5d2771c7b0958d32b1bb6c081a6b06f2cd94bf8dc434e1838faf6c7e82619",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L2_circular.npz",
+      "npz_sha256": "dba10ff928c97500402ff93b10c7a3fc38e43bbd194c83b8f15597ab5ff69406",
+      "json_sha256": "aa1b80c831ef93c9ca9c6556e975b55551a65ff6fc1cb94b48ba4ec75ca0d58a",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L2_linear.npz",
+      "npz_sha256": "a11a4055c5bc8115f5a556981640383678414fe869a1583815e8a04785f5d9c5",
+      "json_sha256": "e26b75656051653cf39143a23064fe83820091bc8328ddbf289dc77d102b3644",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L2_none.npz",
+      "npz_sha256": "cc55e1c3d1e0bdb59496684b6d9ab56737e8a45d9c0513b3a6a42a7d918a66cb",
+      "json_sha256": "0613855b22c9ad847437cdb7633076b43501b139b22de3d37de244cb0a5e1d2c",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L4_circular.npz",
+      "npz_sha256": "acc5211b5324c66493316030a09b80f10e633fc614958efd8fb6e1395b547f9f",
+      "json_sha256": "beee24b38751563a7e92090ac4aa7362e87946e9971188fbdb816a697006687d",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L4_linear.npz",
+      "npz_sha256": "075787900c909baa4c2b1bcf6fd7e11b684d7bb088b131792745aab9e6eb963c",
+      "json_sha256": "d6b01b5ddcbfb14923b2ce18e83b21002fd4c790f51bc1900aab54229e54116e",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L4_none.npz",
+      "npz_sha256": "154ffbbb3e9b3b6f8d9299fa6912a785b261a3be0e9e0ce4a5d8ec4dada215f6",
+      "json_sha256": "d91bed43b464597a7e70cc8ffaadd3132673687b0a7d2ffad730ab3a9fafb0e9",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L6_circular.npz",
+      "npz_sha256": "82a30944d308b8207b8aaedc94d6f690f24ff71765c3c50529619857704e59cd",
+      "json_sha256": "5143ef74ae6b3fc99a1823b225b75c7f2ea7d73796112f223ffc8c8896592732",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L6_linear.npz",
+      "npz_sha256": "a5c2be6601221f618bfb78debe6195eaea9b01ffa061bd04d01d408a170c9824",
+      "json_sha256": "fd72f0dc3e1c995f67f667c017c8191d2d1d3624cccf308493697f12b19f947a",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed42_L6_none.npz",
+      "npz_sha256": "dae685c151666191e0e1a2d8a1a9c5dfdba103359f4f7d66d08261434eb820e9",
+      "json_sha256": "b535d4384d44e19e389bbad02e9002fe189fd273c235421aca2c6227c5a7ff06",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L1_circular.npz",
+      "npz_sha256": "5ba028dafad78d512ef859af0e830e6f85c40234a3766f87062f0cfe35529869",
+      "json_sha256": "7a1d85c93ac8622ad656c2be06a4773429403d7a784fa00753c145d7f489f86e",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L1_linear.npz",
+      "npz_sha256": "b99c69c7b448391b77b48c0f06760682af9641bf89afb1ec58f3b091ba24ba3d",
+      "json_sha256": "43a9796e2d6479d580b74689ee48afad7b47526fafe4ff352f50b8803d41f56c",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L1_none.npz",
+      "npz_sha256": "7de301f47624729c5e08869935a204f7a8e3c6479e0efda0b28f6b47d742f231",
+      "json_sha256": "1fb6a518a00d3bcf9c9e376d89ee6a24c8adab617dca8e42bd61437a62ab73a0",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L2_circular.npz",
+      "npz_sha256": "186ca593a426dd3b20df8f35da407fadf3e7f074e66be255e17c325cc8401ba3",
+      "json_sha256": "c11d5cd6dbd682b3df0bfefd1e5867ee387767879d109cf03f959de4ef38c264",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L2_linear.npz",
+      "npz_sha256": "d03d02c6ebef128baa7ead5d328b7ef674b2bbcd4b67fbc5648e2b7a189131e4",
+      "json_sha256": "2c4627eba33742e12f08505ed3c29da1f94426961a2aab0912800989fd59cfe1",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L2_none.npz",
+      "npz_sha256": "d5c81d3093cf6b73fa9c63e5d60babce076946a54a25e168ae39442e97f34ae1",
+      "json_sha256": "4eea2c95ec078238427a8b5ad4d698a5db77a7f8544a174ffb5863d0f0c65e46",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L4_circular.npz",
+      "npz_sha256": "7c2e711c370e67e5ef21ae1acd5455a92acc5482c19d4bfb5100d7dde7a1458a",
+      "json_sha256": "e4b68decb1e05db93d14293aea3938da0adcae9cb59d358f35b2aa79e9d5b409",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L4_linear.npz",
+      "npz_sha256": "3ae0900039091f805fd6892d0f08c07ba3746c92d4774ec77cfaaf734255aa08",
+      "json_sha256": "cac6fbfe59f441d851a26edf273dcd932c11d41f7c1a891a85b266586f2670d7",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L4_none.npz",
+      "npz_sha256": "19505dff6a755373933f5caaf2abef21ae316083a52071534576fb40e5b7c4a1",
+      "json_sha256": "f565a19310666fcfb9abc679167fff1f94b72633bbddc7b37f9c3f1981feaf9f",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L6_circular.npz",
+      "npz_sha256": "978521d4cb8a0ac7e42261f47f022a748f8481d9ed0cb35424c7c287bf22723d",
+      "json_sha256": "69ab5d4010ed0f5a3c1521ab9a89f1e2c13b7ed52d9d403a85c4e5392b86062c",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L6_linear.npz",
+      "npz_sha256": "3f3ca827722045d0cb6a6aaa99dc71c8ea0f6ef88e807da40f498faa0e7c453e",
+      "json_sha256": "96a17f0bb4f50aa4b5c168d47485da1c2d2de7466c160f7eb08599b56cb14fbe",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed512_L6_none.npz",
+      "npz_sha256": "d7cfec3a075cc8c11540125fb2cfbce687026b240d9d864c5b2109ef417ad128",
+      "json_sha256": "25ead3a9bae9e089a90a32ff63a4a215f6f50610905838a4b314d7ba57a36a0c",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L1_circular.npz",
+      "npz_sha256": "5fd7824feb4f77bea74cc779f74ee20b65a1d2754606ff57f7217d3132a5a4df",
+      "json_sha256": "20019ce1b31081c2002e8b8237879a41210f062a02d3e60936a01aaf037626e3",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L1_linear.npz",
+      "npz_sha256": "b41432336469d2166463ffc5d2bde0cc29212042c5a9682f76c6da0fe324729d",
+      "json_sha256": "dba6a3031691929f978f50cd59a53f685fae48f6fe10447784b276f4b0173e01",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L1_none.npz",
+      "npz_sha256": "d62521edcc32fe7ad5c74320bc08ec0e5e7bb4e7dea6023bb84d54f52756cd87",
+      "json_sha256": "6630441179851312f03dc601f83ce4368fe352df275466757aef12500a127e46",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L2_circular.npz",
+      "npz_sha256": "b04624d5c7abba74e14f88d7622a8d91d8a9450b4102cae7e3aff40168d1b40e",
+      "json_sha256": "672f4ae11f2371e2ea6329a0b3ee461285d381ee85c774ab740552442eeab4be",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L2_linear.npz",
+      "npz_sha256": "dd7d29ea367f62ed0ccc82c833f74f6f937bdad1d423a25b348edfea466b575b",
+      "json_sha256": "92ba1455a0284ef2f0836fc207f86291d5a667751792ec2c1e5a7911f3652cbe",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L2_none.npz",
+      "npz_sha256": "c49ee26aa22ddad0982796454d352ac5281fd50ad6e41e33be821d4720ac9019",
+      "json_sha256": "bd067e01fb5470abb25fcad9c2b442c27751f15be23b320f82992cdf3b9c8a93",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L4_circular.npz",
+      "npz_sha256": "5e96a8ded6070ed089e4dd6a339eacbe52e56c015e081d63c15cb0057131bcd5",
+      "json_sha256": "afcc134437df7b24ff8ef53fbb859ef3fff550185bd7d31c8269833a0ae540cf",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L4_linear.npz",
+      "npz_sha256": "d375ca0000d253de4687eb6fe22c29a50dc0b7abbdfb8e62aa4cae9639f4fd68",
+      "json_sha256": "10ab1b43bdc89a153cd204727a731a8bf11471945a416f95704a5262c59468c6",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L4_none.npz",
+      "npz_sha256": "501fdf03b4af8eabcdcf52b70a58e4f603354e55e2ac1ab89bab1c8116ddb040",
+      "json_sha256": "d80d59152d4dd08c032a38618cd59a4383aba0b2802e6287550e285128bc8ad7",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L6_circular.npz",
+      "npz_sha256": "9bbb0149007925bcf9a717f1b61f1def6182515f9f6497eaca05c54a82f957a8",
+      "json_sha256": "fcf1401965be69d16cb5d780c32805ca9daa41ec0b7e19446c89f80e6e58e535",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L6_linear.npz",
+      "npz_sha256": "796387a9cb3cb4d8a01fd7649783ffff9ff39fbb359d1a609699aff19215e931",
+      "json_sha256": "a1638047f978f08fe75ec72b801069f4705193f57aa2995b0da17b981fd69ccf",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed7_L6_none.npz",
+      "npz_sha256": "02327398a6087e804adf7051bec33a181ed2b98235edd16cbc4ebdfee26b8cae",
+      "json_sha256": "2c7bd9d2d301796aab791fabf5f52f2af828da8424091897c5141306f197cd7d",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L1_circular.npz",
+      "npz_sha256": "8a6b46839142d4b5e265da9af83c7f394f5dda94ce091fda2ed7330883862a2f",
+      "json_sha256": "d3670116cdc0d85e868bc321c778474679e009c4e60105e98979797a5b6284e1",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L1_linear.npz",
+      "npz_sha256": "728adf7c8acdad13a69de65ff08fb4df97f23daba85d3b1ac532d4f31455c026",
+      "json_sha256": "b05a4cf023c88f76b8e961210dd7059801c268a72ff58a2d33abe3d3939f7a62",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L1_none.npz",
+      "npz_sha256": "22c5b0b33af0d6dd36aeee7cdd30ffa2799cb683f1aa1228222e1e73184e4d6f",
+      "json_sha256": "ac5299daf0b4d62efa3c60ce1591760bdf1515cada4a98a2dceb62081730ed85",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L2_circular.npz",
+      "npz_sha256": "b74e6e78428d2b1d96f29ffd98e51954638f323b1479966be214ac2d97c571c5",
+      "json_sha256": "d73dae097876e8c3eaa2ebd9cfcbd4e297d16d54a93f6a78acedc60331a283a0",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L2_linear.npz",
+      "npz_sha256": "3a10d73cd215b319310dcea37d96892ee9ff2871469a392f698ffac925206f87",
+      "json_sha256": "217ca111bd1e66965d0e6e026e4546175165fca6751bd946c404c50d801f9a78",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L2_none.npz",
+      "npz_sha256": "53a35a4e9ce23c760b200d76ef3b4694944d4100037590010b98c3b4a2a875d9",
+      "json_sha256": "71fc550f232bee7d05cf65fcdad3c11a3d1674de8130f5b4c13dbca72fed57f3",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L4_circular.npz",
+      "npz_sha256": "c4fffcf3c15521be50774d244986582f569e27d18dba0e8c1fc9f2088bae95d4",
+      "json_sha256": "2e0caa309d15056924393c510ac6171072baa10fa914b1c53ba45e39fb38482b",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L4_linear.npz",
+      "npz_sha256": "1014dc16fc5bf33ef746bb3394fb85124f5968c817e68d5841acfa8841bb5709",
+      "json_sha256": "1de32d25443176b19febf1b7549e31f10f55047acb5cc162ed6169a55f569b7e",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L4_none.npz",
+      "npz_sha256": "2d829b9697a55af433082f8c78262161290986dec7b212241c6a0fdc88ab433b",
+      "json_sha256": "ac6dd77d6e3b910302b4c8dcac711b4c37a648b69cb1f21bae1f41b0843cc4a4",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L6_circular.npz",
+      "npz_sha256": "22f4677ed270a4294460eb3226b4e48eb170955b720dc24c8e63b4fc85f8b9e4",
+      "json_sha256": "728f7da7f7cbef3022b57a5895f49c7c646331862d13dbc95489ba1d78d2712e",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L6_linear.npz",
+      "npz_sha256": "bb16f1ae0bc61a2c6fbcada1a2e35b2b3d8c18aae22e1f1d65ba51923ce3db8a",
+      "json_sha256": "d2f9057d9beacf5d865375372f62a5fdda6a47e57d4e50303182afe5bea20add",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "circles_seed99_L6_none.npz",
+      "npz_sha256": "5481e2e9337a181a4b79eaf336d77ad77779a4be0c98a8e66992d30f134d8762",
+      "json_sha256": "a3ebb5696f8981519eb13149859d37dc63e7c214e8b6a900d41a511bfac82264",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L1_circular.npz",
+      "npz_sha256": "b21a03ad2099fb58f1e50fd391aee2776ddb9e5aee39b87d23ecadda09a3a82c",
+      "json_sha256": "20aa4f7acaa3dfcd9e25629e9c1e7f5d54536232c53fd790c6aba1900fe41a2c",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L1_linear.npz",
+      "npz_sha256": "6c3e7e1471d843a41b8df5f43a6d61a54354191f35ad9ede73ed8bd1953fc51d",
+      "json_sha256": "b5ea4fc8d55e0e391e9ad119733a9bad421929aa9441b92ebd26e34f41b7023e",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L1_none.npz",
+      "npz_sha256": "e1bfd372cb36800a712f6078c05d2ff95ef6c6c870e6610bb04508a0d2f0c89e",
+      "json_sha256": "0cbbcbeaee6f9c99e5c198c9c466bd719dbfede4af69f46995fc225064cf21d3",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L2_circular.npz",
+      "npz_sha256": "f936b2a76cb9bdfd704a36fbc631ff84cd420651da07018d03722cfc768fc4e3",
+      "json_sha256": "afd01f30311b47b384fea09eea8fd35a3c5d2d4a747df7eeb46da570406b6e28",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L2_linear.npz",
+      "npz_sha256": "b18e77ec3f761d22658f4714010e5627d0f9aea2019bea62e3f39f7e6267e344",
+      "json_sha256": "8a1a3169b1a1cec84744f625ebef6b63966d4579a59689ef29c1ec8e668e647d",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L2_none.npz",
+      "npz_sha256": "ad9b8183cef0dc46d6be737adbcd0d3e5c8ab7c5ce09618774227504c8ca4aaa",
+      "json_sha256": "9502a8c39a3ae2ed2514f3143de0f7a0133c8f329c76d71bdda16d455eee64f0",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L4_circular.npz",
+      "npz_sha256": "11b881cd5362d153d21351530b87595797f7b5301c65f9a9832d87f94b84c8d7",
+      "json_sha256": "c523e921f72b4e750c965d477d5d0b14ec1199d47e83340514f9f2577f7e98b3",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L4_linear.npz",
+      "npz_sha256": "d1a4a8f6e8d2da6474016eadc66abe643ed9d5933823c34238d4bb7a24149ce0",
+      "json_sha256": "d2da423186ca424fe99eb6403e46691134a7f38adedc937c0895390842dec8e1",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L4_none.npz",
+      "npz_sha256": "46c99a1f8e2c5a0e17336febc5a0faac105edd16cbb16d6ba027c13e1ddab4fa",
+      "json_sha256": "7cf2ddf9c06801e61cb17bafe04052d5c59f436f888824e110fa9ff5b565a36c",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L6_circular.npz",
+      "npz_sha256": "f76fe86c959f22420691c3cab55d46a83fafb4c5b81a452e3db5651677636899",
+      "json_sha256": "e24cd65b49b2be68f2d5813748720899d297eac4587eb480055e3030a9b0d5d3",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L6_linear.npz",
+      "npz_sha256": "f5f8abc70cb1a71217c4693410582b15d4954bfdeac94b4f28e5d56039dc9dd2",
+      "json_sha256": "669ae2d4164f7292b814e718098ae8082c34feb4e8dde904b780ec4c908ed6a1",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed123_L6_none.npz",
+      "npz_sha256": "cd3a82a83caa418093a293b8c1aa1c2ed122e94271592ce88a0d876968fd76f2",
+      "json_sha256": "6439ffab00ce26ced7fd25206ee9ff2dccf75f479c9c99645f620c8eb10e92a8",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 123,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L1_circular.npz",
+      "npz_sha256": "ed4f579f829c4831fc0d2c2dcb6fbb0c48e7bfa2f8c9ef2ff746bc38e3020ee9",
+      "json_sha256": "e9771c56253829aa83f55d9bea5c5ca5651f7f907eb1c2c981969fead3830731",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L1_linear.npz",
+      "npz_sha256": "6c1b1e7d27aab82585c70dd85ce68b84a9f8f123bff87cb320b4bfd89349f914",
+      "json_sha256": "3a0270a269964bcaff819a806e3401a67bb173fc2e355e463a3cc6e050f46255",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L1_none.npz",
+      "npz_sha256": "4685962fe2984f95e086b4cb4842b349e4368f17cc35a54c07a1052566a6af94",
+      "json_sha256": "23aa93b8b5866927d2bf1973fcdc4197b12d7b8774d1b62e418d1cdefb75549e",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L2_circular.npz",
+      "npz_sha256": "549c53189c1ca636443b6a67c7702ada3af1ed666e3e1c9c0227f29e0eda2ae0",
+      "json_sha256": "51643df1f19c871a5fcafb06e39288a69cf3abf2cfad2e27cd7de382b0a2e113",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L2_linear.npz",
+      "npz_sha256": "07f0fac6cf5af088754f6f3533140674232505ebc54d21d3b6c5d14587fe2e33",
+      "json_sha256": "66cd6bb5caffbabb2fe792d982c18741871486957b78aa4cfee48082848ff459",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L2_none.npz",
+      "npz_sha256": "0b66f834f23c13fa1d7f10adfc7013311fb194f2bfc42d4533b64f13eac7137e",
+      "json_sha256": "57b009c12c04247842cfc2776f957172bba459448166d5c49d6ae5414f6a0097",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L4_circular.npz",
+      "npz_sha256": "3f572fe4780a9927b5ffb48b079200c055aa7fa10d5210126579282c9b63e6f0",
+      "json_sha256": "56de874da74503bd852bc4b72723f67d7bf9c7714d32ccbe21d9c642e327eaa2",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L4_linear.npz",
+      "npz_sha256": "13af3838ec895830ca40b0730c86bb2c1dea37d2c31aabaeb8a51702d77dea72",
+      "json_sha256": "3d84445770acf7d61f26a80577f5640e1649f9615fc8c93a14cb796c52c5ec23",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L4_none.npz",
+      "npz_sha256": "2ea2e810b056d59df5b64f9f03b832864ec685d54ecaac4bc8f38c3eb956d9c4",
+      "json_sha256": "c820ca395ff46b948a8557d401c7674e6ed5eadecf3d466e62c0c7a33bb17230",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L6_circular.npz",
+      "npz_sha256": "62df3bc8845ea7f4cecf7a22113504fde79a8e4d7b60b10b396ca25137734458",
+      "json_sha256": "f1276da6973acf3fdc488f315b6c933f44cac75960371f50c0c2570002eee754",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L6_linear.npz",
+      "npz_sha256": "d2b58ebdcd75462c92d98fdad88ca31eb5ee871eb2bda4d3e0f47fc0f4a5fba7",
+      "json_sha256": "a88602c00cef228580b612d7c5fe71ee4070e0256abffb8ce4e4e686cd2a0809",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed13_L6_none.npz",
+      "npz_sha256": "1b7f2f7e217ad83dba9bebe6a4aad5bb5742be7d1b0b82dd2f3452825c123779",
+      "json_sha256": "95a14f652cc5845502eba7b1324c02a8b145739a8f626896ccfbc2a756a9ea53",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 13,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L1_circular.npz",
+      "npz_sha256": "bbdbca9c55f9e5c16fa970eef04481e77a48d33ca94bb9858281de05a54bfa3d",
+      "json_sha256": "41f1de69bf31903ca2388207d5e4bb4e6e1898a31a4e001f5780025d2a9ee29a",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L1_linear.npz",
+      "npz_sha256": "fc743c136f7d336953bd2d564b024d36de228744c0c191e7dfa932057ca56105",
+      "json_sha256": "28146902e4978ec067864ff3bf2c02349dcf248c5ca7ecda1d4f7d8957d99933",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L1_none.npz",
+      "npz_sha256": "9550d2874ffcefb6f9215e8f242788acbd910cac92aedd936178761dc6946761",
+      "json_sha256": "0dbe60afa73159bfe6bed88b6c4ce0c721537c44b71fe6a34853f9ffcb92e499",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L2_circular.npz",
+      "npz_sha256": "c602e682ef4441a99738337e2ea9c5938e79e5ee63e7bdd0029eced7721df377",
+      "json_sha256": "f961bb190c2c50a517e3fcc426414eff6fd29a8b1f8d0b6cc80c33fc0a78ac1e",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L2_linear.npz",
+      "npz_sha256": "e0776698b8893dd3d703c2e9509cc3322ed0af3945b1611de2dd584a274060b4",
+      "json_sha256": "3ab4bbecea985cf81010a5f689f601bd656a4c3652f165eac2e0f4d660a191ce",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L2_none.npz",
+      "npz_sha256": "c0353f67491e9514129957157d216d9aea357dfb70939fc1d4e5ad3355306d74",
+      "json_sha256": "010ccd54ebbd96ee1427de7cccd74c04c8aff18e17d0e092d7d5d6148dd6d58c",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L4_circular.npz",
+      "npz_sha256": "da8d7eedc86af3b3e1f9eac022c4472aeb6a923751987e37557f993381a5bd74",
+      "json_sha256": "e2665d6f085b90804e0ebcab6cd26d25e08970ea8927226523b6f7c620d4e835",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L4_linear.npz",
+      "npz_sha256": "97af19d383df49130f526405046b0576e7b8bbbece4c406103c6cf47c2c8c6ab",
+      "json_sha256": "ae4e0d31693473c3b8f3ccf246f40cb9dfe02dc9b8524f06cc54440241737301",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L4_none.npz",
+      "npz_sha256": "413f99ffa17bcf6f58b58a057f7c5df78087a93315c5b0ddc85079d5311b403f",
+      "json_sha256": "b9eb40b170cda0a0d118a12d1b4fa2dc470b653e8d72e0a9eca99ba57436321a",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L6_circular.npz",
+      "npz_sha256": "5c1fa12cc7b925bd52d6b90ef74b34633bb645a000e0dc610b49b8c8a50a45c7",
+      "json_sha256": "a36c33afc6f2572ba04f1bf7bb097a1b935209d59f1144f3bda5a9ab27b3c039",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L6_linear.npz",
+      "npz_sha256": "b3486a691ac68a25c5c63cf0cc0a3ddb13d2b090bcbbc75a1a923c809d5f201a",
+      "json_sha256": "60507ea7cbc3690420e9589d7154482c6d99ffaffee1f12b9b226955beca897b",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2024_L6_none.npz",
+      "npz_sha256": "c2ad69430e34e2739569d7d7eb2b77b6e3f43a729ef4e859d16e6ded16f76065",
+      "json_sha256": "caa50d6c52d835b64f0e26839fba4d4302c94b5abceae1a895cc519bd8e5f99e",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 2024,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L1_circular.npz",
+      "npz_sha256": "1bd7f0bddb8fb0af0f3288c2307670153eb632f49dd84c7dbca200e9f7315fb9",
+      "json_sha256": "d47d869f7f731254f85f40983c35617ad9a2b938a61eae50f0fe00a363be1573",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L1_linear.npz",
+      "npz_sha256": "1f1cd51eef3de6ed4fee115cbf9aef22a6467aa7d0eee985766c16da5dda01de",
+      "json_sha256": "bdd8cb9bb1dccb04f1b85f2bd4de6efdf0df3c1667b651d363cd5f75bfd3ffbf",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L1_none.npz",
+      "npz_sha256": "c1c643393b3bbdb544c5d97de002168f524a931c544b384dac4db51618ad159c",
+      "json_sha256": "210aef7518ed30642f21a7d16def041ac5506d213c58f9d7226bf693f428f802",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L2_circular.npz",
+      "npz_sha256": "8120c490070a1db542af0ca8be81060dab4b36e85a8a425a7212329afc7550f0",
+      "json_sha256": "3399d7946ecb9c4df2cc418af6305379c8c5a08be933971fa17c677fd6f534eb",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L2_linear.npz",
+      "npz_sha256": "7f2a87be07f653f6bc637594953680374854d118db39073d0308ec5a022f6356",
+      "json_sha256": "0b4d5ad21f1ea3d8ba4840be0d59736ead0015daacf74b0f30b8a9ce85f7c4be",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L2_none.npz",
+      "npz_sha256": "07f3114437ccb0a2e538bbbbecdad8d9d6c2104c7bd67cfb290e8ccbb890188f",
+      "json_sha256": "042bab23fd3f09bd25c0ea7ad7f4ee632a2fc48019947e8048ebc72376881b63",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L4_circular.npz",
+      "npz_sha256": "a4b9429b4e6377b1870a70a674548ede0c3d4c69ec2ca9c5f249acaa199f03a4",
+      "json_sha256": "805ac2aa277f9eceff2f12b3d909d9c0c183b4f5883cc3309e83ee3a314e2bd3",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L4_linear.npz",
+      "npz_sha256": "418bc78411c8289fdc5c8c094b632f0357dae9675d376d629306b2be2b02268c",
+      "json_sha256": "226319acad9678e30bda33d7a95f6fd5a2e01e9417015cd7190ba8f8acc8f529",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L4_none.npz",
+      "npz_sha256": "16f6aa69ed597d9d5ebe6320c93baf7a2fdbb4ed743493dbe52df18427fa7964",
+      "json_sha256": "828695b9779f21893fc76454526a40dd407b23e699804283aaf4f562ad4a5fb8",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L6_circular.npz",
+      "npz_sha256": "ca40207b84163e32ca47d4373c7f0f7966966c5232122d231972c5e52d8163a0",
+      "json_sha256": "5b4726059dd7d52c529ed012124d5b1b8060be87d7571f4404858d1062be1858",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L6_linear.npz",
+      "npz_sha256": "a583f7a4e45f9d4feb42e5392f4ccd84467d64f9e88242a37406daf1bbdaa1f3",
+      "json_sha256": "7fafbfcd6f57b02404072e77cc2e89dbfb02696aff5083d7e9f65925113c4150",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2025_L6_none.npz",
+      "npz_sha256": "398900886492beb2d004dbada8ea5ddd0f5aeda411f10889058c6afe2a7419b1",
+      "json_sha256": "ff77bd89f3f7d9b9fb03056a2a10f1113ff80d373a75b2a2d74accdefd417594",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 2025,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L1_circular.npz",
+      "npz_sha256": "922b1dbe9ab333c1b8f4282e9aa4ffd2cbdc77d75f1ae002be5662dff1d4297e",
+      "json_sha256": "f943687416429a00e49a3355ea1a1cb925b62574a0e2d51222a922699c10ff78",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L1_linear.npz",
+      "npz_sha256": "dbf5668e743a87f880d30e69d39bd4e5e536ec1a1e4a80abafccbf5df65396b5",
+      "json_sha256": "81cfa469f842dd2aaf9f43487b99ef3fbd2dd85d189655aac8c00147419821c0",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L1_none.npz",
+      "npz_sha256": "f50894510431cb7bd2e97b6999b70263910a2b250a0dcea9b442a03b5e3493fd",
+      "json_sha256": "8a4afa057e1455c10595602543b60f2243385d36db2cbff821929044e649b344",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L2_circular.npz",
+      "npz_sha256": "fe9fcf9d41e6fe98267fd68674f9d850be79bd0696d2c1fefa223839ea4c2b9f",
+      "json_sha256": "8a7288164be3ce63a49d1c0798006df01bebe63dd572e4e0087000f364de3b2a",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L2_linear.npz",
+      "npz_sha256": "4314099942cb6c875cb982eaaedc553a317e69fcc12095a736a419b1feefe9bd",
+      "json_sha256": "f261e62055f0825a84675699b60aaebb9004ba8f3e3814bb16fc9dec15e361c3",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L2_none.npz",
+      "npz_sha256": "d19d1b69b8e894044e8a5648d384d7a6b71a71ba003f3131a9a2b5bc42e57f4c",
+      "json_sha256": "2bf47eff168cf8662d6a8185bfc039a505eb2ec422c6f0c00e7043bf0541edb9",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L4_circular.npz",
+      "npz_sha256": "748e79667dfa0cc5bf944d938974e62a0cca345315d77711d26e53893ff54c1e",
+      "json_sha256": "ace3d402441690a6655e2e05611517533d0b5512a40d9d844946b2575f2c5fd5",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L4_linear.npz",
+      "npz_sha256": "862765b19509b418828ff323f3e9d8bade4f1a661e3100e4bc99639caddc9440",
+      "json_sha256": "15b87714196d14fafd5f22eeedd99252efd9923a9245424f46112cb1713d5d07",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L4_none.npz",
+      "npz_sha256": "bb79ed494874bfe4b760188a15fdbce8ff65007e03d8a77a0fefbfce227f06ad",
+      "json_sha256": "4a799babdf51f70cc81cb85d9ef9629d2f6d7774e87d08c276bec9ec1e5dcb82",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L6_circular.npz",
+      "npz_sha256": "1539ee660c749bffa596e2cae0285f22423582c7130588aa364dc02e0558d7e7",
+      "json_sha256": "d07293afdd895e1081b012b3791fc5612226c6b2d913eb79d09d1e5cd19d6a8d",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L6_linear.npz",
+      "npz_sha256": "076c5a61aae1bc873881f2787bbfd98a51e653c006e7479b0c466a29e10c2b03",
+      "json_sha256": "9c6bad01a7e9168418bd719fcfe5886a85bb4251f18a33111607f2cfa2097272",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed2026_L6_none.npz",
+      "npz_sha256": "0828642009c302964a843a25920f4a69f2282faf50768457319f937cee78b1ba",
+      "json_sha256": "a35cd20983e79a7a53aa942f16f517a7888592d1971e366a28d36ede4a51c9a0",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 2026,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L1_circular.npz",
+      "npz_sha256": "66d7c6d42c53012c0eb65a3a979a8bdd7111aade9b46219fbaa48a496f3fec8d",
+      "json_sha256": "1f616c4e3ccb040a6013bb4da283150283500c14cd8235de37d758f6491cac83",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L1_linear.npz",
+      "npz_sha256": "c3fd04f0adda2494c621f971d82b9262df3178c79ed110b59315313500ba968e",
+      "json_sha256": "e6f4d0fa1ddcae4177e7ffffdb77071aea22be9a4becbbeadaa4b0b224ebdfa7",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L1_none.npz",
+      "npz_sha256": "184c4d5235e94d609b66393ef355bd3665df57d8417af46b80584b7dd046ed84",
+      "json_sha256": "9a76393e668566c031496549e2c73fcd4df6f5257a3a59a869ea9b5d08d0fff0",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L2_circular.npz",
+      "npz_sha256": "e6ebbdc386708cc22d38aea0c99469f260369b9879c35be57ab396fd55294942",
+      "json_sha256": "e3720b536d2b280a764d5204304441daea460a9c92cc31774c0fe1f2412925c4",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L2_linear.npz",
+      "npz_sha256": "00cd107e4612028ca34a6b628a5f07a4de08a284bfffb038c438b283298da4a9",
+      "json_sha256": "0317424018bb97a027734c39217202d8dad47109ac49b8252c48a0d78b500825",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L2_none.npz",
+      "npz_sha256": "9f4a44d4675e18f8ec796cdbbdda8f276cffef254ad76aa58072146ae123fba2",
+      "json_sha256": "df30ace763770df07511bdbf019615ee7d66fae75512ecfaefb1890de93d3f07",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L4_circular.npz",
+      "npz_sha256": "96ffa0fd791a91f29fbbbb7f17e0d2e1c207130efe2df6222b84ad8c6020634d",
+      "json_sha256": "4a1192213f6ab581d853179dd19a23395d782f3d1923fb29ae491d7e6e52ddbd",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L4_linear.npz",
+      "npz_sha256": "03d08223ed85f93c2b0fbe95361471c3b6ef99831d9096c3a6b14ad4b8e6b534",
+      "json_sha256": "1be3ac4a14df5e537a4331d2306b25bbe86af0e574f15ff90f043c8835c6ac79",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L4_none.npz",
+      "npz_sha256": "c9385906e9cd52777bd1adf7bc0c045d29abb0019c66167032c1d3ce1c1bac13",
+      "json_sha256": "053645a4e6e5fac494d2a55177854dd13cd5ec60b3484e83a6bcbb2ddc37cb99",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L6_circular.npz",
+      "npz_sha256": "b703c133e9a5e546d6fc3a41528e56e51bd82851a968daccdd742fa07ba2e2e3",
+      "json_sha256": "d663ec1c4de9ceb6df1bac296be03c4e7e90473c5e299cb3aede9177e3d0ea2c",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L6_linear.npz",
+      "npz_sha256": "fae6abb72ba0a9182d037e51a23d714101d55d1fa4f90f572075b4d573a47dcc",
+      "json_sha256": "a23ead5b8951220f8bea9cd76c6bcb9bd513b03c2b4582489e163e75291e2a1e",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed256_L6_none.npz",
+      "npz_sha256": "a726e6ac9b8594b582c7424fd1b1451304a86dbb696fa6ea1cf52d2e772cafa6",
+      "json_sha256": "93660be47e185c14240e0bcf7a1c51f8b8da06c31128ef2cb61640e3f9c0813c",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 256,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L1_circular.npz",
+      "npz_sha256": "159920c22dcbc8f94e1a47b95bd88c77a5ce354d78762dc322cd07975d05c3a9",
+      "json_sha256": "c09556b5d4d19548668d4cb1a072c22e3c9f749dbff0ebe8440965c06ba7be53",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L1_linear.npz",
+      "npz_sha256": "237ed9d78ef5c6f399b41916130920e0e400a42eb1029c2afb65d4ddee28de2b",
+      "json_sha256": "6ee5455274cbb0eeba9c34e402ef42b698d220a1840c47c519dde34233ac26ec",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L1_none.npz",
+      "npz_sha256": "51753ce3550fb46e50a75aef29c72807d3c18da92db51caf3d3af42496a18b7f",
+      "json_sha256": "f58a5f38f7d1c850e751b3146f5dbfbfe5d64dd8ae0d4e0e68695258ab8838f5",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L2_circular.npz",
+      "npz_sha256": "c8d1fb599e7f3cb4b01647577acdd9ab8ba4b45b3ddc454e3a5700cbba57dfdc",
+      "json_sha256": "fd742b29f7ddf1574ee3d5cc15fc26fd67cbde0709f49e8e56d45e135637d510",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L2_linear.npz",
+      "npz_sha256": "87a548fa4854ea09ac75f9d87a8ea03b487a765263ace381086eb93b8a06e44a",
+      "json_sha256": "bcbeb15f0ffa616d7c324d2183f03c89d96d016d679bec1e7f376b944bd01c40",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L2_none.npz",
+      "npz_sha256": "84ef32afd2378e2b72878a5316e22bd079a6698932323eaa35541c94a330772b",
+      "json_sha256": "2701f2aa71edfe941ee4defa61dfb121fc3df5dc96f9c39efea33611470ac0f1",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L4_circular.npz",
+      "npz_sha256": "bf03e9f6fb54c2762de58fb62320ad37451d00e8bb4f06cca8ff1a95c98c3bfb",
+      "json_sha256": "4ff9fa09e760684e07deaadf4cf2533eef768e3898880311ba7918a302d39ef6",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L4_linear.npz",
+      "npz_sha256": "5df7f0720a2b3193971f877af068ba7086287ab3530cfb84fd0f885aec1b472f",
+      "json_sha256": "6676bc3a84b21548bb4e7de2e8683179527c8bb264d844d173d22bbe2a961df2",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L4_none.npz",
+      "npz_sha256": "b3d4115313f5769a96838ec62ce5afbe0008430338206113798db2d3ff73d045",
+      "json_sha256": "e16c61455bf497bf9b92e63d51cab390be6dd70b5a875eca6977396377cdbace",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L6_circular.npz",
+      "npz_sha256": "a290a32fb7321384a31eee390ab86e796f8dc827f75391b19f2c7dbeb417f012",
+      "json_sha256": "0365827a8c7e41b735e9fe6e4548c53ae9e9c3bc9cb2cc59c64aa484de1e7b6f",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L6_linear.npz",
+      "npz_sha256": "250fd5a61577a17b9ebb8fb6f198718d7374aba28a5ff885f045064425368f8d",
+      "json_sha256": "707564e26663fb1596cd55fe12d5868633bd71af8ad1bfd18480ef972895e147",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed42_L6_none.npz",
+      "npz_sha256": "451d5de49de86bbbad0330ea6312b11762dc7f55b81fabe94de66d4df0033bec",
+      "json_sha256": "384b9e5e2cd1614dea4a0579993d4870aa6c36065f2c0ab1f9eedb1a8b713e23",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 42,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L1_circular.npz",
+      "npz_sha256": "4abd4846259af343d70825b312667e4ef1ca24d8ad014b25c15bc1d65d1e4aac",
+      "json_sha256": "15fcc20b21b9f7e2b324ba1b4d43084f7533f2e39d777eff823e2d0c522bb451",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L1_linear.npz",
+      "npz_sha256": "465d13a953e1cbb898957089c57f96b20dd9b4a2a1711e2e9d5d083285b84a3e",
+      "json_sha256": "95fe217a963455f0b7692cf8742bb09b453fe39e4eb635dbe7fb85c131735ef0",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L1_none.npz",
+      "npz_sha256": "d6d782c016f6a81fc548e66bb300d5b1219da6d79449bd5b6adbcf0da117cc98",
+      "json_sha256": "e0a889459ade7ec5e2ab884f65fec87acad64010d5c23c72af4e063a644ea163",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L2_circular.npz",
+      "npz_sha256": "e0c108999354474c0518d071158771e6c275f21e7af495929d374cb4cf0b23e1",
+      "json_sha256": "245d6071acba55f8bfa83aa350b441e7b82f76b9f05e69ffe2fb52bde056653b",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L2_linear.npz",
+      "npz_sha256": "257d847be70948ddd32a7548ea5cd47dc555dd69336ff2548f22bb3ab1d9ae8f",
+      "json_sha256": "3203aad49c53e9e2e77ed07f0e1ef6bd202a05b9791741a38f44d02914d540b4",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L2_none.npz",
+      "npz_sha256": "162d309fa176ee0d9f9f213356fc62b0fc65b112cbad702e24a974d779ec87a4",
+      "json_sha256": "f4e9c8f6d270f80c1be3f9be29f38784ec2cfbd1cd4975ac73b17602171bf3ea",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L4_circular.npz",
+      "npz_sha256": "ae0093724411956849efc3f381fcdd946dfa2b08df2241264345e1fcdc6641f5",
+      "json_sha256": "8ef8bc2b29d304c4a563b9f08698d2b2029b3779bc5d76a6a3779d0f7594bc3b",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L4_linear.npz",
+      "npz_sha256": "bcc4a47e096099b56c8a16aae328f4f7125a88cb161e2ae7b15976c65217bb13",
+      "json_sha256": "d2ff79ad722ba0950639e6ca944cf5b863f55a845d68fb4be652466ea368f532",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L4_none.npz",
+      "npz_sha256": "1bbe6a3c52a15df5a3622f36fa67d6674d7ba4452e0c6b2aeffb2f6e08d48a21",
+      "json_sha256": "0e1ad0fa68678e45a90dea5738f35b30171982050802aa8000d09e24a58455cb",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L6_circular.npz",
+      "npz_sha256": "e47c5cba572221b835f42a0f3b63617bb6dd96e6ced2db106ae15a64a73c4ecc",
+      "json_sha256": "10edb80a81f45fe7e99add09201b6d1aea7b7159befd1b13e97da300736f7f11",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L6_linear.npz",
+      "npz_sha256": "c7741c013787f6860d137988c398f7c3233f3ebc1198090845f6ec0a5aa1490f",
+      "json_sha256": "cf73eed3915e80b1e21013c84082ff8b597c55ba0ccc6b21a4146a11e93936f6",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed512_L6_none.npz",
+      "npz_sha256": "8d7481a246ec16ec366e730d42e1bf9e93822e2f5407ff5aafdcf5ada79a1bbe",
+      "json_sha256": "1c89e608d3984fcb3a2e92d2048d9ee18b852c8e73ec2c2f4832edf13fa8160a",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 512,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L1_circular.npz",
+      "npz_sha256": "b6260e07a337aab5625192393c4c57d22c991d0d6b7613b78debc6c044f0ba4a",
+      "json_sha256": "68eb9a3350d74aa46b64a9004857782f517d430db50b6ec0e16d12097be997a5",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L1_linear.npz",
+      "npz_sha256": "b4e78283224f462abee42130c9ace3d61d039fadef0f786f17583418383c1686",
+      "json_sha256": "b4197e998d505818a9ecfa3c4f420ef505fd0081ee1b9cd7c65e8edd08a56607",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L1_none.npz",
+      "npz_sha256": "885781e48d10e120edd2d062230a50c7f7b4bf8a5e6e3b20f4d88888a237bd82",
+      "json_sha256": "82d1e13f91ec610cd18f35c366ab981e141ef64349d95d48745f43e972195176",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L2_circular.npz",
+      "npz_sha256": "0ec301391127d7961bd2038caa640c3e7236f5ce6eca0bf0ad75c701b4d0f79b",
+      "json_sha256": "c30bb68a13241e1ef6ea5f7e5501035ae09dd5a64cf12c94483d2792e18f91cb",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L2_linear.npz",
+      "npz_sha256": "3c86b64c4de84482d89341c6a647b6a4fbd061d8ab14bed35278ec90f6798dac",
+      "json_sha256": "fd73e4d4d8067982207587d3d2d82930f8d0f5fd1ee6e558915fe4f790c5756f",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L2_none.npz",
+      "npz_sha256": "8cdad4f2a5c0354e68d053e6b3c6be2ce0f389393e5ce2a4d9536870325e7063",
+      "json_sha256": "b2aa336aed2fafa0783b0fc4e491c6025a63d9499e2f75b8dd166cc9f1d50e1a",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L4_circular.npz",
+      "npz_sha256": "043ea0d5553471e10ddcdb9df1ec36975f7b4127c16473e3d131ad41a62fdffd",
+      "json_sha256": "95642ab1ebb82956769c08f948d201553de8e1fda069f6573ea9c1fc92ba3c02",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L4_linear.npz",
+      "npz_sha256": "c0a96f566453cff0ca046cfe76c7e688a1083299ffa69cf6bedd8d34736bdd97",
+      "json_sha256": "634205345566fc2642768164c08dad59ad5f1b09098a74252907e09016c1f78f",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L4_none.npz",
+      "npz_sha256": "ff7992c4c1e1974fceebbc330dfbddee5b4118bdcc73f21fecfcb6e5b70043ee",
+      "json_sha256": "19cc3ab3e6d07b5f128bcd94296e1deab14ad218eaed7e07ef46da54c158f074",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L6_circular.npz",
+      "npz_sha256": "eee7daf50194092bec5077b8299e3c61aab7e037d4f2abfbfff28ccf6606d3e0",
+      "json_sha256": "8178887c700011d477113425266007e951d680db8d96c08bb5e56523546bf21f",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L6_linear.npz",
+      "npz_sha256": "a9f56e6bc97b707b5441d13983a8fe2b475eea13c2326c3d287a33870b94f271",
+      "json_sha256": "f7a393eaa79a96288b65ddfece7585feb381a9e7b7cea40fe4967f3a1387e80e",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed7_L6_none.npz",
+      "npz_sha256": "a330ba9c8d4f977138f3c78ba692700c6558573a8100f2093f6197b4924a182d",
+      "json_sha256": "19d8f6681f064a7c0f4298b7bdf26fa30d038c2df3944fcf49fd7c5d9790122f",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 7,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L1_circular.npz",
+      "npz_sha256": "0454988a63c10e3d009a63ad36432430f7a1923a93cf5598d2f346315e40a9c4",
+      "json_sha256": "30902224120a031ebe56c015e6a7f68df82d9750fea27ee8a8f89da262d35454",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L1_linear.npz",
+      "npz_sha256": "52c7900121105635e91855809ab68f39cbd60b679804fe99f4cadab4e62fc9aa",
+      "json_sha256": "6bce3ee437a3d22d56f569f5070f608867865bc200e2157465de5f345fa492b6",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L1_none.npz",
+      "npz_sha256": "0ac381b5deff7d3d60eced845767fbc99313c2a522437465166dc907735d7ba4",
+      "json_sha256": "8389e9b9a0b1bbadf657430e1764b72923b66402a481bf2da26ff9f312dbf34d",
+      "n_qubits": 2,
+      "depth": 1,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L2_circular.npz",
+      "npz_sha256": "05707c7f67d8d25ac0edb814f207acd0b6624dba9ad2efbcf16c9b760fe53e3b",
+      "json_sha256": "6a872417b3b0a25d0f058aa930e4666d4d29b909d7ba64d2b7123f4aaf19f974",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L2_linear.npz",
+      "npz_sha256": "032710fd39b9d1ceafcd250cfd64810fa6e698cd661e8b5900eb6b42f1bbf1de",
+      "json_sha256": "286299bd59edf058cca6bab9e32b04ef56d1491c5b2464ca7227c25c8fa260c2",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L2_none.npz",
+      "npz_sha256": "b1610b4af6740f1110a00bd12053019ae08bb6c831ab3f8f63df5637deaf0f78",
+      "json_sha256": "169334c5f1da4641552d1ed764066239e22b551ee01e84297243542a809afa1a",
+      "n_qubits": 2,
+      "depth": 2,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L4_circular.npz",
+      "npz_sha256": "581725b247e62a574ae346ec7ab58bc5592fd55d24b7c86204cf13e7c2a8e805",
+      "json_sha256": "fba8ab0275d9bc82b5697ff725a1833db1c6c502f223f8203b9ec4dd02cd2d11",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L4_linear.npz",
+      "npz_sha256": "064646a8db87d797a39e8c546117fe5fc20e8c2b7fb42fa4aea13a60f9222cbd",
+      "json_sha256": "01f01fbe403dbf2966d01d82ea0548d3c414b731b686d970dcef0c781e422547",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L4_none.npz",
+      "npz_sha256": "162090bde14e17c02d9b37f26bc69820e5642ff1492572b90b58ed1660095448",
+      "json_sha256": "da1af01f363eedf1c331c941df62558b6413912776fad6a5b1b1a7c38540944e",
+      "n_qubits": 2,
+      "depth": 4,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L6_circular.npz",
+      "npz_sha256": "f4f5fb6e83677700545e4b08492f9654bb6d6b5c112cc84dc2ff83f8729507ca",
+      "json_sha256": "fafd27e869cb416d2c35815c57e8ee646a813be7173975d7d45777cf15a507d7",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "circular",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L6_linear.npz",
+      "npz_sha256": "c7828b853de56a7782ac1e1efcf4d5161136083b241eb644c81ef7dee54cd977",
+      "json_sha256": "b2fc2f106e74792135c1e3d307a8b39ed191857fc8572e4dea68ba223eb2ce4b",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "linear",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    },
+    {
+      "file": "moons_seed99_L6_none.npz",
+      "npz_sha256": "dd01c54f4172e86204fddef6ada14390b920dec5cc66e220e88948005c34add2",
+      "json_sha256": "5355cb16d07520845418cb9bf4178fb275760d6b2b7564144567d90af80e6525",
+      "n_qubits": 2,
+      "depth": 6,
+      "entanglement": "none",
+      "seed": 99,
+      "resource_accounting_version": "v2.0-canonical-dag"
+    }
+  ]
+}

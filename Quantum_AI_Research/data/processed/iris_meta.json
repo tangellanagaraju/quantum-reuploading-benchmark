@@ -1,0 +1,24 @@
+{
+  "name": "iris",
+  "n_components_requested": 4,
+  "n_components_actual": 4,
+  "n_samples_total": 100,
+  "n_train": 60,
+  "n_val": 20,
+  "n_test": 20,
+  "class_counts_train": {
+    "0": 30,
+    "1": 30
+  },
+  "pca_applied": false,
+  "pca_explained_variance_ratio": null,
+  "q_min": 0.0,
+  "q_max": 3.141592653589793,
+  "seed": 42,
+  "feature_range": [
+    0.0,
+    3.141592653589793
+  ],
+  "feature_min_actual": 0.0,
+  "feature_max_actual": 3.141592653589793
+}

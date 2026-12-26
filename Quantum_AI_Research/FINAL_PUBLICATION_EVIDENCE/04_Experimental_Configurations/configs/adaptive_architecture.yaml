@@ -1,0 +1,51 @@
+# Adaptive Architecture Configuration
+# Project: Noise-Aware Adaptive Data Re-Uploading in HQNNs
+# Researcher: Tangella Nagaraju
+
+model_name: "NA-ADR-HQNN"
+full_name: "Noise-Aware Adaptive Data Re-Uploading Hybrid Quantum Neural Network"
+
+qubit_specifications:
+  pilot_qubits: 4
+  scalability_qubits: [6, 8]
+
+architecture_space:
+  depth_candidates: [1, 2, 4, 6]
+  entanglement_strategies: ["none", "linear", "circular"]
+  rotation_gates: ["RX", "RY", "RZ"]
+  encoding_strategy: "data_reuploading"
+
+noise_adaptation_rules:
+  # Discrete mapping table: effective noise rate p_eff -> (depth, entanglement, angle_contraction)
+  - max_p_eff: 0.002
+    recommended_depth: 4
+    entanglement: "linear"
+    angle_scaling_slope: 0.5
+    cnot_pruning: false
+    description: "Low noise regime: full depth and linear CNOT entanglement for maximal expressibility"
+
+  - max_p_eff: 0.008
+    recommended_depth: 3
+    entanglement: "linear"
+    angle_scaling_slope: 0.5
+    cnot_pruning: false
+    description: "Moderate noise regime: balanced depth and entangling capacity"
+
+  - max_p_eff: 0.020
+    recommended_depth: 2
+    entanglement: "linear"
+    angle_scaling_slope: 0.5
+    cnot_pruning: false
+    description: "Elevated noise regime: shallow depth, preserved basic correlation"
+
+  - max_p_eff: 1.000
+    recommended_depth: 1
+    entanglement: "none"
+    angle_scaling_slope: 0.5
+    cnot_pruning: true
+    description: "Severe noise regime: minimal depth, decoupled separable qubits (0 CNOTs) to prevent two-qubit gate error cascade"
+
+observable:
+  type: "ensemble_z"
+  description: "Weighted ensemble average of Pauli-Z expectations across all measured wires"
+  trainable_weights: true

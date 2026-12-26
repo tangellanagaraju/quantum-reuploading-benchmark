@@ -1,0 +1,60 @@
+{
+  "dataset": "banknote_authentication",
+  "seed": 7,
+  "rows": [
+    {
+      "dataset": "banknote_authentication",
+      "seed": 7,
+      "model_label": "FixedDRQ_L2",
+      "arch_id": "L2_linear",
+      "n_samples": 270,
+      "shots": 1024,
+      "ideal_aer_macro_f1": 0.9925120638970548,
+      "ideal_aer_bal_acc": 0.9918032786885246,
+      "hw_inspired_macro_f1": 0.9925232609658838,
+      "hw_inspired_bal_acc": 0.9925232609658838,
+      "f1_retention_ratio": 1.000011281544312,
+      "mean_state_fidelity": 0.8939480354048094,
+      "transpiled_depth": 25,
+      "transpiled_cx_count": 6,
+      "simulation_label": "Hardware-inspired open-system Aer (assumed transmon parameters; NOT physical hardware)",
+      "eval_time_s": 248.69344430000638
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 7,
+      "model_label": "FixedDRQ_L4",
+      "arch_id": "L4_linear",
+      "n_samples": 270,
+      "shots": 1024,
+      "ideal_aer_macro_f1": 1.0,
+      "ideal_aer_bal_acc": 1.0,
+      "hw_inspired_macro_f1": 1.0,
+      "hw_inspired_bal_acc": 1.0,
+      "f1_retention_ratio": 1.0,
+      "mean_state_fidelity": 0.8011378983995355,
+      "transpiled_depth": 40,
+      "transpiled_cx_count": 12,
+      "simulation_label": "Hardware-inspired open-system Aer (assumed transmon parameters; NOT physical hardware)",
+      "eval_time_s": 71.15123400000448
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 7,
+      "model_label": "ObjectiveAdaptive_L2_none",
+      "arch_id": "L2_none",
+      "n_samples": 270,
+      "shots": 1024,
+      "ideal_aer_macro_f1": 0.8957241379310346,
+      "ideal_aer_bal_acc": 0.8974856003544528,
+      "hw_inspired_macro_f1": 0.8957241379310346,
+      "hw_inspired_bal_acc": 0.8974856003544528,
+      "f1_retention_ratio": 1.0,
+      "mean_state_fidelity": 0.9910352964923395,
+      "transpiled_depth": 6,
+      "transpiled_cx_count": 0,
+      "simulation_label": "Hardware-inspired open-system Aer (assumed transmon parameters; NOT physical hardware)",
+      "eval_time_s": 83.05123589999857
+    }
+  ]
+}

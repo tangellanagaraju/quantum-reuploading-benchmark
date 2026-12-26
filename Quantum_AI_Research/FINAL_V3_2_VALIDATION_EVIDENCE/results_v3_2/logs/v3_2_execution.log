@@ -1,0 +1,37 @@
+[2026-12-02 20:56:06] ========================================================================
+[2026-12-02 20:56:06] PROTOCOL v3.2 VALIDATION SWEEP STARTED (workers=3, TEST LOCKED)
+[2026-12-02 20:56:06] ========================================================================
+[2026-12-02 20:56:06] [STAGE A] Launching 40 classical Pipeline CV jobs (4 datasets x 10 seeds)...
+[2026-12-02 21:34:59]   [Stage A 05/40] DONE classical breast_cancer s=2026 in 2211.8s | CPU=75.7% RAM=11.33/15.87GB (71.4%) elapsed=39.31m
+[2026-12-02 21:39:46]   [Stage A 10/40] DONE classical moons s=42 in 66.2s | CPU=54.5% RAM=10.97/15.87GB (69.1%) elapsed=44.10m
+[2026-12-02 21:42:41]   [Stage A 15/40] DONE classical moons s=2026 in 92.3s | CPU=48.8% RAM=10.97/15.87GB (69.2%) elapsed=47.01m
+[2026-12-02 21:44:42]   [Stage A 20/40] DONE classical moons s=512 in 75.7s | CPU=51.9% RAM=10.95/15.87GB (69.0%) elapsed=49.03m
+[2026-12-02 21:46:55]   [Stage A 25/40] DONE classical circles s=2025 in 87.1s | CPU=51.1% RAM=10.68/15.87GB (67.3%) elapsed=51.24m
+[2026-12-02 21:49:38]   [Stage A 30/40] DONE classical circles s=512 in 82.6s | CPU=50.2% RAM=10.65/15.87GB (67.1%) elapsed=53.95m
+[2026-12-02 21:51:55]   [Stage A 35/40] DONE classical banknote_authentication s=2026 in 109.6s | CPU=49.3% RAM=10.60/15.87GB (66.8%) elapsed=56.25m
+[2026-12-02 21:55:00]   [Stage A 40/40] DONE classical banknote_authentication s=512 in 83.5s | CPU=41.0% RAM=10.63/15.87GB (67.0%) elapsed=59.32m
+[2026-12-02 21:55:02] [STAGE A COMPLETE] Saved 350 classical Pipeline rows.
+[2026-12-02 21:55:02] [STAGES B & C] Launching 10 Banknote 4-qubit quantum seeds (120 models + noise/policy/ablation)...
+[2026-12-03 08:21:06]   [Stages B-C 01/10] DONE banknote_quantum s=123 in 37567.2s | CPU=59.7% RAM=11.18/15.87GB (70.5%) elapsed=686.22m
+[2026-12-03 08:25:00]   [Stages B-C 02/10] DONE banknote_quantum s=42 in 37801.4s | CPU=61.0% RAM=10.90/15.87GB (68.7%) elapsed=690.11m
+[2026-12-03 08:31:53]   [Stages B-C 03/10] DONE banknote_quantum s=2024 in 38213.6s | CPU=49.7% RAM=10.80/15.87GB (68.1%) elapsed=696.99m
+[2026-12-03 09:07:22]   [Stages B-C 04/10] DONE banknote_quantum s=2025 in 2775.8s | CPU=52.6% RAM=10.53/15.87GB (66.4%) elapsed=732.48m
+[2026-12-03 09:12:45]   [Stages B-C 05/10] DONE banknote_quantum s=2026 in 2865.8s | CPU=50.9% RAM=10.58/15.87GB (66.7%) elapsed=737.87m
+[2026-12-03 09:20:08]   [Stages B-C 06/10] DONE banknote_quantum s=7 in 2895.7s | CPU=49.9% RAM=10.60/15.87GB (66.8%) elapsed=745.25m
+[2026-12-03 10:05:54]   [Stages B-C 07/10] DONE banknote_quantum s=13 in 3511.9s | CPU=55.4% RAM=9.95/15.87GB (62.7%) elapsed=791.01m
+[2026-12-03 10:10:40]   [Stages B-C 08/10] DONE banknote_quantum s=99 in 3475.1s | CPU=47.0% RAM=9.92/15.87GB (62.5%) elapsed=795.79m
+[2026-12-03 10:14:44]   [Stages B-C 09/10] DONE banknote_quantum s=256 in 3275.8s | CPU=29.7% RAM=9.62/15.87GB (60.6%) elapsed=799.85m
+[2026-12-03 10:50:35]   [Stages B-C 10/10] DONE banknote_quantum s=512 in 2681.3s | CPU=52.9% RAM=9.70/15.87GB (61.2%) elapsed=835.70m
+[2026-12-03 10:50:40] [STAGES B & C COMPLETE] Saved cand=720, pol=660, ab=420, nc=540.
+[2026-12-03 10:50:40] [STAGE D-HW] Running 10-seed Banknote Qiskit Aer Hardware-Inspired Simulation (270 val samples)...
+[2026-12-03 11:04:21]   [Stage D-HW 01/10] DONE banknote_hw s=2024 | CPU=99.7% RAM=10.42/15.87GB (65.7%) elapsed=849.46m
+[2026-12-03 11:04:24]   [Stage D-HW 02/10] DONE banknote_hw s=42 | CPU=100.0% RAM=10.44/15.87GB (65.8%) elapsed=849.51m
+[2026-12-03 11:10:18]   [Stage D-HW 03/10] DONE banknote_hw s=123 | CPU=99.9% RAM=9.67/15.87GB (60.9%) elapsed=855.42m
+[2026-12-03 11:11:02]   [Stage D-HW 04/10] DONE banknote_hw s=2025 | CPU=99.6% RAM=9.75/15.87GB (61.5%) elapsed=856.14m
+[2026-12-03 11:11:02]   [Stage D-HW 05/10] DONE banknote_hw s=2026 | CPU=81.2% RAM=9.75/15.87GB (61.4%) elapsed=856.15m
+[2026-12-03 11:15:44]   [Stage D-HW 06/10] DONE banknote_hw s=13 | CPU=98.7% RAM=9.89/15.87GB (62.3%) elapsed=860.84m
+[2026-12-03 11:15:45]   [Stage D-HW 07/10] DONE banknote_hw s=99 | CPU=87.4% RAM=9.88/15.87GB (62.3%) elapsed=860.85m
+[2026-12-03 11:17:02]   [Stage D-HW 08/10] DONE banknote_hw s=7 | CPU=97.9% RAM=9.85/15.87GB (62.1%) elapsed=862.15m
+[2026-12-03 11:20:47]   [Stage D-HW 09/10] DONE banknote_hw s=256 | CPU=89.6% RAM=9.64/15.87GB (60.7%) elapsed=865.89m
+[2026-12-03 11:20:47]   [Stage D-HW 10/10] DONE banknote_hw s=512 | CPU=33.7% RAM=9.67/15.87GB (60.9%) elapsed=865.90m
+[2026-12-03 11:20:50] COMPLETED STAGES A-D IN 865.95 min (51956.9s) | peak RAM=11.33 GB | test_split_accessed=False

@@ -1,0 +1,1 @@
+Seed-level model summaries and validation losses. The reference folder contains aggregate exports. Table 10 uses corrected average ranks. The original archive uses BC for exploratory Breast Cancer and historical internal policy names. Refer to the manuscript for interpretations.

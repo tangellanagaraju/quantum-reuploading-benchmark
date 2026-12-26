@@ -1,0 +1,20 @@
+# Classical Machine Learning Baseline Configuration (Placeholder for Phase 8-9)
+experiment:
+  name: classical_baselines
+  random_seeds: [42, 43, 44, 45, 46]
+  test_size: 0.2
+  val_size: 0.2
+  stratify: true
+
+datasets:
+  pilot:
+    - iris
+    - wine
+    - breast_cancer
+    - two_moons
+    - make_circles
+
+preprocessing:
+  scaler: standard
+  fit_on_train_only: true
+

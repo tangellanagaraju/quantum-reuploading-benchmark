@@ -1,0 +1,107 @@
+# configs/protocol_v3_2.yaml
+# ==============================
+# Final Protocol v3.2 — Pre-Execution Frozen Draft (Awaiting PI Approval)
+# Preserves results_v3_1/ and configs/revised_protocol_v3_1.yaml untouched.
+
+protocol:
+  version: "3.2-scientific-validation"
+  supersedes_for_new_runs: "configs/revised_protocol_v3_1.yaml"
+  preserve_prior_artifacts:
+    v3_1_dir: "results_v3_1"
+    v3_1_manifest: "FINAL_MODEL_MANIFEST.json"
+  output_dir: "results_v3_2"
+  test_split_access: "LOCKED_UNTIL_USER_APPROVAL"
+  resource_accounting_version: "v2.0-canonical-dag"
+  execution_status: "PREPARED_NOT_EXECUTED_AWAITING_APPROVAL"
+
+seeds:
+  canonical_n10: [42, 123, 2024, 2025, 2026, 7, 13, 99, 256, 512]
+
+datasets:
+  exploratory_historical_corpus:
+    - name: "breast_cancer"
+      source: "sklearn.datasets.load_breast_cancer"
+      n_samples: 569
+      raw_features: 30
+      n_qubits: 4
+      split_sizes: {train: 341, val: 114, test: 114}
+      independence_regime: "exploratory_fixed_corpus_repeated_holdout_dependent"
+      historical_exposure_disclosure: "Phase 4 seed=42 touched 114 test observations; v3_1 seed=42 overlaps 50/114 (43.86%) in test and 64/114 (56.14%) in val; non-42 seeds overlap 13-25/114 (11.40%-21.93%) in test."
+  primary_confirmatory_synthetic:
+    - name: "moons"
+      source: "sklearn.datasets.make_moons(n_samples=200, noise=0.15, random_state=seed)"
+      n_samples: 200
+      n_qubits: 2
+      split_sizes: {train: 120, val: 40, test: 40}
+      independence_regime: "confirmatory_independent_synthetic_realizations"
+    - name: "circles"
+      source: "sklearn.datasets.make_circles(n_samples=200, noise=0.10, factor=0.5, random_state=seed)"
+      n_samples: 200
+      n_qubits: 2
+      split_sizes: {train: 120, val: 40, test: 40}
+      independence_regime: "confirmatory_independent_synthetic_realizations"
+  untouched_real_tabular_benchmark:
+    - name: "banknote_authentication"
+      loader: "src/datasets/banknote_v3_2.py"
+      source: "UCI ML Repository ID 267 (Volker Lohweg, 2012, CC BY 4.0)"
+      raw_rows: 1372
+      exact_duplicates_removed_before_split: 24
+      deduplicated_rows: 1348
+      raw_features: 4
+      n_qubits: 4
+      pca_required: false
+      split_sizes: {train: 808, val: 270, test: 270}
+      independence_regime: "untouched_fixed_corpus_repeated_holdout_dependent"
+      historical_exposure_disclosure: "ZERO historical exposure across Phases 1-13E."
+
+candidate_space:
+  depths: [1, 2, 4, 6]
+  entanglements: ["none", "linear", "circular"]
+  resource_budget:
+    max_qubits: 4
+    max_circuit_depth: 35
+    max_cnot_gates: 24
+    max_total_gates: 100
+    max_trainable_parameters: 80
+    lambda_g: 0.15
+    lambda_d: 0.10
+    lambda_r: 0.20
+
+policies:
+  primary_comparators:
+    - FixedDRQ_L1
+    - FixedDRQ_L2
+    - FixedDRQ_L4
+    - FixedDRQ_L6
+    - NonEntanglingDRQ_Best
+    - global_best_fixed
+    - noise_unaware
+    - rule_based
+    - budget_constrained_val
+    - unconstrained_val_tuned
+    - objective_adaptive
+  excluded_duplicate_removed:
+    - estimated_noise_adaptive
+  separate_exploratory_bell_analysis:
+    - bell_state_zz_probe
+    - estimated_rule_based
+
+classical_baselines_v3_2:
+  module: "src/classical_models/v3_2_pipelines.py"
+  fold_local_pipeline_cv: true
+  tuning_budget_optuna_trials: 20
+  inner_cv_folds: 5
+  models:
+    - DummyMajority
+    - LogisticRegression
+    - SVM_RBF
+    - Tuned_RFF
+    - RandomForest
+    - CompactMLP
+    - StandardMLP
+
+noise_and_hardware:
+  depolarizing_rates: [0.000, 0.001, 0.005, 0.010, 0.020, 0.050]
+  extra_channels: ["amplitude_damping", "phase_damping", "bit_flip"]
+  extra_rates: [0.005, 0.020, 0.050]
+  hardware_inspired_simulation: "Qiskit Aer density_matrix (1024 shots, assumed T1=50us, T2=70us, p_cx=0.010 — physical IBM QPU excluded)"

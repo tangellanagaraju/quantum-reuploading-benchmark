@@ -1,0 +1,25 @@
+{
+  "notebook": "03_quantum_gates",
+  "gates_implemented": [
+    "I",
+    "X",
+    "Y",
+    "Z",
+    "H",
+    "S",
+    "T",
+    "Rx",
+    "Ry",
+    "Rz",
+    "CNOT",
+    "CZ",
+    "SWAP",
+    "Toffoli"
+  ],
+  "all_unitary": true,
+  "bell_state_created": true,
+  "figures_saved": [
+    "nb03_ry_sweep.png",
+    "nb03_demo_circuit.png"
+  ]
+}

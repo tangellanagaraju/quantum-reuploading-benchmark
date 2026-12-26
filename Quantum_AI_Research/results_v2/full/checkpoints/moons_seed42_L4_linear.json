@@ -1,0 +1,19 @@
+{
+  "n_qubits": 2,
+  "depth": 4,
+  "entanglement": "linear",
+  "noise_rate": 0.0,
+  "noise_channel": "none",
+  "alpha": 1.0,
+  "logit_scale": 3.0,
+  "seed": 42,
+  "resources": {
+    "n_qubits": 2,
+    "depth": 4,
+    "circuit_depth": 16,
+    "cnot_gates": 4,
+    "rotation_gates": 24,
+    "total_gates": 28,
+    "trainable_parameters": 27
+  }
+}

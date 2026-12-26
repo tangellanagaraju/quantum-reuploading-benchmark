@@ -1,0 +1,55 @@
+original_key,new_or_canonical_key,cited_in_legacy_tex,audit_status,original_doi,verified_doi_or_id,exact_discrepancy_found
+Preskill2018,Preskill2018,YES,VERIFIED_EXACT,10.22331/q-2018-08-06-79,10.22331/q-2018-08-06-79,Minor middle initial P. dropped to match Quantum record
+McClean2018,McClean2018,YES,VERIFIED_EXACT,10.1038/s41467-018-07090-4,10.1038/s41467-018-07090-4,None
+Havlicek2019,Havlicek2019,YES,VERIFIED_EXACT,10.1038/s41586-019-0980-2,10.1038/s41586-019-0980-2,None
+PerezSalinas2020,PerezSalinas2020,YES,VERIFIED_EXACT,10.22331/q-2020-02-06-226,10.22331/q-2020-02-06-226,None
+Mari2020,Mari2020,NO,VERIFIED_EXACT,10.22331/q-2020-10-09-340,10.22331/q-2020-10-09-340,None
+Schuld2021,Schuld2021,YES,VERIFIED_EXACT,10.1103/PhysRevA.103.032430,10.1103/PhysRevA.103.032430,None
+Wang2021,Wang2021,YES,VERIFIED_EXACT,10.1038/s41467-021-27045-6,10.1038/s41467-021-27045-6,None
+Huang2021,Huang2021,NO,VERIFIED_EXACT,10.1038/s41467-021-22539-9,10.1038/s41467-021-22539-9,None
+Cerezo2022,Cerezo2022,YES,VERIFIED_EXACT,10.1038/s43588-022-00311-3,10.1038/s43588-022-00311-3,None
+Du2022,Du2022,YES,VERIFIED_EXACT,10.1038/s41534-022-00570-y,10.1038/s41534-022-00570-y,None
+Bilkis2023,Bilkis2023,NO,MINOR_METADATA_FIXED,10.1007/s42484-023-00132-1,10.1007/s42484-023-00132-1,First author expanded from M. Bilkis to Matias Bilkis
+Bowles2024,Bowles2024,NO,MINOR_METADATA_FIXED,10.48550/arXiv.2403.07059,10.48550/arXiv.2403.07059,Removed inaccurate journal field "Journal of Machine Learning Research / arXiv" -> @misc arXiv preprint
+Biamonte2017,Biamonte2017,YES,VERIFIED_EXACT,10.1038/nature23474,10.1038/nature23474,None
+Mitarai2018,Mitarai2018,YES,VERIFIED_EXACT,10.1103/PhysRevA.98.032309,10.1103/PhysRevA.98.032309,None
+Schuld2019,Schuld2019,NO,VERIFIED_EXACT,10.1103/PhysRevLett.122.040504,10.1103/PhysRevLett.122.040504,None
+Farhi2018,Farhi2018,NO,VERIFIED_EXACT,10.48550/arXiv.1802.06002,10.48550/arXiv.1802.06002,None
+Cong2019,Cong2019,NO,VERIFIED_EXACT,10.1038/s41567-019-0648-8,10.1038/s41567-019-0648-8,None
+Sim2019,Sim2019,YES,VERIFIED_EXACT,10.1002/qute.201900070,10.1002/qute.201900070,None
+Hubregtsen2021,Hubregtsen2021,NO,MINOR_METADATA_FIXED,10.1007/s42484-021-00038-w,10.1007/s42484-021-00038-w,Author surname corrected: Josef Pichlmayr -> Josef Pichlmeier
+Ostaszewski2021,Ostaszewski2021,NO,VERIFIED_EXACT,10.22331/q-2021-01-28-391,10.22331/q-2021-01-28-391,None
+Zhang2021,Zhang2022DQAS,YES,DOI_MISMATCH_CORRECTED,10.1088/2058-9565/ac87ca,10.1088/2058-9565/ac87cd,Unresolved DOI suffix ac87ca corrected to ac87cd (2022)
+Kuo2021,Kuo2021DRL,NO,DOI_AND_TITLE_FABRICATED_CORRECTED,10.48550/arXiv.2104.01512,10.48550/arXiv.2104.07715,arXiv:2104.01512 belongs to SimCD biology paper; actual Kuo et al. title is "Quantum Architecture Search via Deep Reinforcement Learning" (arXiv:2104.07715)
+Wang2022,Wang2022QuantumNAS,YES,AUTHOR_LIST_FABRICATED_CORRECTED,10.1109/HPCA53966.2022.00057,10.1109/HPCA53966.2022.00057,Wrong authors (Yilian Liu/Pengyu Liu/Weiwei Jia) replaced with true QuantumNAS authors (Yongshan Ding/Jiaqi Gu/Yujun Lin/David Z. Pan/Frederic T. Chong)
+PerezSalinas2021,PerezSalinas2021,YES,TITLE_MODIFIED_CORRECTED,10.1103/PhysRevA.104.012405,10.1103/PhysRevA.104.012405,Appended non-existent subtitle ": Experimental Realization with a Superconducting Qubit" removed
+Jerbi2023,Jerbi2021PRX,NO,DOI_AND_METADATA_CORRUPTED_SPLIT,10.1103/PRXQuantum.4.010328,10.1103/PRXQuantum.2.010328,DOI 10.1103/PRXQuantum.4.010328 belongs to Meyer et al. (2023); Jerbi et al. Quantum Enhancements RL is PRX Quantum 2 010328 (2021); data re-uploading beyond kernels is Nat Commun 14 517 (2023)
+Kyriienko2021,Kyriienko2021,NO,VERIFIED_EXACT,10.1103/PhysRevA.103.052416,10.1103/PhysRevA.103.052416,None
+Sweke2020,Sweke2020,NO,VERIFIED_EXACT,10.22331/q-2020-08-31-314,10.22331/q-2020-08-31-314,None
+Koczor2021,Koczor2021,NO,VERIFIED_EXACT,10.1103/PhysRevX.11.031057,10.1103/PhysRevX.11.031057,None
+Endo2018,Endo2018,NO,TITLE_MODIFIED_CORRECTED,10.1103/PhysRevX.8.031027,10.1103/PhysRevX.8.031027,Title corrected from "Near-Term Devices" to "Near-Future Applications"
+Kandala2017,Kandala2017,NO,VERIFIED_EXACT,10.1038/nature23879,10.1038/nature23879,None
+Peruzzo2014,Peruzzo2014,NO,VERIFIED_EXACT,10.1038/ncomms5213,10.1038/ncomms5213,None
+Cerezo2021Cost,Cerezo2021Cost,YES,VERIFIED_EXACT,10.1038/s41467-021-21728-w,10.1038/s41467-021-21728-w,None
+Arrasmith2021,Arrasmith2021,YES,DOI_AND_JOURNAL_CORRUPTED_CORRECTED,10.1088/2058-9565/ac0a5d,10.22331/q-2021-10-05-558,Unresolved IOP DOI/journal (QST 6 045006) replaced with true Quantum 5 558 record
+Pesah2021,Pesah2021,NO,AUTHOR_LIST_CORRUPTED_CORRECTED,10.1103/PhysRevX.11.041011,10.1103/PhysRevX.11.041011,Corrupted name "Volkher B. Volkoff" fixed to Tyler Volkoff and missing coauthor Andrew T. Sornborger restored
+Larocca2022,Larocca2022,NO,VERIFIED_EXACT,10.22331/q-2022-09-29-824,10.22331/q-2022-09-29-824,None
+Skolik2022,Skolik2021,NO,DOI_AND_VOLUME_CORRUPTED_CORRECTED,10.1007/s42484-021-00058-6,10.1007/s42484-020-00036-4,DOI s42484-021-00058-6 belongs to Gratsea & Huembeli (2022); Skolik et al. is Vol 3 p.5 (2021) DOI s42484-020-00036-4
+Grant2019,Grant2019,NO,VERIFIED_EXACT,10.22331/q-2019-12-09-214,10.22331/q-2019-12-09-214,None
+Liu2021,Liu2021Speedup,NO,DOI_AND_AUTHOR_CORRUPTED_CORRECTED,10.1103/PRXQuantum.2.040334,10.1038/s41567-021-01287-z,DOI PRXQuantum.2.040334 belongs to CV-QKD paper; wrong authors (Junyu Liu/Tacchino/Jiang/Mezzacapo) fixed to Yunchao Liu/Srinivasan Arunachalam/Kristan Temme in Nature Physics 17 1013-1017
+Schuld2022,Schuld2021Kernel,NO,KEY_YEAR_ALIGNED,10.48550/arXiv.2101.11020,10.48550/arXiv.2101.11020,Key Schuld2022 aligned to 2021 preprint date
+Huang2022,Huang2022,NO,VERIFIED_EXACT,10.1126/science.abn7293,10.1126/science.abn7293,None
+Sannia2023,Sannia2024Dissipation,NO,UNVERIFIED_REPLACED_BY_REAL_WORK,10.1109/TQE.2023.3289124,10.1038/s41534-024-00876-5,Original TQE DOI/title did not resolve; replaced with verified Antonio Sannia et al. npj Quantum Information (2024)
+He2023,He2023GNN,NO,UNVERIFIED_DOI_REPLACED,10.1109/TCAD.2023.3263721,10.1007/s11128-023-03881-x,Original TCAD DOI did not resolve; replaced with verified Zhimin He et al. Quantum Information Processing (2024)
+Alam2020,Alam2020ICCAD,NO,UNVERIFIED_DOI_REPLACED,10.1109/TCAD.2020.3045610,10.1145/3400302.3415745,Original TCAD DOI did not resolve; replaced with verified Mahabubul Alam & Swaroop Ghosh ICCAD 2020 paper
+Shaydulin2021,Shaydulin2019HPEC,NO,UNVERIFIED_DOI_REPLACED,10.1109/HPEC49654.2021.9622839,arXiv:1905.08768,Original HPEC 2021 DOI belonged to Reuther et al.; replaced with verified Shaydulin et al. HPEC 2019 paper
+Nannicini2022,Nannicini2019PRE,NO,DOI_AND_COAUTHORS_CORRUPTED_CORRECTED,10.1145/3543853,10.1103/PhysRevE.99.013304,DOI 10.1145/3543853 belongs to Sanchez et al. 2023 EDA/GNN survey; coauthors were invented; replaced with verified Nannicini Phys Rev E (2019)
+NEW_2024,Martyniuk2024Survey,NO,NEWLY_ADDED_VERIFIED,NONE,10.48550/arXiv.2406.06210,Added verified 2024 QAS survey
+NEW_2025,Wang2025ICML,NO,NEWLY_ADDED_VERIFIED,NONE,arXiv:2505.20337,Added ICML 2025 deep data re-uploading generalization limits paper
+NEW_2025,Kolle2025RLQAS,NO,NEWLY_ADDED_VERIFIED,NONE,10.48550/arXiv.2509.11198,Added 2025 RL-based QAS for QML classification
+NEW_2026,Li2026NAQAS,NO,NEWLY_ADDED_VERIFIED,NONE,10.48550/arXiv.2601.10965,Added 2026 Physical Review A / arXiv NSGA-II noise-aware QAS
+NEW_2026,Maleki2026QNAS,NO,NEWLY_ADDED_VERIFIED,NONE,10.48550/arXiv.2604.07013,Added 2026 QNAS hybrid multi-objective search framework
+NEW_2026,Knitter2026NFS,NO,NEWLY_ADDED_VERIFIED,NONE,10.48550/arXiv.2610.00841,Added 2026 Neural Fourier Surrogates benchmark for data re-uploading QNNs
+NEW_2023,Saravanan2023TCAD,NO,NEWLY_ADDED_VERIFIED,NONE,10.1109/TCAD.2023.3340608,Added verified IEEE TCAD GNN+RL noise-adaptive circuit mapping paper
+NEW_2007,RahimiRecht2007,NO,NEWLY_ADDED_VERIFIED,NONE,NeurIPS-2007-013a006f,Added canonical Random Fourier Features baseline citation
+NEW_2003,NadeauBengio2003,NO,NEWLY_ADDED_VERIFIED,NONE,10.1023/A:1024068626366,Added repeated holdout correlation statistical reference

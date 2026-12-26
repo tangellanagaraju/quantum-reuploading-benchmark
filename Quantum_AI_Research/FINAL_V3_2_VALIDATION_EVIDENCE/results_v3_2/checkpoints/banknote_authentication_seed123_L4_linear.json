@@ -1,0 +1,26 @@
+{
+  "n_qubits": 4,
+  "depth": 4,
+  "entanglement": "linear",
+  "noise_rate": 0.0,
+  "noise_channel": "none",
+  "alpha": 1.0,
+  "logit_scale": 3.0,
+  "seed": 123,
+  "train_time": 279.91869349999615,
+  "resources": {
+    "n_qubits": 4,
+    "depth": 4,
+    "entanglement": "linear",
+    "circuit_depth": 21,
+    "cnot_gates": 12,
+    "rotation_gates": 48,
+    "total_gates": 60,
+    "circuit_trainable_parameters": 48,
+    "readout_parameters": 5,
+    "trainable_parameters": 53,
+    "resource_accounting_version": "v2.0-canonical-dag"
+  },
+  "npz_sha256": "3bab779a52acde9718c582ea73c5dcb9a37501798db1936f8e14cc7092e4a4e5",
+  "resource_accounting_version": "v2.0-canonical-dag"
+}

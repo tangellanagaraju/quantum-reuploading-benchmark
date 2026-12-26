@@ -1,0 +1,8 @@
+# Hardware Resource Budget Configuration (Phase 10)
+budget_tier: "zero_cost_calibrated_simulation"
+max_monetary_cost_usd: 0.00
+cloud_submission_approved: false
+max_simulation_qubits: 8
+max_eval_samples: 50
+max_circuits_per_batch: 100
+transpiler_runs_per_model: 5

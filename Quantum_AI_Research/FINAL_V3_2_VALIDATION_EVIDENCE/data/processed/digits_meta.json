@@ -1,0 +1,29 @@
+{
+  "name": "digits",
+  "n_components_requested": 4,
+  "n_components_actual": 4,
+  "n_samples_total": 360,
+  "n_train": 216,
+  "n_val": 72,
+  "n_test": 72,
+  "class_counts_train": {
+    "0": 106,
+    "1": 110
+  },
+  "pca_applied": true,
+  "pca_explained_variance_ratio": [
+    0.4311949574766186,
+    0.15524549628323472,
+    0.08970288035055742,
+    0.04954295101931499
+  ],
+  "q_min": 0.0,
+  "q_max": 3.141592653589793,
+  "seed": 42,
+  "feature_range": [
+    0.0,
+    3.141592653589793
+  ],
+  "feature_min_actual": 0.0,
+  "feature_max_actual": 3.1415926535897936
+}

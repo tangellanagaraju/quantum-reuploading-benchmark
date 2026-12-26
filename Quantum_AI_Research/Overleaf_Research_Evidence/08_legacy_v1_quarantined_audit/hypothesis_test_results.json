@@ -1,0 +1,15 @@
+{
+  "hypothesis": "H1,1: AdaptiveDRQ achieves superior balanced accuracy vs. Fixed-Depth DRQ under noise (p >= 0.01)",
+  "mean_accuracy_adaptive": 0.729,
+  "mean_accuracy_fixed_drq": 0.8347,
+  "mean_difference": -0.1056,
+  "95_confidence_interval": [
+    -0.1778,
+    -0.0335
+  ],
+  "t_statistic": -3.3762,
+  "t_p_value": 0.009697,
+  "wilcoxon_statistic": 0.0,
+  "wilcoxon_p_value": 0.007812,
+  "null_hypothesis_rejected": true
+}

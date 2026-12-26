@@ -1,0 +1,74 @@
+{
+  "protocol_version": "3.2-scientific-validation",
+  "resource_accounting_version": "v2.0-canonical-dag",
+  "test_split_accessed": false,
+  "stages_completed": [
+    "A_classical_pipeline_4datasets",
+    "B_banknote_120_checkpoints",
+    "C_banknote_noisy_val_policies_ablations",
+    "D_banknote_aer_hw_inspired"
+  ],
+  "total_wall_time_s": 51956.88,
+  "total_wall_time_min": 865.95,
+  "peak_ram_used_gb": 11.326,
+  "row_counts": {
+    "v3_2_classical_baselines": 350,
+    "v3_2_banknote_candidates": 720,
+    "v3_2_banknote_policies": 660,
+    "v3_2_banknote_ablations": 420,
+    "v3_2_banknote_noise_channels": 540,
+    "v3_2_banknote_hardware_inspired": 30
+  },
+  "banknote_shard_runtimes": [
+    {
+      "dataset": "banknote_authentication",
+      "seed": 42,
+      "wall_time_s": 37801.373
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 123,
+      "wall_time_s": 37567.218
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 2024,
+      "wall_time_s": 38213.586
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 2025,
+      "wall_time_s": 2775.828
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 2026,
+      "wall_time_s": 2865.791
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 7,
+      "wall_time_s": 2895.656
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 13,
+      "wall_time_s": 3511.914
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 99,
+      "wall_time_s": 3475.058
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 256,
+      "wall_time_s": 3275.815
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 512,
+      "wall_time_s": 2681.311
+    }
+  ]
+}

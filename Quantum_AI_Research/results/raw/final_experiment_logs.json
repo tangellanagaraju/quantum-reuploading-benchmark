@@ -1,0 +1,7 @@
+{
+  "classical_evaluations": 120,
+  "quantum_evaluations": 240,
+  "adaptive_evaluations": 60,
+  "protocol_version": "2.0.0-frozen",
+  "git_commit": "da79153"
+}

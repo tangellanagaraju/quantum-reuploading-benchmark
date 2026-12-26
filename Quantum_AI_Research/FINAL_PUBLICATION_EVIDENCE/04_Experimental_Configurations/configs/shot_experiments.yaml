@@ -1,0 +1,34 @@
+# configs/shot_experiments.yaml
+# ==============================
+# Phase 7 — Measurement Shot Analysis Configuration
+# Author: Tangella Nagaraju
+# Project: NA-ADR-HQNN Research
+
+# Shot counts to compare
+shot_counts:
+  - null       # Exact expectation values (default.mixed analytic)
+  - 512
+  - 1024
+  - 4096
+
+# Noise rates for shot experiments
+noise_rates: [0.0, 0.005, 0.010, 0.020]
+
+# Datasets
+datasets:
+  - breast_cancer
+  - moons
+
+# Seeds (fewer for efficiency)
+seeds: [42, 123, 2024]
+
+# Circuit depth for shot experiments
+depth: 2
+
+# Subsampling
+max_val_samples: 20
+
+# Output
+output:
+  shot_results_csv: results/tables/shot_experiment_results.csv
+  shot_logs_json: results/raw/shot_experiment_logs.json

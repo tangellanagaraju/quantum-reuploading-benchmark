@@ -1,0 +1,16 @@
+{
+  "notebook": "04_quantum_entanglement",
+  "bell_states_verified": [
+    "Phi+",
+    "Phi-",
+    "Psi+",
+    "Psi-"
+  ],
+  "max_entropy_bell": 1.0,
+  "ghz_entropy_A": "1.0 bits",
+  "w_entropy_A": "~0.9183 bits",
+  "figures": [
+    "nb04_bell_circuit.png",
+    "nb04_entropy_sweep.png"
+  ]
+}

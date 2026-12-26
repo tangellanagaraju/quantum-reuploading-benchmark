@@ -1,0 +1,9 @@
+parameter,value
+Random Seeds (n=10),"42, 123, 2024, 2025, 2026, 7, 13, 99, 256, 512"
+Candidate Depths & Entanglement,"depths=[1,2,4,6], entanglement=[none,linear,circular] (480 ckpts)"
+Hard Budget Constraints,"max_qubits=4, max_depth=35, max_cnot=24, max_gates=100, max_params=80"
+Frozen Objective Penalties,"lambda_g=0.15, lambda_d=0.10, lambda_r=0.20 (unmodified in Stage E)"
+Depolarizing Noise Grid,"[0.000, 0.001, 0.005, 0.010, 0.020, 0.050]"
+Extra Noise Channels,"amplitude_damping, phase_damping, bit_flip at [0.005, 0.020, 0.050]"
+Classical Pipelines (Stage A),Fold-local Pipeline + 20 Optuna trials x 5-fold inner CV
+Aer Hardware-Inspired Params,"T1=50us, T2=70us, 1q=35ns, CX=300ns, p_cx=0.010, ro=0.015 (NOT live QPU)"

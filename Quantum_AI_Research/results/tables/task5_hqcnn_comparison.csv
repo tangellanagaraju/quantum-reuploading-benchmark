@@ -1,0 +1,3 @@
+Model,n_params,val_accuracy,balanced_accuracy,f1_score,precision,recall,roc_auc,final_train_loss,final_val_loss,train_time_s
+Hybrid Quantum-Classical NN (HQCNN),41,0.9474,0.9486,0.9571,0.971,0.9437,0.9882,0.1323,0.17,248.0
+Classical MLP Baseline,37,0.9474,0.9486,0.9571,0.971,0.9437,0.9925,0.1959,0.198,0.15

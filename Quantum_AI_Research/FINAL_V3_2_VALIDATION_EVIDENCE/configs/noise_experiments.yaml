@@ -1,0 +1,127 @@
+# configs/noise_experiments.yaml
+# ================================
+# Phase 7 — Noise Robustness Experiment Configuration
+# Author: Tangella Nagaraju
+# Project: NA-ADR-HQNN Research
+
+# ---------------------------------------------------------------------------
+# Datasets
+# ---------------------------------------------------------------------------
+datasets:
+  - name: breast_cancer
+    n_qubits: 4
+    n_classes: 2
+  - name: moons
+    n_qubits: 2
+    n_classes: 2
+
+# ---------------------------------------------------------------------------
+# Noise Grid
+# ---------------------------------------------------------------------------
+noise_rates: [0.0, 0.001, 0.005, 0.010, 0.020, 0.050]
+stress_noise_rates: [0.100]
+
+# Primary channel for comparative benchmarking
+primary_channel: depolarizing
+
+# All channels to compare in multi-channel analysis
+comparison_channels:
+  - depolarizing
+  - amplitude_damping
+  - phase_damping
+  - bit_flip
+  - phase_flip
+  - combined
+
+# ---------------------------------------------------------------------------
+# Models to Compare
+# ---------------------------------------------------------------------------
+models:
+  - id: noiseless_ref
+    name: "Noiseless Reference (Fixed L=4)"
+    type: fixed_drq
+    depth: 4
+    train_noise: 0.0
+    infer_noise: 0.0
+
+  - id: fixed_noisy_L4
+    name: "Fixed Depth (L=4) Noisy"
+    type: fixed_drq
+    depth: 4
+    train_noise: 0.0
+    infer_noise: variable
+
+  - id: fixed_noisy_L2
+    name: "Fixed Depth (L=2) Noisy"
+    type: fixed_drq
+    depth: 2
+    train_noise: 0.0
+    infer_noise: variable
+
+  - id: na_adr_hqnn
+    name: "NA-ADR-HQNN (Proposed)"
+    type: adaptive
+    train_noise: variable
+    infer_noise: variable
+
+  - id: noise_unaware_selection
+    name: "Noise-Unaware Depth Selection"
+    type: adaptive_no_noise
+    train_noise: 0.0
+    infer_noise: variable
+
+  - id: resource_constrained_adaptive
+    name: "Resource-Constrained Adaptive"
+    type: adaptive_constrained
+    budget: low
+    train_noise: variable
+    infer_noise: variable
+
+# ---------------------------------------------------------------------------
+# Seeds and Subsampling (resource-efficient)
+# ---------------------------------------------------------------------------
+seeds: [42, 123, 2024, 2025, 2026]
+max_train_samples: 30
+max_val_samples: 20
+epochs: 5
+batch_size: 10
+learning_rate: 0.08
+
+# ---------------------------------------------------------------------------
+# Depths for Adaptive vs Fixed Comparison
+# ---------------------------------------------------------------------------
+fixed_depths: [1, 2, 4, 6]
+
+# ---------------------------------------------------------------------------
+# Resource Budgets
+# ---------------------------------------------------------------------------
+resource_budgets:
+  low:
+    D_max: 2
+    G_max: 6
+    P_max: 24
+  medium:
+    D_max: 4
+    G_max: 12
+    P_max: 48
+  high:
+    D_max: 6
+    G_max: 18
+    P_max: 72
+
+# ---------------------------------------------------------------------------
+# Output Paths
+# ---------------------------------------------------------------------------
+output:
+  tables_dir: results/tables
+  raw_dir: results/raw
+  figures_dir: results/figures
+  primary_results_csv: results/tables/noise_robustness_results.csv
+  raw_logs_json: results/raw/noise_experiment_logs.json
+  uncertainty_csv: results/tables/noise_uncertainty_results.csv
+  shot_csv: results/tables/shot_experiment_results.csv
+  resource_csv: results/tables/resource_optimization_results.csv
+  hp_sensitivity_csv: results/tables/hyperparameter_sensitivity.csv
+  adaptive_depth_csv: results/tables/adaptive_depth_results.csv
+  pareto_csv: results/tables/pareto_frontier_results.csv
+  ablation_csv: results/tables/phase7_ablation_results.csv

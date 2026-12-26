@@ -1,0 +1,64 @@
+{
+  "experiment": "day1_two_qubit_bell_state",
+  "timestamp_utc": "2026-11-27T13:34:51.295526+00:00",
+  "shots": 4096,
+  "seed": 42,
+  "numpy_exact": {
+    "statevector_real": [
+      0.70710678,
+      0.0,
+      0.0,
+      0.70710678
+    ],
+    "probabilities": {
+      "00": 0.5,
+      "01": 0.0,
+      "10": 0.0,
+      "11": 0.5
+    },
+    "purity_full_system": 1.0,
+    "purity_reduced_q0": 0.5
+  },
+  "qiskit_aer": {
+    "counts": {
+      "00": 2009,
+      "01": 0,
+      "10": 0,
+      "11": 2087
+    },
+    "probabilities": {
+      "00": 0.490479,
+      "01": 0.0,
+      "10": 0.0,
+      "11": 0.509521
+    },
+    "circuit_text": "     \u250c\u2500\u2500\u2500\u2510      \u2591 \u250c\u2500\u2510   \nq_0: \u2524 H \u251c\u2500\u2500\u25a0\u2500\u2500\u2500\u2591\u2500\u2524M\u251c\u2500\u2500\u2500\n     \u2514\u2500\u2500\u2500\u2518\u250c\u2500\u2534\u2500\u2510 \u2591 \u2514\u2565\u2518\u250c\u2500\u2510\nq_1: \u2500\u2500\u2500\u2500\u2500\u2524 X \u251c\u2500\u2591\u2500\u2500\u256b\u2500\u2524M\u251c\n          \u2514\u2500\u2500\u2500\u2518 \u2591  \u2551 \u2514\u2565\u2518\nc: 2/\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2569\u2550\u2550\u2569\u2550\n                   0  1 "
+  },
+  "pennylane": {
+    "exact_probs": {
+      "00": 0.5,
+      "01": 0.0,
+      "10": 0.0,
+      "11": 0.5
+    },
+    "counts": {
+      "00": 2074,
+      "01": 0,
+      "10": 0,
+      "11": 2022
+    },
+    "probabilities": {
+      "00": 0.506348,
+      "01": 0.0,
+      "10": 0.0,
+      "11": 0.493652
+    },
+    "circuit_text": "0: \u2500\u2500H\u2500\u256d\u25cf\u2500\u2524 \u256dProbs\n1: \u2500\u2500\u2500\u2500\u2570X\u2500\u2524 \u2570Probs"
+  },
+  "figures": {
+    "circuit_png": "C:\\Users\\Dell\\OneDrive\\Desktop\\Quantum_AI_Research\\results\\figures\\bell_state_circuit.png",
+    "circuit_svg": "C:\\Users\\Dell\\OneDrive\\Desktop\\Quantum_AI_Research\\results\\figures\\bell_state_circuit.svg",
+    "histogram_png": "C:\\Users\\Dell\\OneDrive\\Desktop\\Quantum_AI_Research\\results\\figures\\bell_state_histogram.png",
+    "histogram_svg": "C:\\Users\\Dell\\OneDrive\\Desktop\\Quantum_AI_Research\\results\\figures\\bell_state_histogram.svg"
+  }
+}

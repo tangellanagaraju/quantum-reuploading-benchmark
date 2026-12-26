@@ -1,0 +1,123 @@
+# configs/revised_protocol_v3_1.yaml
+# ====================================
+# Phase 13B — Corrected Experimental Protocol v3.1
+# Preserves original configs/final_evaluation.yaml and configs/revised_protocol_v3.yaml untouched.
+
+protocol:
+  version: "3.1-phase13b-corrected"
+  supersedes: "configs/revised_protocol_v3.yaml"
+  output_dir: "results_v3_1"
+  test_split_access: "LOCKED_UNTIL_USER_APPROVAL"
+  selection_paradigm: "Clean noiseless training followed by known-noise validation-based architecture selection (NOT noise-aware training, NOT online probe-driven selection)"
+  resource_accounting_version: "v2.0-canonical-dag"
+  primary_evaluation_regime: "Paired descriptive comparisons & bootstrap uncertainty intervals (CIs); repeated-holdout dependence explicitly flagged on fixed Breast Cancer dataset"
+  primary_metric: "val_macro_f1"
+  secondary_metrics:
+    - val_balanced_accuracy
+    - val_accuracy
+    - val_mcc
+    - val_roc_auc
+    - multi_objective_score
+    - canonical_circuit_depth
+    - transpiled_depth
+    - cnot_gates
+    - total_trainable_parameters
+    - total_library_train_time_s
+    - selection_time_s
+    - selected_inference_time_s
+
+seeds:
+  pilot: [42, 123]
+  full: [42, 123, 2024, 2025, 2026, 7, 13, 99, 256, 512]
+
+datasets:
+  canonical_loader: "src/datasets/dataset_loader.py"
+  entries:
+    - name: "breast_cancer"
+      source: "sklearn.datasets.load_breast_cancer (fixed real dataset)"
+      n_samples: 569
+      raw_features: 30
+      n_qubits: 4
+      split_ratios: [0.60, 0.20, 0.20]
+      split_sizes: {train: 341, val: 114, test: 114}
+      independence_regime: "repeated_holdout_dependent"
+    - name: "moons"
+      source: "sklearn.datasets.make_moons(n_samples=200, noise=0.15, random_state=seed)"
+      n_samples: 200
+      raw_features: 2
+      n_qubits: 2
+      split_ratios: [0.60, 0.20, 0.20]
+      split_sizes: {train: 120, val: 40, test: 40}
+      independence_regime: "independent_synthetic_per_seed"
+    - name: "circles"
+      source: "sklearn.datasets.make_circles(n_samples=200, noise=0.10, factor=0.5, random_state=seed)"
+      n_samples: 200
+      raw_features: 2
+      n_qubits: 2
+      split_ratios: [0.60, 0.20, 0.20]
+      split_sizes: {train: 120, val: 40, test: 40}
+      independence_regime: "independent_synthetic_per_seed"
+
+candidate_space:
+  depths: [1, 2, 4, 6]
+  entanglements: ["none", "linear", "circular"]
+
+training:
+  regime: "noiseless_statevector_backprop_clean_training"
+  epochs: 25
+  batch_size: 16
+  learning_rate: 0.06
+  patience: 8
+  logit_scale: 3.0
+  loss_function: "binary_cross_entropy_logaddexp"
+
+resource_budget:
+  max_qubits: 4
+  max_circuit_depth: 35
+  max_cnot_gates: 24
+  max_total_gates: 100
+  max_trainable_parameters: 80
+  D_max: 35.0
+  G_max: 24.0
+  P_max: 80.0
+  lambda_g: 0.15
+  lambda_d: 0.10
+  lambda_r: 0.20
+
+policies:
+  - FixedDRQ_L1
+  - FixedDRQ_L2
+  - FixedDRQ_L4
+  - FixedDRQ_L6
+  - global_best_fixed
+  - noise_unaware
+  - rule_based
+  - budget_constrained_val
+  - unconstrained_val_tuned
+  - objective_adaptive
+
+classical_baselines:
+  - DummyMajority
+  - LogisticRegression
+  - CompactMLP
+  - RandomForest
+  - SVM_RBF
+  - Tuned_RFF
+  - StandardMLP
+
+noise_rates:
+  pilot: [0.000, 0.005, 0.020, 0.050]
+  full: [0.000, 0.001, 0.005, 0.010, 0.020, 0.050]
+
+hardware_inspired_simulation:
+  label: "Assumed representative superconducting transmon parameters (NOT timestamped calibration)"
+  basis_gates: ["rz", "sx", "x", "cx", "id"]
+  coupling_map_4q: [[0, 1], [1, 0], [1, 2], [2, 1], [2, 3], [3, 2]]
+  t1_us: 50.0
+  t2_us: 70.0
+  single_gate_ns: 35.0
+  cnot_gate_ns: 300.0
+  single_depol_p: 0.0005
+  cnot_depol_p: 0.0100
+  readout_error_p: 0.0150
+  shots: [1024, 4096]

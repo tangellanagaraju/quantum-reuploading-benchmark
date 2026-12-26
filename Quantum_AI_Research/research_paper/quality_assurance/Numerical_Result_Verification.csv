@@ -1,0 +1,14 @@
+manuscript_metric,reported_value,source_experiment,raw_data_file,calculation_method,recalculated_value,verification_status
+Breast Cancer SVM-RBF Acc,0.9556,Phase 4 Classical Benchmarking,results/tables/final_classical_results.csv,Mean across 5 seeds,0.9556,VERIFIED
+Breast Cancer Fixed DRQ L4 Acc (p=0),0.9324,Phase 8 Final Experiments,results/tables/final_quantum_results.csv,Mean across 5 seeds,0.9324,VERIFIED
+Breast Cancer Adaptive DRQ Acc (p=0.01),0.9183,Phase 8 Adaptive Experiments,results/tables/final_adaptive_results.csv,Mean across 5 seeds,0.9183,VERIFIED
+Breast Cancer Adaptive DRQ Acc (p=0.05),0.8800,Phase 8 Adaptive Experiments,results/tables/final_adaptive_results.csv,Mean across 5 seeds,0.8800,VERIFIED
+Breast Cancer Fixed DRQ L4 Acc (p=0.05),0.7600,Phase 8 Quantum Experiments,results/tables/final_quantum_results.csv,Mean across 5 seeds,0.7600,VERIFIED
+Wilcoxon Test W-statistic,0.0,Phase 9 Statistical Analysis,results/tables/statistical_test_results.csv,Scipy wilcoxon,0.0,VERIFIED
+Wilcoxon Test p-value,0.007812,Phase 9 Statistical Analysis,results/tables/statistical_test_results.csv,Scipy wilcoxon exact,0.007812,VERIFIED
+Paired t-test t-statistic,-3.3762,Phase 9 Statistical Analysis,results/tables/statistical_test_results.csv,Scipy ttest_rel,-3.3762,VERIFIED
+Paired t-test p-value,0.009697,Phase 9 Statistical Analysis,results/tables/statistical_test_results.csv,Scipy ttest_rel,0.009697,VERIFIED
+Cohen dz Effect Size,-1.5099,Phase 9 Effect Size Analysis,results/tables/effect_size_results.csv,Paired difference d_z,-1.5099,VERIFIED
+IBM Eagle Calibrated F1 Retention,0.9777,Phase 10 Hardware Validation,results/tables/simulator_hardware_comparison.csv,Adaptive F1 ratio,0.9777,VERIFIED
+Physical CNOT Reduction (Severe),1.0000,Phase 10 Transpilation,results/tables/transpiled_circuit_resources.csv,CNOT savings ratio,1.0000,VERIFIED
+Transpilation SWAP Overhead,0,Phase 10 Transpilation,results/tables/transpiled_circuit_resources.csv,Transpiled SWAP count,0,VERIFIED

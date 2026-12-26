@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this analysis software if you use these materials."
+title: "Resource-Constrained Architecture Selection for Quantum Data Re-Uploading Classifiers: A Noise-Robustness Benchmarking Study"
+type: software
+version: "3.2-rc2"
+authors:
+  - family-names: Tangella
+    given-names: Nagaraju
+    orcid: "https://orcid.org/0009-0007-5325-7597"
+repository-code: "https://github.com/tangellanagaraju/quantum-reuploading-benchmark"

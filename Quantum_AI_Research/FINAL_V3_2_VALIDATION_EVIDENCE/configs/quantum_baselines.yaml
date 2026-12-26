@@ -1,0 +1,57 @@
+# configs/quantum_baselines.yaml
+# Phase 5 Quantum Machine Learning Baselines Configuration
+# Author: Tangella Nagaraju
+# Research: Noise-Aware Adaptive Data Re-Uploading in Hybrid Quantum-Classical Neural Networks
+
+quantum_baselines:
+  seeds: [42, 123, 2024, 2025, 2026]
+  default_device: "default.qubit"
+  mixed_device: "default.mixed"
+  n_qubits: 4
+  n_qubits_synthetic: 2
+
+  feature_maps:
+    types:
+      - "angle"
+      - "basis"
+      - "amplitude"
+      - "phase"
+      - "z_feature_map"
+      - "zz_feature_map"
+      - "data_reuploading"
+
+  quantum_kernel:
+    fidelity_metric: "overlap"
+    svm_c_values: [0.1, 1.0, 10.0, 100.0]
+    kernel_regularization: 1.0e-5
+
+  vqc:
+    depths: [1, 2, 4, 6]
+    rotations: ["RY", "RZ"]
+    entanglement: "linear"
+    entanglement_gate: "CNOT"
+    optimizer: "adam"
+    learning_rate: 0.05
+    epochs: 30
+    batch_size: 16
+
+  qnn:
+    depths: [1, 2, 4, 6]
+    entanglement_topologies:
+      - "none"
+      - "linear"
+      - "circular"
+    observable: "PauliZ"
+
+  data_reuploading:
+    layers: [1, 2, 4, 6]
+    params_per_qubit_per_layer: 3
+    optimizer: "adam"
+    learning_rate: 0.05
+    epochs: 30
+    batch_size: 16
+
+  non_entangling:
+    depths: [1, 2, 4, 6]
+    rotations: ["RX", "RY", "RZ"]
+    entanglement: "none"

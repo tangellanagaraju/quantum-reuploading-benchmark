@@ -1,0 +1,60 @@
+{
+  "dataset": "banknote_authentication",
+  "seed": 2026,
+  "rows": [
+    {
+      "dataset": "banknote_authentication",
+      "seed": 2026,
+      "model_label": "FixedDRQ_L2",
+      "arch_id": "L2_linear",
+      "n_samples": 270,
+      "shots": 1024,
+      "ideal_aer_macro_f1": 0.9888076715811582,
+      "ideal_aer_bal_acc": 0.9898648648648649,
+      "hw_inspired_macro_f1": 0.9888076715811582,
+      "hw_inspired_bal_acc": 0.9898648648648649,
+      "f1_retention_ratio": 1.0,
+      "mean_state_fidelity": 0.8896907833714245,
+      "transpiled_depth": 25,
+      "transpiled_cx_count": 6,
+      "simulation_label": "Hardware-inspired open-system Aer (assumed transmon parameters; NOT physical hardware)",
+      "eval_time_s": 135.3094221999927
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 2026,
+      "model_label": "FixedDRQ_L4",
+      "arch_id": "L4_linear",
+      "n_samples": 270,
+      "shots": 1024,
+      "ideal_aer_macro_f1": 0.9962642684192321,
+      "ideal_aer_bal_acc": 0.9966216216216216,
+      "hw_inspired_macro_f1": 0.9925335988053758,
+      "hw_inspired_bal_acc": 0.9932432432432432,
+      "f1_retention_ratio": 0.9962553413465528,
+      "mean_state_fidelity": 0.7943861141264374,
+      "transpiled_depth": 39,
+      "transpiled_cx_count": 12,
+      "simulation_label": "Hardware-inspired open-system Aer (assumed transmon parameters; NOT physical hardware)",
+      "eval_time_s": 153.7877407000051
+    },
+    {
+      "dataset": "banknote_authentication",
+      "seed": 2026,
+      "model_label": "ObjectiveAdaptive_L2_none",
+      "arch_id": "L2_none",
+      "n_samples": 270,
+      "shots": 1024,
+      "ideal_aer_macro_f1": 0.9030600972160848,
+      "ideal_aer_bal_acc": 0.9042423571112096,
+      "hw_inspired_macro_f1": 0.9029367844698855,
+      "hw_inspired_bal_acc": 0.9035223748338502,
+      "f1_retention_ratio": 0.9998634501218917,
+      "mean_state_fidelity": 0.9907491411194382,
+      "transpiled_depth": 6,
+      "transpiled_cx_count": 0,
+      "simulation_label": "Hardware-inspired open-system Aer (assumed transmon parameters; NOT physical hardware)",
+      "eval_time_s": 108.7256170000037
+    }
+  ]
+}
